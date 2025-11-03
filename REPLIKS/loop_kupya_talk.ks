@@ -908,7 +908,7 @@
 [chara_mod  name="クピャドエル"  time="0"  cross="false"  storage="chara/14/19.png"  ]
 [tb_start_text mode=1 ]
 #クピャドエル
-[if exp="f.currentLoop == 1]あれは魔力過多で吐き気をを催しているのです、[r]あんな小さな体では負担すぎます[else]あんな小さな体では負担すぎるのにどうして…[endif][p]
+[if exp="f.currentLoop == 1]あれは魔力過多で吐き気を催しているのです、[r]あんな小さな体では負担すぎます[else]あんな小さな体では負担すぎるのにどうして…[endif][p]
 [_tb_end_text]
 
 [tb_start_text mode=1 ]

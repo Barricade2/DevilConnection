@@ -559,7 +559,7 @@ tf.hint = hintAvailable[f.hintIdx]
 [chara_mod  name="クピャドエル"  time="0"  cross="false"  storage="chara/14/19.png"  ]
 [tb_start_text mode=1 ]
 #クピャドエル
-[if exp="f.neodebi_nade == 1]ネオでびくんの反応をを見て思い出したのですが…過去に[r]でびくんの頭をなでなでしたらとても嫌そうだったのですぅ[else]昔、でびくんの頭をなでなでしたら子供扱いするな！[r]…と、嫌がる素振りを見せたのですぅ[endif][p]
+[if exp="f.neodebi_nade == 1]ネオでびくんの反応を見て思い出したのですが…過去に[r]でびくんの頭をなでなでしたらとても嫌そうだったのですぅ[else]昔、でびくんの頭をなでなでしたら子供扱いするな！[r]…と、嫌がる素振りを見せたのですぅ[endif][p]
 [_tb_end_text]
 
 [tb_start_text mode=1 ]

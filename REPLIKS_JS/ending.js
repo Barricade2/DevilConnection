@@ -432,8 +432,7 @@ TYRANO.kag.dc = {
     },
   ],
   endCategoryNames: function () {
-    const { secretEndOpen } = TYRANO.kag.variable.sf
-    const available = secretEndOpen
+    const available = this.secretEndOpenInCollection()
       ? this.endCategoryData()
       : this.endCategoryData().filter(e => e.name == 'normal')
     return available.map(c => c.name)
