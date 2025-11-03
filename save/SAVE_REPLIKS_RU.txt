@@ -94729,7 +94729,7 @@ File: scene1.ks
 YA:
 ""
 #&f.debiName
-[delay speed=300]・・・[resetdelay]だぎゃーっ！[wait time=100]急になんなんだよ！[wait time=300][r]魔界にいても魔界から出てもろくなことがねぇ[p]
+[delay speed=300]・・・[resetdelay]Дааа![wait time=100]Что это вдруг?! [wait time=300][r]Что в мире демонов, что вне их, ничего хорошего не жди[p]
 
 ""
 Line: 138
@@ -94740,7 +94740,7 @@ File: scene1.ks
 YA:
 ""
 #&f.debiName
-[delay speed=300]・・・[resetdelay]んだおみゃー。[wait time=300][r]オレサマになんか用があって召喚したんだよなぁ？[p]
+[delay speed=300]・・・[resetdelay]А ну говори.[wait time=300][r]У тебя ко мне какое-то дело, раз уж вызвал(а)?[p]
 
 ""
 Line: 146
@@ -94751,7 +94751,7 @@ File: scene1.ks
 YA:
 ""
 #&f.debiName
-このオレサマを何の用もナシに召喚するとは…[r]いい度胸じゃねーか。[p]
+Вызвать меня, и без дела...[r]Неплохая смелость, однако.[p]
 
 ""
 Line: 152
@@ -94762,7 +94762,7 @@ File: scene1.ks
 YA:
 ""
 #&f.debiName
-[font size=43]こんな紙くずだらけの部屋[wait time=300][r]燃やし尽くしてくれるわ！[resetfont][p]
+[font size=43]Я сожгу эту комнату,[wait time=300][r]полную мусора![resetfont][p]
 
 ""
 Line: 175
@@ -94784,7 +94784,7 @@ File: scene1.ks
 YA:
 ""
 #&f.debiName
-はにゃ？[delay speed=200]・・・[resetdelay]まったくこのオレサマに動揺してない。[wait time=300][r]おみゃーなかなか肝が据わってんの～[p]
+Ханя?[delay speed=200]・・・[resetdelay]Совсем не взволнована моим появлением.[wait time=300][r]Да ты крепкий орешек.[p]
 
 ""
 Line: 197
@@ -94795,7 +94795,7 @@ File: scene1.ks
 YA:
 ""
 #&f.debiName
-いや違う、[wait time=300]この威厳無きへなちょこ姿のせいだ！[wait time=300][r]そうに違いない！[wait time=300]くそっ…魔力さえ取り戻せれば！[p]
+Нет, все дело в моей жалкой внешности![wait time=300][r]Точно! [wait time=300]Черт... если бы только вернуть магию![p]
 
 ""
 Line: 205
@@ -94806,7 +94806,7 @@ File: scene1.ks
 YA:
 ""
 #&f.debiName
-それにしてもこの召喚魔法陣[delay speed=100]・・・[resetdelay][r]さてはおみゃー只者じゃなさそーだな[p]
+Да и этот магический круг вызова[delay speed=100]・・・[resetdelay][r]Похоже, ты не так прост(а).[p]
 
 ""
 Line: 211
@@ -94817,7 +94817,7 @@ File: scene1.ks
 YA:
 ""
 #&f.debiName
-[font size=43]そうだ！[wait time=300]イイコト思いついた！[wait time=400][r]オレサマと契約して、[wait time=100]オレサマの使い魔となれ！[resetfont]
+[font size=43]Точно![wait time=300]Придумал! [wait time=400][r]Заключи со мной контракт[wait time=100]и стань моим фамильяром![resetfont]
 
 ""
 Line: 219
@@ -94828,7 +94828,7 @@ File: scene1.ks
 YA:
 ""
 #&f.debiName
-あっそ。[l][r]オレサマからの誘いを断るとは随分と大層なご身分なことだ[p]
+А, ну ладно.[l][r]Отказываешься от моего предложения? Да ты особа королевских кровей![p]
 
 
 ""
@@ -94840,7 +94840,7 @@ File: scene1.ks
 YA:
 ""
 #&f.debiName
-[font size=48]そんじゃあ召喚の代償におみゃーの魔力から[r]いただいちゃおっかにゃあ…♥[resetfont][p]
+[font size=48]Тогда, в качестве платы за вызов, я заберу твою магию...[r]Хе-хе-хе...♥[resetfont][p]
 
 ""
 Line: 252
@@ -94851,8 +94851,8 @@ File: scene1.ks
 YA:
 ""
 #&f.debiName
-クフフ[delay speed=200]・・・[resetdelay]話が早い！[r][wait time=300]素直で良い子だ。[wait time=200]
-早速だがおみゃーの名を名乗れ！
+Кху-кху[delay speed=200]・・・[resetdelay]Как быстро все решается! [r][wait time=300]Ты послушный ребенок.[wait time=200]
+А теперь назови свое имя!
 
 ""
 Line: 261
@@ -94863,7 +94863,7 @@ File: scene1.ks
 YA:
 ""
 #&f.debiName
-[font size=50]はよ名乗らんか！[resetfont][wait time=400][r]オレサマとの契約には名前が必須事項なんだよ！
+[font size=50]Быстро называй своё имя![resetfont][wait time=400][r]Имя обязательно для заключения контракта со мной!
 
 ""
 Line: 315
@@ -94874,7 +94874,7 @@ File: scene1.ks
 YA:
 ""
 #&f.debiName
-[font size=50]んなキショい名前で呼ばすな！[r][c]死[_c]ね！！！！！！！[resetfont][wait time=200]
+[font size=50]Не заставляй меня называть тебя таким отвратительным именем![r][c]Умри[_c]!!!!!!!!!!!!![resetfont][wait time=200]
 
 ""
 Line: 326
@@ -94885,7 +94885,7 @@ File: scene1.ks
 YA:
 ""
 #&f.debiName
-[font size=50]長い。[wait time=300][resetfont]覚えられるかっつーの。[wait time=400][r]10文字以下ァ！[wait time=200]
+[font size=50]Слишком длинное.[wait time=300][resetfont]Я это запомню вообще? [wait time=400][r]Не больше 10 символов![wait time=200]
 
 ""
 Line: 337
@@ -94896,7 +94896,7 @@ File: scene1.ks
 YA:
 ""
 #&f.debiName
-[if exp="sf.kill==0"]その名は[delay speed=100]・・・[resetdelay]いやなんでもない。[r]な、なんか呼びづれぇから他のにしろ！[else]悪魔ヲタクがよ[delay speed=100]・・・[resetdelay][r]よ、呼びづれぇから他のにしろ！[endif][p]
+[if exp="sf.kill==0"]Это имя[delay speed=100]・・・[resetdelay]А, ничего.[r]Не, как-то сложно выговорить, придумай другое![else]Отаку демонов, блин[delay speed=100]・・・[resetdelay][r]Тяжело произносить, выбери другое![endif][p]
 
 ""
 Line: 348
@@ -94907,7 +94907,7 @@ File: scene1.ks
 YA:
 ""
 #&f.debiName
-[font size=50]その名前は絶対にダメだ。[resetfont][wait time=200][ruby text="むし"]虫[ruby text="ず"]唾が走る。[wait time=200]
+[font size=50]Это имя точно не подойдет![resetfont][wait time=200][ruby text="むし"]Мурашки[ruby text="ず"] по коже.[wait time=200]
 
 ""
 Line: 359
@@ -94928,7 +94928,7 @@ File: scene1.ks
 YA:
 ""
 #&f.debiName
-…そういやさっき魔法陣に吸い込まれてる時、あやつ[r]涙を流してたな。[font size=25]そんなにオレサマと離れるのが寂しかったのか？[resetfont][p][p]
+…Кстати, когда тебя засасывало в магический круг, ты[r]плакала.[font size=25]Неужели тебе так не хотелось со мной расставаться?[resetfont][p][p]
 
 ""
 Line: 371
@@ -94939,7 +94939,7 @@ File: scene1.ks
 YA:
 ""
 #&f.debiName
-あぁ、なんでもねぇ[r]こっちの話だ
+А, неважно.[r]Это мои проблемы.
 
 ""
 Line: 377
@@ -94960,7 +94960,7 @@ File: scene1.ks
 YA:
 ""
 #&f.debiName
-あぁ、なんでもねぇ[r]こっちの話だ
+А, неважно.[r]Это мои проблемы.
 
 ""
 Line: 407
@@ -94971,7 +94971,7 @@ File: scene1.ks
 YA:
 ""
 #&f.debiName
-[font face="KaiseiDecol-Bold"]オ[resetfont]レサマを[font face="KaiseiDecol-Bold"]祓[resetfont]うな！[wait time=200][if exp="sf.kill== 0]ばかたれ[else]それでも狂信者か！[endif]！[wait time=200]
+[font face="KaiseiDecol-Bold"]Н[resetfont]е изгоняй меня![wait time=200][if exp="sf.kill== 0]Идиот(ка)![else]И это все, на что способен фанатик?[endif]![wait time=200]
 
 ""
 Line: 418
@@ -94982,7 +94982,7 @@ File: scene1.ks
 YA:
 ""
 #&f.debiName
-ぷぎゃー！なぁに期待してんだ？[r]何も な[wait time=300]・い[wait time=300]・ぞ★[wait time=200]
+Пюгья! И чего ты ожидаешь? [r]Ниче[wait time=300]・го[wait time=300]・нет★[wait time=200]
 
 ""
 Line: 428
@@ -94993,7 +94993,7 @@ File: scene1.ks
 YA:
 ""
 #&f.debiName
-[font size=60]おみゃーが消えろ！[resetfont][wait time=200]
+[font size=60]Это тебе надо исчезнуть![resetfont][wait time=200]
 
 ""
 Line: 440
@@ -95004,7 +95004,7 @@ File: scene1.ks
 YA:
 ""
 #&f.debiName
-おみゃー、何をしようとしてる[wait time=200][r]オレサマには何でもお見通しだぞ[p]
+Что ты задумал(а)?[wait time=200][r]Я же все про тебя знаю.[p]
 
 ""
 Line: 460
@@ -95026,7 +95026,7 @@ File: scene1.ks
 YA:
 ""
 #&f.debiName
-さてはおみゃーこっちの反応を楽しんでるだろ。[r][wait time=200]オレサマには何でもお見通しだぞ。[p]
+Неужели тебе нравится моя реакция?[r][wait time=200]Я же все про тебя знаю.[p]
 
 ""
 Line: 526
@@ -95037,7 +95037,7 @@ File: scene1.ks
 YA:
 ""
 #&f.debiName
-ったく[delay speed=200]・・・[resetdelay]
+Ну и ладно[delay speed=200]・・・[resetdelay]
 
 ""
 Line: 539
@@ -95048,7 +95048,7 @@ File: scene1.ks
 YA:
 ""
 #&f.debiName
-でびるん…？誰だそりゃ[p]
+Девилун...? Кто это вообще?[p]
 
 ""
 Line: 549
@@ -95059,7 +95059,7 @@ File: scene1.ks
 YA:
 ""
 #&f.debiName
-まぁ良い。[resetfont]
+Ну и ладно.[resetfont]
 
 ""
 Line: 554
@@ -95070,7 +95070,7 @@ File: scene1.ks
 YA:
 ""
 #&f.debiName
-[font size=50]召喚士ィー？[resetfont][r]なんだその汎用的ネーミングは[p]
+[font size=50]Призыватель(ница)?![resetfont][r]Что за универсальное, скучное имя?[p]
 
 
 ""
@@ -95082,7 +95082,7 @@ File: scene1.ks
 YA:
 ""
 #&f.debiName
-真の名を隠したって魂の契約だからムダだぞ★[r]
+Прятать истинное имя бесполезно, ведь это контракт души.★[r]
 
 ""
 Line: 571
@@ -95093,7 +95093,7 @@ File: scene1.ks
 YA:
 ""
 #&f.debiName
-・・・嘘つけ、悪魔に信心深い奴は[r]魂の色から違うから一瞬で分かるんだよ[p]
+...Не ври, у набожных людей душа другого цвета.[r]Я это сразу вижу.[p]
 
 ""
 Line: 581
@@ -95104,7 +95104,7 @@ File: scene1.ks
 YA:
 ""
 #&f.debiName
-[emb exp="f.name"]を名乗りたいのなら[r]もっと[font face="KaiseiDecol-Bold"]穢れ[resetfont]に染まるんだな
+Если хочешь носить имя [emb exp="f.name"],[r]Тебе нужно больше [font face="KaiseiDecol-Bold"]осквернения[resetfont].
 
 ""
 Line: 587
