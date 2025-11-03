@@ -1,821 +1,6 @@
 YA:
 ""
 #でびるん
-[if exp="f.point == 0]…ってェ[endif][p]
-
-""
-Line: 3
-RU:
-NULL
-File: AAAAkarioki.ks
-
-YA:
-""
-#むずかしいかんじ
-範[font face="KaiseiDecol-Bold"]疇[resetfont]　[font face="KaiseiDecol-Bold"]舐[resetfont]める　[font face="KaiseiDecol-Bold"]絆[resetfont]を深める[p]
-
-""
-Line: 23
-RU:
-NULL
-File: AAAAkarioki.ks
-
-YA:
-""
-[ruby text="ビー"][p]
-[ruby text="⠀"][p]
-
-""
-Line: 28
-RU:
-NULL
-File: AAAAkarioki.ks
-
-YA:
-""
-#強弱
-[font face="DZUYOKU"]あああ[resetfont][p]
-[font face="YOWAKU"]あああ[resetfont][p]
-[font face="kowai"]あああ[resetfont][p]
-
-""
-Line: 33
-RU:
-NULL
-File: AAAAkarioki.ks
-
-YA:
-""
-#&f.debiName
-[r][playse  volume="100"  time="0"  buf="3"  storage="bane.ogg"  ][font size=45]ザ[wait time=400][playse  volume="100"  time="0"  buf="3"  storage="bane.ogg"  ]コ[wait time=400][resetfont][p]
-
-""
-Line: 40
-RU:
-NULL
-File: AAAAkarioki.ks
-
-YA:
-""
-#カメラif
-[if exp="f.cameraEnable"]カメラオン[else]カメラオフ[endif] [p]
-
-
-""
-Line: 45
-RU:
-NULL
-File: AAAAkarioki.ks
-
-YA:
-""
-#3キャラ目
-[if exp="f.finished.length==2"]3匹目のとき[else]それ以外[endif] [p]
-
-""
-Line: 51
-RU:
-NULL
-File: AAAAkarioki.ks
-
-YA:
-""
-#文字サイズ
-[font size=50][resetfont][p]
-
-""
-Line: 56
-RU:
-NULL
-File: AAAAkarioki.ks
-
-YA:
-""
-#でびるん
-[if exp="sf.kill == 0]殺してない[else]殺した[endif][p]
-
-""
-Line: 61
-RU:
-NULL
-File: AAAAkarioki.ks
-
-YA:
-""
-#でびるん
-[if exp="sf.epilogue == 0]行ってない[else]行った[endif][p]
-
-""
-Line: 66
-RU:
-NULL
-File: AAAAkarioki.ks
-
-YA:
-""
-#でびるん
-[if exp="sf.kill == 0][emb exp="f.name"][else]ザコ[endif][p]
-
-""
-Line: 71
-RU:
-NULL
-File: AAAAkarioki.ks
-
-YA:
-""
-#ウェイト
-[delay speed=100]・・・[resetdelay][p]
-[wait time=300][p]
-
-""
-Line: 76
-RU:
-NULL
-File: AAAAkarioki.ks
-
-YA:
-""
-#文字デカく
-[font size=50]！[resetfont][p]
-
-
-""
-Line: 82
-RU:
-NULL
-File: AAAAkarioki.ks
-
-YA:
-""
-#名前文字列
-[emb exp="f.name"]♥[p]
-
-
-""
-Line: 88
-RU:
-NULL
-File: AAAAkarioki.ks
-
-YA:
-""
-#loop1のみ
-[if exp="f.currentLoop == 1]いっかいめ[else]いっかいめいがい[endif][p]
-
-""
-Line: 94
-RU:
-NULL
-File: AAAAkarioki.ks
-
-YA:
-""
-#オスメス分岐
-[if exp="f.seibetu == 1]オニーサン[else]オネーサン[endif][p]
-
-""
-Line: 99
-RU:
-NULL
-File: AAAAkarioki.ks
-
-YA:
-""
-#うきうきでびコマ↓
-
-""
-Line: 104
-RU:
-NULL
-File: AAAAkarioki.ks
-
-YA:
-""
-#横震えでびコマ↓
-
-""
-Line: 117
-RU:
-NULL
-File: AAAAkarioki.ks
-
-YA:
-""
-#色
-[font color=0xEC6FC5 bold=true]怠惰[resetfont][p]
-
-
-""
-Line: 130
-RU:
-NULL
-File: AAAAkarioki.ks
-
-YA:
-""
-#赤
-[font color=0xFF0000][p]
-[resetfont][p]
-
-
-""
-Line: 136
-RU:
-NULL
-File: AAAAkarioki.ks
-
-YA:
-""
-#BGM止め鳴らす
-
-
-""
-Line: 143
-RU:
-NULL
-File: AAAAkarioki.ks
-
-YA:
-""
-#ゲージ移動
-
-
-""
-Line: 149
-RU:
-NULL
-File: AAAAkarioki.ks
-
-YA:
-""
-#If構文
-[if exp="f.end_complete == 1"]くん[else]さん[endif][p]
-
-
-""
-Line: 154
-RU:
-NULL
-File: AAAAkarioki.ks
-
-YA:
-""
-#If構文
-[if exp="f.seibetu == 1"]くん[else]さん[endif][p]
-
-
-""
-Line: 160
-RU:
-NULL
-File: AAAAkarioki.ks
-
-YA:
-""
-#If構文
-[if exp="dc.aibou()"]トゥルー行った[else]トゥルー行ってない[endif][p]
-
-""
-Line: 166
-RU:
-NULL
-File: AAAAkarioki.ks
-
-YA:
-""
-#ネオ
-[font color=0xab0009 bold=true][quake_text][delay speed=100][if exp="dc.aibou()"]トゥルー行った[else]トゥルー行ってない[endif][resetdelay][free_quake_text][resetfont][p]
-
-""
-Line: 171
-RU:
-NULL
-File: AAAAkarioki.ks
-
-YA:
-""
-#If構文
-[if exp="f.syo == 1"][else]召喚士[endif][p]
-
-
-""
-Line: 176
-RU:
-NULL
-File: AAAAkarioki.ks
-
-YA:
-""
-#If構文
-[if exp="f.hutanari == 1"]ふたなり[else]ちがう[endif][p]
-
-
-""
-Line: 182
-RU:
-NULL
-File: AAAAkarioki.ks
-
-YA:
-""
-#システム変数If構文
-[if exp="sf.hensuu == 1"]この数字[else]この数字以外[endif][p]
-
-""
-Line: 188
-RU:
-NULL
-File: AAAAkarioki.ks
-
-YA:
-""
-#震える
-[quake_text]なれた[free_quake_text][p]
-
-""
-Line: 193
-RU:
-NULL
-File: AAAAkarioki.ks
-
-YA:
-""
-↓フェードインアウト画像[p]
-
-
-""
-Line: 199
-RU:
-NULL
-File: AAAAkarioki.ks
-
-YA:
-""
-#↓拡大手
-
-""
-Line: 212
-RU:
-NULL
-File: AAAAkarioki.ks
-
-YA:
-""
-#↓音量0
-
-
-""
-Line: 220
-RU:
-NULL
-File: AAAAkarioki.ks
-
-YA:
-""
-#途中再生
-
-""
-Line: 229
-RU:
-NULL
-File: AAAAkarioki.ks
-
-YA:
-""
-#メニュー消し
-
-""
-Line: 237
-RU:
-NULL
-File: AAAAkarioki.ks
-
-YA:
-""
-#スキップ消し
-
-""
-Line: 245
-RU:
-NULL
-File: AAAAkarioki.ks
-
-YA:
-""
-#スキップ止め
-
-""
-Line: 253
-RU:
-NULL
-File: AAAAkarioki.ks
-
-YA:
-""
-#フォトボタン消し
-
-""
-Line: 259
-RU:
-NULL
-File: AAAAkarioki.ks
-
-YA:
-""
-#フォトポーズオフ
-
-""
-Line: 267
-RU:
-NULL
-File: AAAAkarioki.ks
-
-YA:
-""
-#でびフォト消し
-
-""
-Line: 273
-RU:
-NULL
-File: AAAAkarioki.ks
-
-YA:
-""
-#固定じゃないポーズ消し(後ろにいる召喚士消し)
-
-""
-Line: 279
-RU:
-NULL
-File: AAAAkarioki.ks
-
-YA:
-""
-#心の声出す
-
-""
-Line: 337
-RU:
-NULL
-File: AAAAkarioki.ks
-
-YA:
-""
-#心の声消す
-
-""
-Line: 344
-RU:
-NULL
-File: AAAAkarioki.ks
-
-YA:
-""
-#ウインドウ表示しながら暗く
-
-""
-Line: 349
-RU:
-NULL
-File: AAAAkarioki.ks
-
-YA:
-""
-#振り子
-
-""
-Line: 426
-RU:
-NULL
-File: AAAAkarioki.ks
-
-YA:
-""
-#キャラ解禁
-
-""
-Line: 439
-RU:
-NULL
-File: AAAAkarioki.ks
-
-YA:
-""
-#でびるん
-イージングってなんだ？[p]
-
-
-
-""
-Line: 19
-RU:
-NULL
-File: AAAA_debi_sample.ks
-
-YA:
-""
-#でびるん
-Ease[p]
-
-
-
-""
-Line: 28
-RU:
-NULL
-File: AAAA_debi_sample.ks
-
-YA:
-""
-#でびるん
-ふーん。いい感じじゃん[p]
-
-
-""
-Line: 37
-RU:
-NULL
-File: AAAA_debi_sample.ks
-
-YA:
-""
-#でびるん
-Linear[p]
-
-
-
-""
-Line: 45
-RU:
-NULL
-File: AAAA_debi_sample.ks
-
-YA:
-""
-#でびるん
-ふーん。緩急がなくてだせぇかも[p]
-
-
-""
-Line: 54
-RU:
-NULL
-File: AAAA_debi_sample.ks
-
-YA:
-""
-#でびるん
-Ease in[p]
-
-
-
-""
-Line: 62
-RU:
-NULL
-File: AAAA_debi_sample.ks
-
-YA:
-""
-#でびるん
-ふーん。初手ゆっくり動くってことか？[p]
-
-
-""
-Line: 71
-RU:
-NULL
-File: AAAA_debi_sample.ks
-
-YA:
-""
-#でびるん
-Ease out[p]
-
-
-
-""
-Line: 79
-RU:
-NULL
-File: AAAA_debi_sample.ks
-
-YA:
-""
-#でびるん
-ん？違いがよくわからなくなってきたぞ[p]
-
-
-""
-Line: 88
-RU:
-NULL
-File: AAAA_debi_sample.ks
-
-YA:
-""
-#でびるん
-Ease in out[p]
-
-
-
-""
-Line: 96
-RU:
-NULL
-File: AAAA_debi_sample.ks
-
-YA:
-""
-#でびるん
-なんか…Easeが無難じゃね？[p]
-
-
-""
-Line: 105
-RU:
-NULL
-File: AAAA_debi_sample.ks
-
-YA:
-""
-#でびるん
-理解したか？ばやちゃお。しっかりゲーム作って[r]オレサマを崇拝し布教を怠るな。さもなくばくたばれ[p]
-
-
-""
-Line: 112
-RU:
-NULL
-File: AAAA_debi_sample.ks
-
-YA:
-""
-#でびるん
-ざぁ～こ♥[p]
-
-
-
-""
-Line: 20
-RU:
-NULL
-File: AAAA_debi_sample2.ks
-
-YA:
-""
-#でびるん
-よわよわ召喚士ィ～[p]
-
-""
-Line: 29
-RU:
-NULL
-File: AAAA_debi_sample2.ks
-
-YA:
-""
-#でびるん
-クフフフ[p]
-
-""
-Line: 36
-RU:
-NULL
-File: AAAA_debi_sample2.ks
-
-YA:
-""
-#でびるん
-ざぁ～こ♥[p]
-
-
-
-""
-Line: 43
-RU:
-NULL
-File: AAAA_debi_sample2.ks
-
-YA:
-""
-#でびるん
-よわよわ召喚士ィ～[p]
-
-""
-Line: 52
-RU:
-NULL
-File: AAAA_debi_sample2.ks
-
-YA:
-""
-#でびるん
-クフフフ[p]
-
-""
-Line: 59
-RU:
-NULL
-File: AAAA_debi_sample2.ks
-
-YA:
-""
-#でびるん
-ざぁ～こ♥[p]
-
-
-
-""
-Line: 66
-RU:
-NULL
-File: AAAA_debi_sample2.ks
-
-YA:
-""
-#でびるん
-よわよわ召喚士ィ～[p]
-
-""
-Line: 75
-RU:
-NULL
-File: AAAA_debi_sample2.ks
-
-YA:
-""
-#でびるん
-クフフフ[p]
-
-""
-Line: 82
-RU:
-NULL
-File: AAAA_debi_sample2.ks
-
-YA:
-""
-#でびるん
-ざぁ～こ♥[p]
-
-
-
-""
-Line: 89
-RU:
-NULL
-File: AAAA_debi_sample2.ks
-
-YA:
-""
-#でびるん
-よわよわ召喚士ィ～[p]
-
-""
-Line: 98
-RU:
-NULL
-File: AAAA_debi_sample2.ks
-
-YA:
-""
-#でびるん
-クフフフ[p]
-
-""
-Line: 105
-RU:
-NULL
-File: AAAA_debi_sample2.ks
-
-YA:
-""
-0周目1日目[p]
-
-
-""
-Line: 3
-RU:
-NULL
-File: AAAA_debug_hensuu.ks
-
-YA:
-""
-#
-通行止めです[wait time=60000]
-
-""
-Line: 3
-RU:
-NULL
-File: ap.ks
-
-YA:
-""
-#でびるん
 ふー、久々に魔力でおなかいっぴゃ～だぜ。[r][wait time=300]食いモンで腹を満たした時とはまた違う満腹感ッ[p]
 
 
@@ -99437,3 +98622,817 @@ RU:
 NULL
 File: tenkai.ks
 
+YA:
+""
+#でびるん
+[if exp="f.point == 0]…ってェ[endif][p]
+
+""
+Line: 3
+RU:
+NULL
+File: AAAAkarioki.ks
+
+YA:
+""
+#むずかしいかんじ
+範[font face="KaiseiDecol-Bold"]疇[resetfont]　[font face="KaiseiDecol-Bold"]舐[resetfont]める　[font face="KaiseiDecol-Bold"]絆[resetfont]を深める[p]
+
+""
+Line: 23
+RU:
+NULL
+File: AAAAkarioki.ks
+
+YA:
+""
+[ruby text="ビー"][p]
+[ruby text="⠀"][p]
+
+""
+Line: 28
+RU:
+NULL
+File: AAAAkarioki.ks
+
+YA:
+""
+#強弱
+[font face="DZUYOKU"]あああ[resetfont][p]
+[font face="YOWAKU"]あああ[resetfont][p]
+[font face="kowai"]あああ[resetfont][p]
+
+""
+Line: 33
+RU:
+NULL
+File: AAAAkarioki.ks
+
+YA:
+""
+#&f.debiName
+[r][playse  volume="100"  time="0"  buf="3"  storage="bane.ogg"  ][font size=45]ザ[wait time=400][playse  volume="100"  time="0"  buf="3"  storage="bane.ogg"  ]コ[wait time=400][resetfont][p]
+
+""
+Line: 40
+RU:
+NULL
+File: AAAAkarioki.ks
+
+YA:
+""
+#カメラif
+[if exp="f.cameraEnable"]カメラオン[else]カメラオフ[endif] [p]
+
+
+""
+Line: 45
+RU:
+NULL
+File: AAAAkarioki.ks
+
+YA:
+""
+#3キャラ目
+[if exp="f.finished.length==2"]3匹目のとき[else]それ以外[endif] [p]
+
+""
+Line: 51
+RU:
+NULL
+File: AAAAkarioki.ks
+
+YA:
+""
+#文字サイズ
+[font size=50][resetfont][p]
+
+""
+Line: 56
+RU:
+NULL
+File: AAAAkarioki.ks
+
+YA:
+""
+#でびるん
+[if exp="sf.kill == 0]殺してない[else]殺した[endif][p]
+
+""
+Line: 61
+RU:
+NULL
+File: AAAAkarioki.ks
+
+YA:
+""
+#でびるん
+[if exp="sf.epilogue == 0]行ってない[else]行った[endif][p]
+
+""
+Line: 66
+RU:
+NULL
+File: AAAAkarioki.ks
+
+YA:
+""
+#でびるん
+[if exp="sf.kill == 0][emb exp="f.name"][else]ザコ[endif][p]
+
+""
+Line: 71
+RU:
+NULL
+File: AAAAkarioki.ks
+
+YA:
+""
+#ウェイト
+[delay speed=100]・・・[resetdelay][p]
+[wait time=300][p]
+
+""
+Line: 76
+RU:
+NULL
+File: AAAAkarioki.ks
+
+YA:
+""
+#文字デカく
+[font size=50]！[resetfont][p]
+
+
+""
+Line: 82
+RU:
+NULL
+File: AAAAkarioki.ks
+
+YA:
+""
+#名前文字列
+[emb exp="f.name"]♥[p]
+
+
+""
+Line: 88
+RU:
+NULL
+File: AAAAkarioki.ks
+
+YA:
+""
+#loop1のみ
+[if exp="f.currentLoop == 1]いっかいめ[else]いっかいめいがい[endif][p]
+
+""
+Line: 94
+RU:
+NULL
+File: AAAAkarioki.ks
+
+YA:
+""
+#オスメス分岐
+[if exp="f.seibetu == 1]オニーサン[else]オネーサン[endif][p]
+
+""
+Line: 99
+RU:
+NULL
+File: AAAAkarioki.ks
+
+YA:
+""
+#うきうきでびコマ↓
+
+""
+Line: 104
+RU:
+NULL
+File: AAAAkarioki.ks
+
+YA:
+""
+#横震えでびコマ↓
+
+""
+Line: 117
+RU:
+NULL
+File: AAAAkarioki.ks
+
+YA:
+""
+#色
+[font color=0xEC6FC5 bold=true]怠惰[resetfont][p]
+
+
+""
+Line: 130
+RU:
+NULL
+File: AAAAkarioki.ks
+
+YA:
+""
+#赤
+[font color=0xFF0000][p]
+[resetfont][p]
+
+
+""
+Line: 136
+RU:
+NULL
+File: AAAAkarioki.ks
+
+YA:
+""
+#BGM止め鳴らす
+
+
+""
+Line: 143
+RU:
+NULL
+File: AAAAkarioki.ks
+
+YA:
+""
+#ゲージ移動
+
+
+""
+Line: 149
+RU:
+NULL
+File: AAAAkarioki.ks
+
+YA:
+""
+#If構文
+[if exp="f.end_complete == 1"]くん[else]さん[endif][p]
+
+
+""
+Line: 154
+RU:
+NULL
+File: AAAAkarioki.ks
+
+YA:
+""
+#If構文
+[if exp="f.seibetu == 1"]くん[else]さん[endif][p]
+
+
+""
+Line: 160
+RU:
+NULL
+File: AAAAkarioki.ks
+
+YA:
+""
+#If構文
+[if exp="dc.aibou()"]トゥルー行った[else]トゥルー行ってない[endif][p]
+
+""
+Line: 166
+RU:
+NULL
+File: AAAAkarioki.ks
+
+YA:
+""
+#ネオ
+[font color=0xab0009 bold=true][quake_text][delay speed=100][if exp="dc.aibou()"]トゥルー行った[else]トゥルー行ってない[endif][resetdelay][free_quake_text][resetfont][p]
+
+""
+Line: 171
+RU:
+NULL
+File: AAAAkarioki.ks
+
+YA:
+""
+#If構文
+[if exp="f.syo == 1"][else]召喚士[endif][p]
+
+
+""
+Line: 176
+RU:
+NULL
+File: AAAAkarioki.ks
+
+YA:
+""
+#If構文
+[if exp="f.hutanari == 1"]ふたなり[else]ちがう[endif][p]
+
+
+""
+Line: 182
+RU:
+NULL
+File: AAAAkarioki.ks
+
+YA:
+""
+#システム変数If構文
+[if exp="sf.hensuu == 1"]この数字[else]この数字以外[endif][p]
+
+""
+Line: 188
+RU:
+NULL
+File: AAAAkarioki.ks
+
+YA:
+""
+#震える
+[quake_text]なれた[free_quake_text][p]
+
+""
+Line: 193
+RU:
+NULL
+File: AAAAkarioki.ks
+
+YA:
+""
+↓フェードインアウト画像[p]
+
+
+""
+Line: 199
+RU:
+NULL
+File: AAAAkarioki.ks
+
+YA:
+""
+#↓拡大手
+
+""
+Line: 212
+RU:
+NULL
+File: AAAAkarioki.ks
+
+YA:
+""
+#↓音量0
+
+
+""
+Line: 220
+RU:
+NULL
+File: AAAAkarioki.ks
+
+YA:
+""
+#途中再生
+
+""
+Line: 229
+RU:
+NULL
+File: AAAAkarioki.ks
+
+YA:
+""
+#メニュー消し
+
+""
+Line: 237
+RU:
+NULL
+File: AAAAkarioki.ks
+
+YA:
+""
+#スキップ消し
+
+""
+Line: 245
+RU:
+NULL
+File: AAAAkarioki.ks
+
+YA:
+""
+#スキップ止め
+
+""
+Line: 253
+RU:
+NULL
+File: AAAAkarioki.ks
+
+YA:
+""
+#フォトボタン消し
+
+""
+Line: 259
+RU:
+NULL
+File: AAAAkarioki.ks
+
+YA:
+""
+#フォトポーズオフ
+
+""
+Line: 267
+RU:
+NULL
+File: AAAAkarioki.ks
+
+YA:
+""
+#でびフォト消し
+
+""
+Line: 273
+RU:
+NULL
+File: AAAAkarioki.ks
+
+YA:
+""
+#固定じゃないポーズ消し(後ろにいる召喚士消し)
+
+""
+Line: 279
+RU:
+NULL
+File: AAAAkarioki.ks
+
+YA:
+""
+#心の声出す
+
+""
+Line: 337
+RU:
+NULL
+File: AAAAkarioki.ks
+
+YA:
+""
+#心の声消す
+
+""
+Line: 344
+RU:
+NULL
+File: AAAAkarioki.ks
+
+YA:
+""
+#ウインドウ表示しながら暗く
+
+""
+Line: 349
+RU:
+NULL
+File: AAAAkarioki.ks
+
+YA:
+""
+#振り子
+
+""
+Line: 426
+RU:
+NULL
+File: AAAAkarioki.ks
+
+YA:
+""
+#キャラ解禁
+
+""
+Line: 439
+RU:
+NULL
+File: AAAAkarioki.ks
+
+YA:
+""
+#でびるん
+イージングってなんだ？[p]
+
+
+
+""
+Line: 19
+RU:
+NULL
+File: AAAA_debi_sample.ks
+
+YA:
+""
+#でびるん
+Ease[p]
+
+
+
+""
+Line: 28
+RU:
+NULL
+File: AAAA_debi_sample.ks
+
+YA:
+""
+#でびるん
+ふーん。いい感じじゃん[p]
+
+
+""
+Line: 37
+RU:
+NULL
+File: AAAA_debi_sample.ks
+
+YA:
+""
+#でびるん
+Linear[p]
+
+
+
+""
+Line: 45
+RU:
+NULL
+File: AAAA_debi_sample.ks
+
+YA:
+""
+#でびるん
+ふーん。緩急がなくてだせぇかも[p]
+
+
+""
+Line: 54
+RU:
+NULL
+File: AAAA_debi_sample.ks
+
+YA:
+""
+#でびるん
+Ease in[p]
+
+
+
+""
+Line: 62
+RU:
+NULL
+File: AAAA_debi_sample.ks
+
+YA:
+""
+#でびるん
+ふーん。初手ゆっくり動くってことか？[p]
+
+
+""
+Line: 71
+RU:
+NULL
+File: AAAA_debi_sample.ks
+
+YA:
+""
+#でびるん
+Ease out[p]
+
+
+
+""
+Line: 79
+RU:
+NULL
+File: AAAA_debi_sample.ks
+
+YA:
+""
+#でびるん
+ん？違いがよくわからなくなってきたぞ[p]
+
+
+""
+Line: 88
+RU:
+NULL
+File: AAAA_debi_sample.ks
+
+YA:
+""
+#でびるん
+Ease in out[p]
+
+
+
+""
+Line: 96
+RU:
+NULL
+File: AAAA_debi_sample.ks
+
+YA:
+""
+#でびるん
+なんか…Easeが無難じゃね？[p]
+
+
+""
+Line: 105
+RU:
+NULL
+File: AAAA_debi_sample.ks
+
+YA:
+""
+#でびるん
+理解したか？ばやちゃお。しっかりゲーム作って[r]オレサマを崇拝し布教を怠るな。さもなくばくたばれ[p]
+
+
+""
+Line: 112
+RU:
+NULL
+File: AAAA_debi_sample.ks
+
+YA:
+""
+#でびるん
+ざぁ～こ♥[p]
+
+
+
+""
+Line: 20
+RU:
+NULL
+File: AAAA_debi_sample2.ks
+
+YA:
+""
+#でびるん
+よわよわ召喚士ィ～[p]
+
+""
+Line: 29
+RU:
+NULL
+File: AAAA_debi_sample2.ks
+
+YA:
+""
+#でびるん
+クフフフ[p]
+
+""
+Line: 36
+RU:
+NULL
+File: AAAA_debi_sample2.ks
+
+YA:
+""
+#でびるん
+ざぁ～こ♥[p]
+
+
+
+""
+Line: 43
+RU:
+NULL
+File: AAAA_debi_sample2.ks
+
+YA:
+""
+#でびるん
+よわよわ召喚士ィ～[p]
+
+""
+Line: 52
+RU:
+NULL
+File: AAAA_debi_sample2.ks
+
+YA:
+""
+#でびるん
+クフフフ[p]
+
+""
+Line: 59
+RU:
+NULL
+File: AAAA_debi_sample2.ks
+
+YA:
+""
+#でびるん
+ざぁ～こ♥[p]
+
+
+
+""
+Line: 66
+RU:
+NULL
+File: AAAA_debi_sample2.ks
+
+YA:
+""
+#でびるん
+よわよわ召喚士ィ～[p]
+
+""
+Line: 75
+RU:
+NULL
+File: AAAA_debi_sample2.ks
+
+YA:
+""
+#でびるん
+クフフフ[p]
+
+""
+Line: 82
+RU:
+NULL
+File: AAAA_debi_sample2.ks
+
+YA:
+""
+#でびるん
+ざぁ～こ♥[p]
+
+
+
+""
+Line: 89
+RU:
+NULL
+File: AAAA_debi_sample2.ks
+
+YA:
+""
+#でびるん
+よわよわ召喚士ィ～[p]
+
+""
+Line: 98
+RU:
+NULL
+File: AAAA_debi_sample2.ks
+
+YA:
+""
+#でびるん
+クフフフ[p]
+
+""
+Line: 105
+RU:
+NULL
+File: AAAA_debi_sample2.ks
+
+YA:
+""
+0周目1日目[p]
+
+
+""
+Line: 3
+RU:
+NULL
+File: AAAA_debug_hensuu.ks
+
+YA:
+""
+#
+通行止めです[wait time=60000]
+
+""
+Line: 3
+RU:
+NULL
+File: ap.ks
