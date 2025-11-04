@@ -1,0 +1,500 @@
+#notKilled
+  {
+    name: 'Ририка',
+    folder: '55',
+    scenario: 'Ririka',
+    difficulty: 'easy',
+    phrase:
+      'Пожалуй, с неё и начнём!<br>Это у неё в руках что?<br>Сейчас в моде такие махофо?',
+    day: 0,
+    cond: f => f.currentLoop >= 2,
+    tutorial: true,
+  },
+  {
+    name: 'Пэйн',
+    folder: '8',
+    scenario: 'pain',
+    difficulty: 'easy',
+    phrase: 'О, да он вроде<br>подходящий для начала!',
+    day: 0,
+    cond: f => f.currentLoop >= 1,
+    tutorial: true,
+  },
+  {
+    name: 'Тинг',
+    folder: '9',
+    scenario: 'ting',
+    difficulty: 'normal',
+    phrase:
+      'Похож на того, что рядом!<br>Выглядит так, будто хочет выбраться наружу, но<br>разве его заперли?',
+    day: 0,
+    cond: f => f.currentLoop >= 1,
+  },
+  {
+    name: 'Джект',
+    folder: '27',
+    scenario: 'ject',
+    difficulty: 'normal',
+    phrase:
+      'Это что, электронное пространство...?<br>Какое-то футуристичное!<br>И одежда у него, похоже, накапливает магию!',
+    day: 0,
+    cond: f => f.currentLoop >= 1,
+  },
+  {
+    name: 'Алиса',
+    folder: '22',
+    scenario: 'Alice',
+    difficulty: 'hard',
+    phrase: 'Проводит эксперимент?<br>Что это она готовит<br>в такой огромной кастрюле?',
+    day: 0,
+    cond: f => f.currentLoop >= 1,
+  },
+  {
+    name: 'Кохаку',
+    folder: '25',
+    scenario: 'kohaku',
+    difficulty: 'easy',
+    phrase:
+      'Неужели та самая знаменитая девятихвостая лиса?<br>Красивая лиса, оглядывающаяся через плечо! Но<br>не в моем вкусе<br>',
+    day: 0,
+    cond: f => f.currentLoop >= 2,
+  },
+  {
+    name: 'Алмаз',
+    folder: '43',
+    scenario: 'Almaz',
+    difficulty: 'hard',
+    phrase:
+      'Играет на пианино!<br>Но из-за кристалла<br>звука не слышно...',
+    day: 0,
+    cond: f => f.currentLoop >= 2,
+  },
+  {
+    name: 'Лай',
+    folder: '58',
+    scenario: 'Lai',
+    difficulty: 'hard',
+    phrase:
+      'Беззаботно греется на солнышке.<br>Выглядит сложным, но<br>неужели такое глупое лицо может быть сильным?',
+    day: 0,
+    cond: f => f.currentLoop >= 2,
+  },
+  {
+    name: 'Лазурит',
+    folder: '47',
+    scenario: 'lapis',
+    difficulty: 'hard',
+    phrase: 'Как-то пристально смотрит<br>Кажется, будто<br>смотрит прямо на меня...',
+    day: 0,
+    cond: f => f.currentLoop >= 3 && f.end_complete == 0,
+  },
+  {
+    name: 'Сапфир',
+    folder: '38',
+    scenario: 'saphir',
+    difficulty: 'easy',
+    phrase: 'Принимает ванну!<br>И всё равно, не стесняясь,<br>давайте вызовем её!',
+    day: 1,
+    cond: f => f.currentLoop >= 1,
+  },
+  {
+    name: 'Марс',
+    folder: '20',
+    scenario: 'marusu',
+    difficulty: 'easy',
+    phrase:
+      'С ним всё в порядке?<br>Он выпил<br>огромное количество алкоголя. Кажется, можно воспользоваться его уязвимостью',
+    day: 1,
+    cond: f => f.currentLoop >= 1 && f.end_complete == 0,
+  },
+  {
+    name: 'Незер',
+    folder: '37',
+    scenario: 'nezeru',
+    difficulty: 'normal',
+    phrase:
+      'Дружно используют парные кружки...<br>Бесит...<br>Вот что значит «смерть похотливым»',
+    prejump: 'syoukan_nezeru.ks',
+    day: 1,
+    cond: f => f.currentLoop >= 1,
+  },
+  {
+    name: 'Луна',
+    folder: '42',
+    scenario: 'runa',
+    difficulty: 'easy',
+    phrase: 'Она из морского племени?<br>Если поджарить, будет вкусно!<br>Поймать её?',
+    day: 1,
+    cond: f => f.currentLoop >= 2,
+  },
+  {
+    name: 'Фууга',
+    folder: '23',
+    scenario: 'fuga',
+    difficulty: 'hard',
+    phrase:
+      'Редко увидишь мечника с двумя мечами.<br>Разве с двумя не неудобно?<br>Строит из себя крутого...',
+    day: 1,
+    cond: f => f.currentLoop >= 2,
+  },
+  {
+    name: 'Чешика',
+    folder: '40',
+    scenario: 'chieshika',
+    difficulty: 'hard',
+    phrase:
+      'Что это с ней...<br>Она не пытается<br>призвать себя сюда?',
+    day: 1,
+    cond: f => f.currentLoop >= 2,
+  },
+  {
+    name: 'Маки',
+    folder: '61',
+    scenario: 'Maki',
+    difficulty: 'easy',
+    phrase:
+      'Что-то записывает?<br>Этот магический круг...похож<br>на тот, что на полу в этом доме...',
+    day: 1,
+    cond: f => f.currentLoop >= 3,
+  },
+  {
+    name: 'Митиа',
+    folder: '39',
+    scenario: 'meteor',
+    difficulty: 'easy',
+    phrase: 'Учится?<br>Давай помешаем ей!<br>Ке-ке!',
+    day: 2,
+    cond: f => f.currentLoop >= 1,
+  },
+  {
+    name: 'Кони',
+    folder: '29',
+    scenario: 'cony',
+    difficulty: 'hard',
+    phrase:
+      'Эта одежда - как у копов!<br>Кажется, она что-то<br>спрашивает у жителей города.',
+    day: 2,
+    cond: f => f.currentLoop >= 1 && f.end_complete == 0,
+  },
+  {
+    name: 'Эмерод',
+    folder: '33',
+    scenario: 'emeroad',
+    difficulty: 'easy',
+    phrase:
+      'Сталкер, что ли?!<br>Самый ужасный мерзавец!<br>Ну-ка, я преподам ему урок!',
+    day: 2,
+    cond: f => f.currentLoop >= 1,
+  },
+  {
+    name: 'Ален',
+    folder: '17',
+    scenario: 'aren',
+    difficulty: 'hard',
+    phrase:
+      'Она...милая!<br>Но я чувствую<br>какую-то опасность.',
+    day: 2,
+    cond: f => f.currentLoop >= 2 && f.end_complete == 0,
+  },
+  {
+    name: 'Минти',
+    folder: '57',
+    scenario: 'minty',
+    difficulty: 'hard',
+    phrase:
+      'Я помню этот магазин!<br>Там продают вкусные пироги.<br>…Ностальгия.',
+    day: 2,
+    cond: f =>
+      f.currentLoop >= 2 && f.blueberry == 1 && f.end_complete == 0,
+  },
+  {
+    name: 'Гаку',
+    folder: '32',
+    scenario: 'Gaku',
+    difficulty: 'hard',
+    phrase:
+      'Стреляет из огромной пушки!<br>И мы собираемся призвать такого?<br>Кажется очень опасным!',
+    day: 2,
+    cond: f => f.currentLoop >= 2 && f.end_complete == 0,
+  },
+  {
+    name: 'Пампти',
+    folder: '34',
+    scenario: 'panpu',
+    difficulty: 'normal',
+    phrase: 'Что это за тип?<br>Что-то слишком близко<br>подошёл, эй...',
+    day: 2,
+    cond: f => f.currentLoop >= 3,
+  },
+  {
+    name: 'Муумуу',
+    folder: '31',
+    scenario: 'muumuu',
+    difficulty: 'hard',
+    phrase:
+      'Магический камень,<br>полный магической силы! Но это...<br>Где-то я её уже видел.',
+    day: 3,
+    cond: f =>
+      // 1周目以降、トゥルーエンドは2キャラ目かつサフィールを通っていない（通ってたらジュエリーピンク）
+      (f.end_complete != 1 && f.currentLoop >= 1) ||
+      (f.end_complete == 1 &&
+        f.finished.length % 3 == 1 &&
+        !f.finished.includes('サフィール')),
+  },
+  {
+    name: 'Руби',
+    folder: '44',
+    scenario: 'Ruby',
+    difficulty: 'hard',
+    phrase: 'Винный погреб!<br>Давайте украдём<br>выдержанное вино!',
+    day: 3,
+    cond: f =>
+      // 1周目以降、トゥルーエンドは3キャラ目
+      (f.end_complete != 1 && f.currentLoop >= 1) ||
+      (f.end_complete == 1 && f.finished.length % 3 == 2),
+  },
+  {
+    name: 'Джевелри Пинк',
+    folder: '54',
+    scenario: 'jewelrypink',
+    difficulty: 'easy',
+    phrase: 'Судя по одежде, горничная?<br>Сделаю её своей слугой!',
+    day: 3,
+    cond: f =>
+      // 1周目以降、トゥルーエンドは2キャラ目、サフィールを通っているのは絶対条件
+      f.finished.includes('サフィール') &&
+      ((f.end_complete != 1 && f.currentLoop >= 1) ||
+        (f.end_complete == 1 && f.finished.length % 3 == 1)),
+  },
+  {
+    name: 'Амуаму',
+    folder: '48',
+    scenario: 'amoamo',
+    difficulty: 'hard',
+    phrase:
+      'Размыто, не видно,<br>но похоже на бассейн.<br>Сейчас модно купаться ночью?',
+    day: 3,
+    cond: f =>
+      // 2周目以降、トゥルーエンドは1キャラ目
+      (f.end_complete != 1 && f.currentLoop >= 2) ||
+      (f.end_complete == 1 && f.finished.length % 3 == 0),
+  },
+  {
+    name: 'Гаурлос',
+    folder: '53',
+    scenario: 'gauru',
+    difficulty: 'hard',
+    phrase:
+      'Что это за жуткий<br>волк в маске...?<br>Выпью всю его MP!',
+    day: 3,
+    cond: f =>
+      f.currentLoop >= 2 &&
+      f.finished.includes('フウガ') &&
+      f.end_complete == 0,
+  },
+  {
+    name: 'Ламия',
+    folder: '52',
+    scenario: 'Lamia',
+    difficulty: 'hard',
+    phrase:
+      'О, это тоже жуткое<br>создание...но с нынешней<br>мощью мы справимся!',
+    day: 3,
+    cond: f =>
+      f.currentLoop >= 2 &&
+      f.finished.includes('ガウルォス') &&
+      f.end_complete == 0,
+  },
+  {
+    name: 'Питер',
+    folder: '59',
+    scenario: 'Peter',
+    difficulty: 'hard',
+    phrase:
+      '…Этот пейзаж, Источник душ?<br>Но странно, почему здесь<br>низшее существо…',
+    day: 3,
+    cond: f =>
+      f.currentLoop >= 3 &&
+      f.finished.length % 3 == 2 &&
+      f.end_complete == 0,
+    prejump: 'syoukan_Peter.ks',
+  },
+
+#killed
+  {
+    name: 'Тинг',
+    folder: '9',
+    scenario: 'ting',
+    difficulty: 'normal',
+    phrase:
+      'Что это за белый комок шерсти...?<br>Выглядит так, будто хочет выбраться наружу, но<br>разве его заперли?',
+    day: 0,
+    cond: _ => 1,
+  },
+  {
+    name: 'Алиса',
+    folder: '22',
+    scenario: 'Alice',
+    difficulty: 'hard',
+    phrase: 'Проводит эксперимент?<br>Что это она готовит<br>в такой огромной кастрюле?',
+    day: 0,
+    cond: _ => 1,
+  },
+  {
+    name: 'Кохаку',
+    folder: '25',
+    scenario: 'kohaku',
+    difficulty: 'easy',
+    phrase:
+      'Неужели та самая знаменитая девятихвостая лиса?<br>Красивая лиса, оглядывающаяся через плечо! Но<br>не в моем вкусе<br>',
+    day: 0,
+    cond: _ => 1,
+  },
+  {
+    name: 'Сапфир',
+    folder: '38',
+    scenario: 'saphir',
+    difficulty: 'easy',
+    phrase: 'Принимает ванну!<br>И всё равно, не стесняясь,<br>давайте вызовем её!',
+    day: 1,
+    cond: _ => 1,
+  },
+  {
+    name: 'Марс',
+    folder: '20',
+    scenario: 'marusu',
+    difficulty: 'easy',
+    phrase:
+      'С ним всё в порядке?<br>Он выпил<br>огромное количество алкоголя. Кажется, можно воспользоваться его уязвимостью',
+    day: 1,
+    cond: _ => 1,
+  },
+  {
+    name: 'Незер',
+    folder: '37',
+    scenario: 'nezeru',
+    difficulty: 'normal',
+    phrase:
+      'Дружно используют парные кружки...<br>Бесит...<br>Вот что значит «смерть похотливым»',
+    prejump: 'syoukan_nezeru.ks',
+    day: 1,
+    cond: _ => 1,
+  },
+  {
+    name: 'Митиа',
+    folder: '39',
+    scenario: 'meteor',
+    difficulty: 'easy',
+    phrase: 'Учится?<br>Давай помешаем ей!<br>Ке-ке!',
+    day: 2,
+    cond: _ => 1,
+  },
+  {
+    name: 'Эмерод',
+    folder: '33',
+    scenario: 'emeroad',
+    difficulty: 'easy',
+    phrase:
+      'Стокер, что ли!?<br>Ну и мерзкий же ты ублюдок!<br>Так, решено, я тебя накажу.',
+    day: 2,
+    cond: _ => 1,
+  },
+  {
+    name: 'Пампти',
+    folder: '34',
+    scenario: 'panpu',
+    difficulty: 'normal',
+    phrase: 'Что это за тип такой?<br>У него лицо просто…<br>Эй, не подходи так близко…',
+    day: 2,
+    cond: _ => 1,
+  },
+  {
+    name: 'Муумуу',
+    folder: '31',
+    scenario: 'muumuu',
+    difficulty: 'hard',
+    phrase:
+      'Да это же магический камень,<br>полный магии! Но погодите…<br>Я где-то уже видел этого парня.',
+    day: 3,
+    cond: _ => 1,
+  },
+  {
+    name: 'Амуаму',
+    folder: '48',
+    scenario: 'amoamo',
+    difficulty: 'hard',
+    phrase:
+      'Размыто, ничего толком не видно,<br>но похоже на бассейн.<br>Что, ночью в него лезть сейчас в моде?',
+    day: 3,
+    cond: f => f.finished.length % 3 >= 1,
+  },
+  {
+    name: 'Ламия',
+    folder: '52',
+    scenario: 'Lamia',
+    difficulty: 'hard',
+    phrase:
+      'О, опять какой-то жуткий<br>тип… Но нынешним нам он<br>по зубам, это точно!',
+    day: 3,
+    cond: f => f.finished.length % 3 >= 2,
+  },
+  {
+    name: 'Питер',
+    folder: '59',
+    scenario: 'Peter',
+    difficulty: 'hard',
+    phrase:
+      '…Что это за место, Источник душ?<br>Но странно, почему здесь<br>какое-то низшее существо…',
+    day: 3,
+    cond: f => f.finished.length % 3 >= 2,
+  },
+
+#return
+  {
+    name: 'BBB',
+    folder: '64',
+    scenario: 'BBB',
+    phrase:
+      'А это у нас Бубу-сан!<br>Что-то от него веет<br>немного страшной аурой…',
+    cond: _ => 1,
+  },
+  {
+    name: 'Амуаму',
+    folder: '48',
+    scenario: 'amoamo',
+    phrase:
+      'Какой милый пижамный<br>костюмчик! Оказывается,<br>среди великих демонов есть и дети.',
+    cond: f => f.finished.length >= 1,
+  },
+  {
+    name: 'Назаар',
+    folder: '73',
+    scenario: 'nazar',
+    phrase:
+      'Я не знаю, что у вас тут произошло,<br>но надеюсь, вы оба<br>сможете помириться.',
+    cond: f => f.finished.length >= 2,
+  },
+  {
+    name: 'Менеко',
+    folder: '76',
+    scenario: 'maneko',
+    phrase:
+      'Кажется, он изучает какие-то документы.<br>Наверное, он какой-то<br>начальник или что-то вроде того.',
+    cond: f => f.finished.length >= 3,
+  },
+  {
+    name: 'D・RED',
+    folder: '77',
+    scenario: 'DRED',
+    phrase:
+      'А это у нас D・RED…<br>Не стоит терять бдительность<br>и нужно быть настороже.',
+    cond: f => f.finished.length >= 4,
+  },
+  {
+    name: 'Хардестер',
+    folder: '78',
+    scenario: 'Hardester',
+    phrase:
+      'Нужно помнить, что<br>не стоит относиться к нему,<br>как к Люциферу-сама…!',
+    cond: f => f.finished.length >= 5,
+  },
