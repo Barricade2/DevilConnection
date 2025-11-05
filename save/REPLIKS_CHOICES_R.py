@@ -2,8 +2,8 @@ import os
 import re
 
 # === НАСТРОЙ ===
-input_file = "SAVE_REPLIKS_CHOICES_EN.txt"  # файл с изменёнными строками
-input_folder = "REPLIKS_R"  # та же папка с исходными .ks файлами
+input_file = "SAVE_REPLIKS_CHOICES_RU.txt"  # файл с изменёнными строками
+input_folder = "app/data/scenario"  # та же папка с исходными .ks файлами
 
 # Считаем все строки из файла с обновлёнными выборками
 updates = []
