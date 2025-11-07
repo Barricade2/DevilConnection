@@ -141,7 +141,7 @@
 [bg  time="300"  method="crossfade"  storage="B11.webp"  wait="false"  ]
 [tb_start_text mode=1 ]
 #ベルフェゴール
-んまぁい！経口摂取でこんなに[r]魔力を摂取できるなんてすげーなー[p]
+んみゃあい！経口摂取でこんなに[r]魔力を摂取できるなんてすげーなー[p]
 [_tb_end_text]
 
 [stopse  time="1000"  buf="5"  fadeout="true"  ]
@@ -177,7 +177,7 @@
 [playbgm  volume="50"  time="0"  loop="true"  storage="16_the_devil_s_power.ogg"  ]
 [tb_start_text mode=1 ]
 #ベルフェゴール
-（な・[wait time=100]・[wait time=100]・[wait time=100]なんだこやつ！？[r]急にオレサマのこと子供扱いしてきやがったぞ！？）[p]
+（な・[wait time=100]・[wait time=100]・[wait time=100]なんだこやつ！？[r]急に俺様のこと子供扱いしてきやがったぞ！？）[p]
 [_tb_end_text]
 
 [reset_camera  time="1"  wait="false"  ]
@@ -242,7 +242,7 @@
 
 [tb_start_text mode=1 ]
 #ベルフェゴール
-（きっと今オレサマが水を差してもブブが悲しむだけだ）[p]
+（きっと今俺様が水を差してもブブが悲しむだけだ）[p]
 [_tb_end_text]
 
 [tb_start_text mode=1 ]
@@ -253,7 +253,7 @@
 [bg  time="300"  method="crossfade"  storage="kuro.webp"  wait="false"  ]
 [tb_start_text mode=1 ]
 #ベルフェゴール
-（[delay speed=100]・・・[resetdelay]オレサマがダメダメなばかりに[r]ブブの評判まで落ちてるだけなのかもしれない）[p]
+（[delay speed=100]・・・[resetdelay]俺様がダメダメなばかりに[r]ブブの評判まで落ちてるだけなのかもしれない）[p]
 [_tb_end_text]
 
 [tb_hide_message_window  ]

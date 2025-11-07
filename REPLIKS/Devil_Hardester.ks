@@ -374,7 +374,7 @@
 [chara_mod  name="コマえる"  time="0"  cross="true"  storage="chara/21/18.png"  ]
 [tb_start_text mode=1 ]
 #クピャドエル
-その運命を[delay speed=100]・・・[resetdelay]デスターさんが[r]手繰り寄せたということですかね[p]
+その運命を[delay speed=100]・・・[resetdelay]デスターさんが先回りして[r]手繰り寄せたということですかね[p]
 [_tb_end_text]
 
 [tb_start_text mode=1 ]
@@ -410,13 +410,19 @@
 [chara_mod  name="コマえる"  time="0"  cross="true"  storage="chara/21/9.png"  ]
 [tb_start_text mode=1 ]
 #クピャドエル
-…それではなぜ、デスターさんは[r]悪魔の皆さんと仲良くなさらないのですか[p]
+ある程度察しはついていましたが、やはり感度の倍増する[r]ゴール旗を仕込んだのもあなたの仕業でしたか…[p]
+[_tb_end_text]
+
+[chara_mod  name="コマえる"  time="0"  cross="true"  storage="chara/21/18.png"  ]
+[tb_start_text mode=1 ]
+#クピャドエル
+けど…ではなぜデスターさんは[r]悪魔の皆さんと仲良くなさらなかったのですか[p]
 [_tb_end_text]
 
 [chara_mod  name="ハーデスター"  time="0"  cross="false"  storage="chara/78/4.png"  ]
 [tb_start_text mode=1 ]
 #ハーデスター
-私が悪役を買うことで悪魔の皆さんが[r]一致団結し、より絆が強固になるとしたら？[p]
+…私が悪役を買うことで悪魔の皆さんが[r]一致団結し、より絆が強固になるとしたら？[p]
 [_tb_end_text]
 
 [chara_mod  name="コマえる"  time="0"  cross="true"  storage="chara/21/29.png"  ]

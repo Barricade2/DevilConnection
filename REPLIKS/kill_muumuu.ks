@@ -556,7 +556,7 @@
 
 [quake  time="300"  count="5"  hmax="3"  wait="false"  ]
 [playse  volume="100"  time="0"  buf="1"  storage="hazikeru.ogg"  ]
-[chara_mod  name="プレイヤー"  time="100"  cross="false"  storage="chara/2/te.png"  ]
+[chara_mod  name="プレイヤー"  time="100"  cross="false"  storage="chara/2/fanatic_1.png"  ]
 [chara_mod  name="ムゥムゥ"  time="0"  cross="false"  storage="chara/31/3.png"  ]
 [tb_start_tyrano_code]
 [keyframe name="muu"]

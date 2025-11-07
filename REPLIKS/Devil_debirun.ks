@@ -163,7 +163,7 @@ D[ruby text="ド"]・[ruby text="レッド"]REDの一件でうまくいったか
 
 [choice2 text1="お手" target1="*wan" text2="ハウス" target2="*ha"]
 
-[zyagan target="*zyagan1,*zyagan1_2serihu" borders="25, 31, 37, 43" focus="成体でびるん"]
+[zyagan target="*zyagan1,*zyagan1_2serihu" borders="25, 31, 37, 43" focus="ベルレヴィ"]
 
 [s  ]
 *zyagan1
@@ -354,7 +354,7 @@ D[ruby text="ド"]・[ruby text="レッド"]REDの一件でうまくいったか
 
 [choice2 text1="くすぐり魔法" target1="*ku" text2="ツノなで魔法" target2="*tu"]
 
-[zyagan target="*zyagan2,*zyagan2_2serihu" borders="25, 31, 37, 43" focus="成体でびるん"]
+[zyagan target="*zyagan2,*zyagan2_2serihu" borders="25, 31, 37, 43" focus="ベルレヴィ"]
 
 [s  ]
 *zyagan2
@@ -998,7 +998,7 @@ D[ruby text="ド"]・[ruby text="レッド"]REDの一件でうまくいったか
 
 [choice2 text1="でこぴん魔法" target1="*deko" text2="なでなで魔法" target2="*nade"]
 
-[zyagan target="*zyagan3,*zyagan3_2serihu" borders="25, 31, 37, 43" focus="成体でびるん"]
+[zyagan target="*zyagan3,*zyagan3_2serihu" borders="25, 31, 37, 43" focus="ベルレヴィ"]
 
 [s  ]
 *zyagan3

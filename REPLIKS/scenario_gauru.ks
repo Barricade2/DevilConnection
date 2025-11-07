@@ -588,6 +588,7 @@
 
 [playse  volume="100"  time="0"  buf="4"  storage="AURA_NG.ogg"  ]
 [chara_show  name="感情オーラ1"  time="1000"  wait="false"  storage="chara/11/moya1-1.png"  width="460"  height="200"  left="232"  top="119"  reflect="false"  ]
+[eval exp="f.gauru1ng=1"]
 [tb_start_text mode=1 ]
 #ガウルォス
 [font face="YOWAKU"][delay speed=300]・・・[resetdelay]過去、弟子にも同じようなことを[r]言われた覚えがある。くっ、どうじでそんなごどをッ[resetfont][p]
@@ -746,7 +747,11 @@
 極めれば仮面を隔てていても視界が脳ミソに[r]流れ込んでくる。今回はそのための目隠しだ[p]
 [_tb_end_text]
 
+[if exp="f.gauru1ng==1"]
+[chara_show  name="感情オーラ1"  time="8000"  wait="false"  storage="chara/11/moya1-1.png"  width="460"  height="200"  left="232"  top="119"  reflect="false"  ]
+[else]
 [chara_show  name="感情オーラ1"  time="8000"  wait="false"  storage="chara/11/moya1.png"  width="460"  height="200"  left="232"  top="119"  reflect="false"  ]
+[endif]
 [chara_show  name="ガウルォス"  time="10000"  wait="false"  storage="chara/53/8.png"  width="800"  height="862"  left="244"  top="30"  reflect="false"  ]
 [chara_show  name="コマでび"  layer="0"  zindex="2"  time="10000"  wait="false"  storage="chara/10/120.png"  width="500"  height="500"  left="-5"  top="244"  reflect="false"  ]
 [playbgm  volume="50"  time="8000"  loop="true"  storage="3_connection_communication_a_loop.ogg"  fadein="true"  ]

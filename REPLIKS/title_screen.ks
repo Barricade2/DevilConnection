@@ -157,6 +157,7 @@ if (sf.loopCount == 0 && !sf.timerStart) sf.timerStart = new Date().toISOString(
 
 [jump  storage="collection.ks"  target=""  ]
 *close_confirm
+[jump  target="*close"  cond="sf.kill!=0"]
 
 [eval exp="TYRANO.kag.tmp.escInTitle=false"]
 

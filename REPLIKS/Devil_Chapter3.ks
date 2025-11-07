@@ -1,5 +1,7 @@
 [_tb_system_call storage=system/_Devil_Chapter3.ks]
 
+[enable_menu_button]
+
 [cm  ]
 [free_layermode  time="0"  wait="true"  ]
 [tb_ptext_hide  time="0"  ]
@@ -60,10 +62,6 @@
 [_tb_end_text]
 
 [tb_hide_message_window  ]
-[tb_start_text mode=1 ]
-#ハーデスター
-[_tb_end_text]
-
 [flash  time="80"  effect="fadeIn"  color="0x000000"  ]
 
 [bg_layermode  name="mahou"  folder="bgimage"  storage="haikei_mahou2.webp"  mode="color-dodge"]
@@ -91,14 +89,14 @@
 [wait  time="800"  ]
 [free_layermode  time="4000"  wait="false"  ]
 [chara_mod  name="ハーデスター"  time="500"  cross="false"  storage="chara/78/13.png"  ]
+[tb_start_text mode=1 ]
+#ハーデスター
+[_tb_end_text]
+
 [fadein_window  time="1000"  ]
 [tb_start_text mode=1 ]
 #ハーデスター
 王よ、[if exp="sf.epilogue == 0][else]またまた[endif]召喚にあずかりました[r]我が名はハーデスター、貴方の使い魔です[p]
-[_tb_end_text]
-
-[tb_start_text mode=1 ]
-#でびるん
 [_tb_end_text]
 
 [tb_start_tyrano_code]
@@ -106,6 +104,10 @@
 [_tb_end_tyrano_code]
 
 [wait  time="350"  ]
+
+[tb_start_text mode=1 ]
+#でびるん
+[_tb_end_text]
 [chara_show  name="コマでび"  layer="0"  zindex="2"  time="0"  wait="false"  storage="chara/10/84_.png"  width="384"  height="400"  left="-22"  top="343"  reflect="false"  ]
 [tb_start_tyrano_code]
 [free_apng name="debi_fuki_show" ]
@@ -142,9 +144,6 @@
 [_tb_end_text]
 
 [tb_hide_message_window  ]
-[tb_start_text mode=1 ]
-#あもあも
-[_tb_end_text]
 
 [flash  time="80"  effect="fadeIn"  color="0x000000"  ]
 
@@ -175,6 +174,9 @@
 [wait  time="800"  ]
 [free_layermode  time="4000"  wait="false"  ]
 [chara_mod  name="あもあも"  time="500"  cross="true"  storage="chara/48/24.png"  ]
+[tb_start_text mode=1 ]
+#あもあも
+[_tb_end_text]
 [fadein_window  time="1000"  ]
 [tb_start_text mode=1 ]
 #あもあも
@@ -347,9 +349,6 @@
 [_tb_end_text]
 
 [tb_hide_message_window  ]
-[tb_start_text mode=1 ]
-#でびるん
-[_tb_end_text]
 
 [flash  time="80"  effect="fadeIn"  color="0x000000"  ]
 
@@ -391,6 +390,9 @@
 [_tb_end_tyrano_code]
 
 [chara_mod  name="BBB"  time="500"  cross="true"  storage="chara/64/37.png"  ]
+[tb_start_text mode=1 ]
+#でびるん
+[_tb_end_text]
 [fadein_window  time="1000"  ]
 [tb_start_text mode=1 ]
 #でびるん
@@ -534,9 +536,6 @@
 [_tb_end_text]
 
 [tb_hide_message_window  ]
-[tb_start_text mode=1 ]
-#ナザール
-[_tb_end_text]
 
 [flash  time="80"  effect="fadeIn"  color="0x000000"  ]
 
@@ -572,6 +571,9 @@
 [playse  volume="100"  time="0"  buf="5"  storage="tori3.ogg"  loop="true"  ]
 [wait  time="800"  ]
 [chara_mod  name="ナザール"  time="0"  cross="false"  storage="chara/73/21.png"  ]
+[tb_start_text mode=1 ]
+#ナザール
+[_tb_end_text]
 [fadein_window  time="500"  ]
 [tb_start_text mode=1 ]
 #ナザール
@@ -750,9 +752,6 @@
 [_tb_end_text]
 
 [tb_hide_message_window  ]
-[tb_start_text mode=1 ]
-#マネコ
-[_tb_end_text]
 
 [flash  time="80"  effect="fadeIn"  color="0x000000"  ]
 
@@ -794,6 +793,9 @@
 [wait  time="800"  ]
 [free_layermode  time="4000"  wait="false"  ]
 [chara_mod  name="マネコ"  time="500"  cross="false"  storage="chara/76/23.png"  ]
+[tb_start_text mode=1 ]
+#マネコ
+[_tb_end_text]
 [fadein_window  time="1000"  ]
 [tb_start_text mode=1 ]
 #マネコ
@@ -1037,10 +1039,6 @@
 [_tb_end_text]
 
 [tb_hide_message_window  ]
-[tb_start_text mode=1 ]
-#D・RED
-[_tb_end_text]
-
 [flash  time="80"  effect="fadeIn"  color="0x000000"  ]
 
 [free_layermode  time="0"  wait="true"  ]
@@ -1083,6 +1081,10 @@
 [wait  time="800"  ]
 [free_layermode  time="4000"  wait="false"  ]
 [chara_mod  name="D・RED"  time="500"  cross="false"  storage="chara/77/29.png"  ]
+[tb_start_text mode=1 ]
+#D・RED
+[_tb_end_text]
+
 [fadein_window  time="1000"  ]
 [tb_start_text mode=1 ]
 #D・RED
@@ -1249,10 +1251,6 @@
 [_tb_end_text]
 
 [tb_hide_message_window  ]
-[tb_start_text mode=1 ]
-#でびるん
-[_tb_end_text]
-
 [flash  time="300"  effect="fadeIn"  color="0x000000"  ]
 
 [chara_hide  name="D・RED"  time="0"  wait="true"  pos_mode="true"  ]
@@ -1273,6 +1271,10 @@
 [flash_off  time="300"  effect="fadeOut"  ]
 
 [wait  time="500"  ]
+[tb_start_text mode=1 ]
+#でびるん
+[_tb_end_text]
+
 [fadein_window  time="1000"  ]
 [tb_start_text mode=1 ]
 #でびるん

@@ -68,7 +68,7 @@
 [jump  cond="f.mp==0"  storage=""  target="*0"  ]
 *100
 
-[playbgm  volume="60"  time="0"  loop="false"  buf="2" storage="1_debirun_clear_jingle.ogg"  ]
+[playbgm  volume="60"  time="0"  loop="false"  buf="2"  storage="1_debirun_clear_jingle.ogg"  ]
 [chara_mod  name="でびるん"  time="0"  cross="false"  storage="chara/1/10.png"  ]
 [jump  cond="f.mp>110"  storage=""  target="*111"  ]
 [tb_start_text mode=4 ]
@@ -188,7 +188,7 @@
 
 [tb_start_text mode=1 ]
 #でびるん
-[font face="kowai"]このまま手駒として[r]扱ってやろうとも思った[delay speed=100]・・・[resetdelay]が[resetfont][p]
+[font face="kowai"]MPが足りずともこのまま手駒として[r]扱ってやろうと思った[delay speed=100]・・・[resetdelay]が[resetfont][p]
 
 [_tb_end_text]
 
@@ -211,19 +211,31 @@
 [tb_free_filter  layer="undefined"  time="1000"  ]
 [tb_start_text mode=1 ]
 #でびるん
+[font face="kowai"]裏切り者め[resetfont][p]
+
+[_tb_end_text]
+
+[tb_start_text mode=1 ]
+#でびるん
+[font face="kowai"]オレサマの一番嫌いなことをしてくれたな？[resetfont][p]
+
+[_tb_end_text]
+
+[tb_start_text mode=1 ]
+#でびるん
 [font face="kowai"]忠誠心の足らぬ信者なぞ側近におけぬ[resetfont][p]
 
 [_tb_end_text]
 
 [tb_start_text mode=1 ]
 #でびるん
-[font face="kowai"]このオレサマが責任もって始末してくれよう[resetfont][p]
+[font face="kowai"]この大悪魔ベルフェゴールが[r]責任もって始末してくれよう[resetfont][p]
 
 [_tb_end_text]
 
 [tb_start_text mode=4 ]
 #でびるん
-[font face="kowai"]悪魔の手を下されること、光栄に思え[resetfont]
+[font face="kowai"]悪魔に手を下されること、光栄に思え[resetfont]
 
 [_tb_end_text]
 

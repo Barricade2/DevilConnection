@@ -4,6 +4,7 @@
 
 [bg  time="0"  method="crossfade"  storage="shiro.webp"  ]
 [bg_loop name="haikei_u"]
+
 [chara_show  name="ネオでび"  time="0"  wait="false"  storage="chara/50/1.png"  width="958"  height="958"  left="162"  top="4"  reflect="false"  ]
 [chara_show  name="ネオでび邪眼"  time="0"  wait="false"  storage="chara/51/1.png"  width="389"  height="234"  left="450"  top="261"  reflect="false"  ]
 [lbgm str="10_time_for_a_decisive_battle.ogg" vol="60" loop="true" time="0" buf="0"]
@@ -127,7 +128,7 @@
 [stopbgm  time="0"  fadeout="true"  ]
 [tb_start_text mode=1 ]
 #クピャドエル
-[font size=75]感[wait time=100]度[wait time=100]良[wait time=100]好[wait time=300][playse  volume="100"  time="0"  buf="3"  storage="666.ogg"  ]那[wait time=400]由[playse  volume="100"  time="0"  buf="3"  storage="666.ogg"  ][wait time=400]多[playse  volume="100"  time="0"  buf="3"  storage="666.ogg"  ][wait time=400]倍[playse  volume="100"  time="0"  buf="3"  storage="666.ogg"  ][wait time=400]魔法です！[resetfont][p]
+[font size=75]感[wait time=100]度[wait time=100]良[wait time=100]好[wait time=300][playse  volume="100"  time="0"  buf="3"  storage="666.ogg"  ]那[wait time=400]由[playse  volume="100"  time="0"  buf="3"  storage="666.ogg"  ][wait time=400]他[playse  volume="100"  time="0"  buf="3"  storage="666.ogg"  ][wait time=400]倍[playse  volume="100"  time="0"  buf="3"  storage="666.ogg"  ][wait time=400]魔法です！[resetfont][p]
 
 
 
@@ -136,7 +137,7 @@
 [chara_mod  name="ネオでび邪眼"  time="0"  cross="false"  storage="chara/51/5.png"  ]
 [tb_start_text mode=4 ]
 #ネオでびるん
-[quake_text][delay speed=100][font size=70]なゆっ、な、那由多ッ！？[resetfont][resetdelay][free_quake_text][wait time=300][r]
+[quake_text][delay speed=100][font size=70]なゆっ、な、那由他ッ！？[resetfont][resetdelay][free_quake_text][wait time=300][r]
 
 [_tb_end_text]
 
@@ -158,6 +159,7 @@
 
 [tb_hide_message_window  ]
 [free_bg_loop]
+
 [free layer=4 name="shiro" time="0"  ]
 
 [tb_start_text mode=1 ]

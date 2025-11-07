@@ -285,8 +285,9 @@
 tf.ngWord = dc.ngWords.some(word => f.name.includes(word))
 [endscript]
 
+[jump  storage="scene1.ks"  target="*input_warui"  cond="f.name.includes('<')"  ]
 [jump  storage="scene1.ks"  target="*input_ng"  cond="dc.ngWords.some(w=>f.name.toLowerCase().includes(w))"  ]
-[jump  storage="scene1.ks"  target="*input_devil"  cond="dc.devilWords.some(w=>f.name.includes(w))"  ]
+[jump  storage="scene1.ks"  target="*input_devil"  cond="dc.devilWords.some(w=>f.name.toUpperCase().includes(w))"  ]
 [jump  storage="scene1.ks"  target="*input_long"  cond="f.name.length>10"  ]
 [jump  storage="scene1.ks"  target="*input_musizu"  cond="f.name=='クピャドエル'"  ]
 [jump  storage="scene1.ks"  target="*input_musizu"  cond="f.name=='くぴゃどえる'"  ]
@@ -306,7 +307,6 @@ tf.ngWord = dc.ngWords.some(word => f.name.includes(word))
 [jump  storage="scene1.ks"  target="*input_akuma"  cond="dc.makaiWords.some(w=>f.name.toLowerCase().includes(w))"  ]
 [jump  storage="scene1.ks"  target="*input_zako"  cond="dc.zakoWords.some(w=>f.name.includes(w))"  ]
 [jump  storage="scene1.ks"  target="*input_kesu"  cond="dc.kesuWords.some(w=>f.name==w)"  ]
-[jump  storage="scene1.ks"  target="*input_warui"  cond="f.name.includes('<')"  ]
 [jump  storage="scene1.ks"  target="*input_coinfirm"  cond="f.name!=''"  ]
 [quake  time="300"  count="5"  hmax="3"  wait="false"  ]
 [playse  volume="100"  time="0"  buf="1"  storage="sasu.ogg"  ]

@@ -746,7 +746,7 @@
 [chara_mod  name="ネゼル"  time="0"  cross="false"  storage="chara/37/12.png"  ]
 [tb_start_text mode=1 ]
 #ネゼル
-[delay speed=300]・・・[resetdelay]ボクのこの眼は先天的のものなんだ[p]
+[delay speed=300]・・・[resetdelay]ボクのこの眼は先天性のものなんだ[p]
 [_tb_end_text]
 
 [tb_start_text mode=1 ]

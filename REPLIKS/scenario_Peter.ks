@@ -142,15 +142,14 @@
 [chara_mod  name="ピーター"  time="0"  cross="false"  storage="chara/59/3.png"  ]
 [tb_start_text mode=1 ]
 #ピーター
-いいんだベルベル。確かに泉の資源を[r]独占しようとする不届き者は僕と同じ[ruby text="ま"]魔[ruby text="けも"]獣がされど[p]
-
+いいんだベルベル。確かに泉の魔力を独占するような[r][ruby text="⠀"]不届き者は僕と同じ[ruby text="ま"]魔[ruby text="けも"]獣がされど、そう言われても仕方ない[p]
 
 [_tb_end_text]
 
 [chara_mod  name="ピーター"  time="0"  cross="false"  storage="chara/59/2.png"  ]
 [tb_start_text mode=1 ]
 #ピーター
-だけどまさかその犯人が邪神だったとはね…[r][ruby text="⠀"]しかもマジリシア中を巻き込むほどの[ruby text="じん"]甚[ruby text="だい"]大な被害[p]
+…だけどまさかその犯人が邪神だったとはね。[r][ruby text="⠀"]しかもマジリシア中を巻き込むほどの[ruby text="じん"]甚[ruby text="だい"]大な被害だ[p]
 
 
 
