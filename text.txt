@@ -1,0 +1,185 @@
+
+scenario_Peter, scenario_gauru, omake_neodebi, mp_hantei_kill, Devil_Hardester, Devil_Chapter3
+
+scenario_Peter
+Удаляем лишний пробел в 144
+0-149 дальше +1
+scenario_Peter: line_next = "0: 0-149, -1: 150-$"
+scenario_gauru: line_next = "0: 0-589, +1: 590-748, +5: 754-$"
+omake_neodebi: line_next = "0: 0-5, +1: 6-160, +2: 161-$"
+mp_hantei_kill: line_next = "0: 0-210, +12: 211-$"
+
+212
+#でびるん
+[font face="kowai"]裏切り者め[resetfont][p]
+
+[_tb_end_text]
+
+218
+#でびるん
+[font face="kowai"]オレサマの一番嫌いなことをしてくれたな？[resetfont][p]
+
+[_tb_end_text]
+
+Devil_Hardester: line_next = "0: 0-411, +6: 412-$"
+
+- 61 удалить (по сути не вставляется)
+#ハーデスター
+[_tb_end_text]
+
+
+📘 Чтение SAVE_REPLIKS.txt потоково...
+📄 Найдено 150 файлов с репликами для замены.
+📝 Chapter1.ks: заменено 32 реплик.
+📝 Chapter1_kill.ks: заменено 24 реплик.
+📝 Chapter2.ks: заменено 54 реплик.
+📝 Chapter2_kill.ks: заменено 21 реплик.
+📝 Chapter3.ks: заменено 52 реплик.
+📝 Chapter3_kill.ks: заменено 25 реплик.
+📝 Chapter4.ks: заменено 26 реплик.
+📝 Chapter4_2kuitomeru.ks: заменено 117 реплик.
+📝 Chapter4_BBB.ks: заменено 66 реплик.
+📝 Chapter4_koukai.ks: заменено 56 реплик.
+📝 Chapter4_trueEND.ks: заменено 90 реплик.
+📝 Chapter4_trueEND2.ks: заменено 99 реплик.
+📝 Chapter4_wedding.ks: заменено 33 реплик.
+📝 Chapter4_wedding2.ks: заменено 58 реплик.
+📝 Chapter4_wedding3.ks: заменено 15 реплик.
+📝 deco.ks: заменено 2 реплик.
+📝 Devil_amoamo.ks: заменено 93 реплик.
+📝 Devil_BBB.ks: заменено 123 реплик.
+📝 Devil_Chapter1.ks: заменено 60 реплик.
+📝 Devil_Chapter2.ks: заменено 52 реплик.
+📝 Devil_Chapter3.ks: заменено 123 реплик.
+📝 Devil_debirun.ks: заменено 136 реплик.
+📝 Devil_DRED.ks: заменено 147 реплик.
+📝 Devil_Hardester.ks: заменено 149 реплик.
+📝 Devil_maneko.ks: заменено 143 реплик.
+📝 Devil_nazar.ks: заменено 219 реплик.
+📝 end.ks: заменено 1 реплик.
+📝 gekizyou_END1.ks: заменено 8 реплик.
+📝 gekizyou_END10.ks: заменено 18 реплик.
+📝 gekizyou_END11.ks: заменено 13 реплик.
+📝 gekizyou_END12.ks: заменено 10 реплик.
+📝 gekizyou_END13.ks: заменено 11 реплик.
+📝 gekizyou_END14.ks: заменено 18 реплик.
+📝 gekizyou_END15.ks: заменено 15 реплик.
+📝 gekizyou_END16.ks: заменено 14 реплик.
+📝 gekizyou_END17.ks: заменено 19 реплик.
+📝 gekizyou_END18.ks: заменено 13 реплик.
+📝 gekizyou_END19.ks: заменено 7 реплик.
+📝 gekizyou_END2.ks: заменено 5 реплик.
+📝 gekizyou_END20.ks: заменено 22 реплик.
+📝 gekizyou_END21.ks: заменено 15 реплик.
+📝 gekizyou_END22.ks: заменено 27 реплик.
+📝 gekizyou_END23.ks: заменено 16 реплик.
+📝 gekizyou_END24.ks: заменено 9 реплик.
+📝 gekizyou_END25.ks: заменено 8 реплик.
+📝 gekizyou_END26.ks: заменено 12 реплик.
+📝 gekizyou_END3.ks: заменено 8 реплик.
+📝 gekizyou_END31.ks: заменено 10 реплик.
+📝 gekizyou_END32.ks: заменено 4 реплик.
+📝 gekizyou_END33.ks: заменено 9 реплик.
+📝 gekizyou_END38.ks: заменено 12 реплик.
+📝 gekizyou_END39.ks: заменено 12 реплик.
+📝 gekizyou_END4.ks: заменено 20 реплик.
+📝 gekizyou_END40.ks: заменено 21 реплик.
+📝 gekizyou_END41.ks: заменено 12 реплик.
+📝 gekizyou_END42.ks: заменено 12 реплик.
+📝 gekizyou_END43.ks: заменено 11 реплик.
+📝 gekizyou_END44.ks: заменено 7 реплик.
+📝 gekizyou_END5.ks: заменено 9 реплик.
+📝 gekizyou_END6.ks: заменено 4 реплик.
+📝 gekizyou_END7.ks: заменено 7 реплик.
+📝 gekizyou_END8.ks: заменено 5 реплик.
+📝 gekizyou_END9.ks: заменено 26 реплик.
+📝 gekizyou_END9_3day.ks: заменено 14 реплик.
+📝 kill_Alice.ks: заменено 81 реплик.
+📝 kill_amoamo.ks: заменено 62 реплик.
+📝 kill_emeroad.ks: заменено 72 реплик.
+📝 kill_kohaku.ks: заменено 80 реплик.
+📝 kill_Lamia.ks: заменено 39 реплик.
+📝 kill_marusu.ks: заменено 83 реплик.
+📝 kill_meteor.ks: заменено 93 реплик.
+📝 kill_muumuu.ks: заменено 92 реплик.
+📝 kill_nezeru.ks: заменено 66 реплик.
+📝 kill_panpu.ks: заменено 90 реплик.
+📝 kill_Peter.ks: заменено 79 реплик.
+📝 kill_saphir.ks: заменено 112 реплик.
+📝 kill_ting.ks: заменено 79 реплик.
+📝 kupya.ks: заменено 95 реплик.
+📝 kupya_1.ks: заменено 2 реплик.
+📝 kupya_2.ks: заменено 2 реплик.
+📝 kupya_3.ks: заменено 3 реплик.
+📝 kupya_tap_no.ks: заменено 13 реплик.
+📝 loop_Chapter1.ks: заменено 187 реплик.
+📝 loop_Chapter2.ks: заменено 48 реплик.
+📝 loop_Chapter3.ks: заменено 167 реплик.
+📝 loop_Chapter4.ks: заменено 155 реплик.
+📝 loop_kupya_1.ks: заменено 29 реплик.
+📝 loop_kupya_2.ks: заменено 7 реплик.
+📝 loop_kupya_3.ks: заменено 72 реплик.
+📝 loop_kupya_talk.ks: заменено 155 реплик.
+📝 loop_scene1.ks: заменено 45 реплик.
+📝 mp_0.ks: заменено 16 реплик.
+📝 mp_hantei1.ks: заменено 27 реплик.
+📝 mp_hantei2.ks: заменено 45 реплик.
+📝 mp_hantei3.ks: заменено 79 реплик.
+📝 mp_hantei4.ks: заменено 24 реплик.
+📝 mp_hantei_kill.ks: заменено 33 реплик.
+📝 mp_kill.ks: заменено 121 реплик.
+📝 omake_amo.ks: заменено 23 реплик.
+📝 omake_BBB.ks: заменено 31 реплик.
+📝 omake_debi.ks: заменено 36 реплик.
+📝 omake_DRED.ks: заменено 19 реплик.
+📝 omake_gauru.ks: заменено 3 реплик.
+📝 omake_geki.ks: заменено 34 реплик.
+📝 omake_Hardester.ks: заменено 8 реплик.
+📝 omake_koumori.ks: заменено 36 реплик.
+📝 omake_maneko.ks: заменено 14 реплик.
+📝 omake_nazar.ks: заменено 31 реплик.
+📝 omake_neodebi.ks: заменено 17 реплик.
+📝 omake_yume_debi.ks: заменено 17 реплик.
+📝 omake_yume_kupya.ks: заменено 46 реплик.
+📝 pain_skip.ks: заменено 14 реплик.
+📝 PV.ks: заменено 43 реплик.
+📝 scenario_Alice.ks: заменено 89 реплик.
+📝 scenario_Almaz.ks: заменено 99 реплик.
+📝 scenario_amoamo.ks: заменено 126 реплик.
+📝 scenario_aren.ks: заменено 87 реплик.
+📝 scenario_chieshika.ks: заменено 113 реплик.
+📝 scenario_cony.ks: заменено 97 реплик.
+📝 scenario_emeroad.ks: заменено 92 реплик.
+📝 scenario_fuga.ks: заменено 92 реплик.
+📝 scenario_Gaku.ks: заменено 101 реплик.
+📝 scenario_gauru.ks: заменено 167 реплик.
+📝 scenario_ject.ks: заменено 82 реплик.
+📝 scenario_jewelrypink.ks: заменено 139 реплик.
+📝 scenario_kohaku.ks: заменено 80 реплик.
+📝 scenario_Lai.ks: заменено 94 реплик.
+📝 scenario_Lamia.ks: заменено 108 реплик.
+📝 scenario_lapis.ks: заменено 76 реплик.
+📝 scenario_Maki.ks: заменено 117 реплик.
+📝 scenario_marusu.ks: заменено 96 реплик.
+📝 scenario_meteor.ks: заменено 105 реплик.
+📝 scenario_minty.ks: заменено 81 реплик.
+📝 scenario_muumuu.ks: заменено 111 реплик.
+📝 scenario_nezeru.ks: заменено 126 реплик.
+📝 scenario_pain.ks: заменено 56 реплик.
+📝 scenario_panpu.ks: заменено 113 реплик.
+📝 scenario_Peter.ks: заменено 143 реплик.
+📝 scenario_Ririka.ks: заменено 65 реплик.
+📝 scenario_Ruby.ks: заменено 183 реплик.
+📝 scenario_runa.ks: заменено 80 реплик.
+📝 scenario_saphir.ks: заменено 115 реплик.
+📝 scenario_ting.ks: заменено 80 реплик.
+📝 scene1.ks: заменено 77 реплик.
+📝 tenkai.ks: заменено 123 реплик.
+📝 AAAAkarioki.ks: заменено 46 реплик.
+📝 AAAA_debi_sample.ks: заменено 12 реплик.
+📝 AAAA_debi_sample2.ks: заменено 12 реплик.
+📝 AAAA_debug_hensuu.ks: заменено 1 реплик.
+📝 ap.ks: заменено 1 реплик.
+
+✅ Всего заменено 8589 реплик.
+
