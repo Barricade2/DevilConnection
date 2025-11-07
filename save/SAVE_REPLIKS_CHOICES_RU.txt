@@ -15,7 +15,7 @@
 [choice2 text1="Магия щекотки" target1="*ku" text2="Магия поглаживания рогов" target2="*tu"], Line: 355, File: Devil_debirun.ks
 [choice2 text1="Магия щелбана" target1="*deko" text2="Магия поглаживания" target2="*nade"], Line: 999, File: Devil_debirun.ks
 [choice2 text1="Алкогольная магия" target1="*aru" text2="Магия массажа" target2="*ma"], Line: 520, File: Devil_DRED.ks
-[choice2 text1="Зажигательная магия" target1="*si" text2="Секси магия" target2="*bu"], Line: 520, File: Devil_Hardester.ks
+[choice2 text1="Зажигательная магия" target1="*si" text2="Секси магия" target2="*bu"], Line: 526, File: Devil_Hardester.ks
 [choice2 text1="/Сюда!\" target1="*ue" text2="\\Сюда!/" target2="*shita"], Line: 95, File: Devil_maneko.ks
 [choice2 text1="Хвалить" target1="*home" text2="Магия поглаживания" target2="*hure"], Line: 473, File: Devil_maneko.ks
 [choice2 text1="Магия оберегающей ленты" target1="*oma" text2="Направить зеркало" target2="*kaga"], Line: 182, File: Devil_nazar.ks
@@ -111,9 +111,9 @@
 [choice2 text1="[Перегрев]" target1="*Overheat" text2="[Сон]" target2="*Sleep" face="HeadUpDaisy"], Line: 1051, File: scenario_Gaku.ks
 [choice2 text1="Угостить соком" target1="*ju" text2="Магия барьера" target2="*bari"], Line: 1314, File: scenario_Gaku.ks
 [choice2 text1="Кивнуть" target1="*yes" text2="…" target2="*no" y=500], Line: 379, File: scenario_gauru.ks
-[choice2 text1="Прыжок" target1="*jump" text2="Присесть" target2="*sya"], Line: 818, File: scenario_gauru.ks
-[choice2 text1="Магия связывания" target1="*ko" text2="Магия травмы" graphic2="black" target2="*to"], Line: 1645, File: scenario_gauru.ks
-[choice2 text1="Магия связывания" target1="*ko" text2="???" graphic2="black" disabled2="true"], Line: 1649, File: scenario_gauru.ks
+[choice2 text1="Прыжок" target1="*jump" text2="Присесть" target2="*sya"], Line: 823, File: scenario_gauru.ks
+[choice2 text1="Магия связывания" target1="*ko" text2="Магия травмы" graphic2="black" target2="*to"], Line: 1650, File: scenario_gauru.ks
+[choice2 text1="Магия связывания" target1="*ko" text2="???" graphic2="black" disabled2="true"], Line: 1654, File: scenario_gauru.ks
 [choice2 text1="Сорвать одежду" target1="*fuku" text2="Магия горячего ветра" target2="*ne"], Line: 103, File: scenario_ject.ks
 [choice2 text1="Спасти" target1="*ru" text2="Не спасать" target2="*nai"], Line: 453, File: scenario_ject.ks
 [choice2 text1="Связать" target1="kousoku" text2="Магия щекотки" target2="*kusu"], Line: 694, File: scenario_ject.ks
@@ -158,13 +158,13 @@
 [choice2 text1="Настоящее имя" target1="*na" text2="Настоящие чувства" target2="*ki"], Line: 473, File: scenario_panpu.ks
 [choice2 text1="Люблю, люблю гипноз" target1="*suki" text2="Обнимаю, обнимаю гипноз" target2="*gyu"], Line: 785, File: scenario_panpu.ks
 [choice2 text1="Погладить рога" target1="*tuno" text2="Ущипнуть за уши" target2="*mimi"], Line: 1241, File: scenario_panpu.ks
-[choice2 text1="Кивнуть" target1="*yes" text2="…" target2="*no" y=500], Line: 500, File: scenario_Peter.ks
-[choice2 text1="Магия фури-фури" target1="*1" text2="Магия заточения" target2="*2"], Line: 771, File: scenario_Peter.ks
-[choice2 text1="Вельфегор" target1="*shin" text2="Запретная магия" target2="*kinki" graphic2="black" y=500], Line: 943, File: scenario_Peter.ks
-[choice2 text1="Вельфегор" target1="*shin" text2="???" graphic2="black" disabled2="true" y=500], Line: 947, File: scenario_Peter.ks
-[choice2 text1="???" graphic1="disabled" disabled1="true" text2="???" graphic2="black" disabled2="true" y=500], Line: 953, File: scenario_Peter.ks
-[choice2 text1="Назвать истинное имя" target1="*shin" text2="&tf.text2" target2="*kinki2" graphic2="kinki" color2="red" color_hover2="black"], Line: 1267, File: scenario_Peter.ks
-[choice2 text1="???" graphic1="disabled" disabled1="true" text2="&tf.text2" target2="*kinki2" graphic2="kinki" color2="red" color_hover2="black"], Line: 1271, File: scenario_Peter.ks
+[choice2 text1="Кивнуть" target1="*yes" text2="…" target2="*no" y=500], Line: 499, File: scenario_Peter.ks
+[choice2 text1="Магия фури-фури" target1="*1" text2="Магия заточения" target2="*2"], Line: 770, File: scenario_Peter.ks
+[choice2 text1="Вельфегор" target1="*shin" text2="Запретная магия" target2="*kinki" graphic2="black" y=500], Line: 942, File: scenario_Peter.ks
+[choice2 text1="Вельфегор" target1="*shin" text2="???" graphic2="black" disabled2="true" y=500], Line: 946, File: scenario_Peter.ks
+[choice2 text1="???" graphic1="disabled" disabled1="true" text2="???" graphic2="black" disabled2="true" y=500], Line: 952, File: scenario_Peter.ks
+[choice2 text1="Назвать истинное имя" target1="*shin" text2="&tf.text2" target2="*kinki2" graphic2="kinki" color2="red" color_hover2="black"], Line: 1266, File: scenario_Peter.ks
+[choice2 text1="???" graphic1="disabled" disabled1="true" text2="&tf.text2" target2="*kinki2" graphic2="kinki" color2="red" color_hover2="black"], Line: 1270, File: scenario_Peter.ks
 [choice2 text1="Сладко-кислая магия" target1="ama" text2="Вонючая магия" target2="*kusa"], Line: 220, File: scenario_Ruby.ks
 [choice2 text1="Парить вверху" target1="ue" text2="Присесть на землю" target2="*sya"], Line: 658, File: scenario_Ruby.ks
 [choice2 text1="Магия летучей мыши" target1="kou" text2="Провокационная магия" target2="*tyo"], Line: 875, File: scenario_Ruby.ks
@@ -183,5 +183,3 @@
 [choice2 text1="Заключить контракт" target1="*yes" text2="Не заключать контракт" target2="*no" y=500], Line: 226, File: scene1.ks
 [choice2 text1="Заключить контракт" target1="*yes" text2="Не заключать контракт" target2="*no" graphic2="disabled" color2="0x989898" disabled2="true"  y=500], Line: 231, File: scene1.ks
 [choice2 text1="Станем друзьями" target1="*partner_" text2="Давай поженимся" target2="*wedding_"], Line: 1120, File: tenkai.ks
-[choice2 text1="Заключить контракт" target1="*yes" text2="Не заключать контракт" target2="*no" y=500], Line: 228, File: _preview.ks
-[choice2 text1="Заключить контракт" target1="*yes" text2="Не заключать контракт" target2="*no" graphic2="disabled" color2="0x989898" disabled2="true"  y=500], Line: 233, File: _preview.ks

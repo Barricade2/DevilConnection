@@ -42,3 +42,11 @@ f.phrase = 'Этот существо мне больше не нужен!';
 Line: 89, File: syoukan_k.ks
 f.phrase = 'Как-то всё расплывчато…<br>Плохо видно…';
 Line: 93, File: syoukan_k.ks
+[tb_ptext_show  name="syoukan_devi_phrase"  x="92"  y="96"  size="33"  color="0xffffff"  time="100"  anim="false"  face="craftmincho"  text="&tf.tipsList[f.tips++%tf.tipsList.length]"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+Line: 21, File: syoukan_k.ks
+[tb_ptext_show  name="syoukan_devi_phrase"  x="85"  y="114"  size="33"  color="0xffffff"  time="100"  anim="false"  face="craftmincho"  text="・・・"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+Line: 41, File: syoukan_k.ks
+[tb_ptext_show  name="syoukan_devi_phrase"  x="85"  y="114"  size="33"  color="0xffffff"  time="100"  anim="false"  face="craftmincho"  text="Куда это ты запропастился, а?<br>Не заставляй Великого Меня ждать!"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+Line: 46, File: syoukan_k.ks
+[tb_ptext_show  name="syoukan_devi_phrase"  x="88"  y="114"  size="33"  color="0xffffff"  time="100"  anim="false"  face="craftmincho"  text="Закончил?<br>Хе, не заставляй Великого Меня ждать, понял?"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+Line: 67, File: syoukan_k.ks

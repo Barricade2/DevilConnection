@@ -12529,7 +12529,7 @@ YA:
 #Девилун
 
 ""
-Line: 14
+Line: 16
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -12540,7 +12540,7 @@ YA:
 Итак! С этого момента![r][ruby text="ジェネ"]Се[ruby text="ラル"]мь[ruby text="セブ"]Ве[ruby text="ン"]ли[ruby text="しん"]ки[ruby text="ぼく"]х Демонов - собрание для сближения![p]
 
 ""
-Line: 35
+Line: 37
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -12551,7 +12551,7 @@ YA:
 Вместо Доэля, ведущим буду я...[r]Вельфегор, он же Дэвилун![p]
 
 ""
-Line: 40
+Line: 42
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -12562,7 +12562,7 @@ YA:
 Хм-м[p]
 
 ""
-Line: 46
+Line: 48
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -12573,7 +12573,7 @@ YA:
 Доэль, ты там стой и раскайся![p]
 
 ""
-Line: 51
+Line: 53
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -12584,17 +12584,7 @@ YA:
 Ну что же! Будем вызывать их одного за другим![p]
 
 ""
-Line: 57
-RU:
-NULL
-File: Devil_Chapter3.ks
-
-YA:
-""
-#Хадестар
-
-""
-Line: 63
+Line: 59
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -12605,7 +12595,7 @@ YA:
 О, [if exp="sf.epilogue == 0][else]снова[endif] удостоился быть призванным.[r]Имя мне Хардестар, я твой фамильяр.[p]
 
 ""
-Line: 95
+Line: 97
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -12615,7 +12605,7 @@ YA:
 #Девилун
 
 ""
-Line: 100
+Line: 108
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -12626,7 +12616,7 @@ YA:
 Появился с приторными речами, сегодняшний герой…[p]
 
 ""
-Line: 123
+Line: 125
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -12637,7 +12627,7 @@ YA:
 Благодарю за предоставленную мне сегодня возможность.[r]Выражаю свою признательность.[p]
 
 ""
-Line: 128
+Line: 130
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -12648,7 +12638,7 @@ YA:
 В мире демонов ты все время молчал, да-а?[r]Воспользуйся этим и подружись со всеми демонами.[p]
 
 ""
-Line: 134
+Line: 136
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -12659,7 +12649,7 @@ YA:
 Да, ради короля я [if exp="sf.epilogue == 0][else]сколько угодно раз[endif] постараюсь понять отношения между всеми[r]и приложу все усилия для углубления дружбы.[p]
 
 ""
-Line: 139
+Line: 141
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -12669,7 +12659,7 @@ YA:
 #Амуаму
 
 ""
-Line: 145
+Line: 177
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -12680,7 +12670,7 @@ YA:
 Умю-юн, добрый вечерок♥[p]
 
 ""
-Line: 179
+Line: 181
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -12691,7 +12681,7 @@ YA:
 Эй-эй,[r]вечеринка будет?[p]
 
 ""
-Line: 184
+Line: 186
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -12703,7 +12693,7 @@ YA:
 
 
 ""
-Line: 192
+Line: 194
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -12714,7 +12704,7 @@ YA:
 Что это за гора тряпок?[p]
 
 ""
-Line: 199
+Line: 201
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -12725,7 +12715,7 @@ YA:
 Вельбо хотел устроить пижамную вечеринку,[r]поэтому я приготовила одежду для всех.[p]
 
 ""
-Line: 205
+Line: 207
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -12736,7 +12726,7 @@ YA:
 Дагья! Асмодеус![r]Ты все понимаешь![p]
 
 ""
-Line: 220
+Line: 222
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -12747,7 +12737,7 @@ YA:
 Стой, откуда ты это знаешь?[p]
 
 ""
-Line: 241
+Line: 243
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -12758,7 +12748,7 @@ YA:
 Это для Вельбо и [r][emb exp="f.name"][p]
 
 ""
-Line: 247
+Line: 249
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -12769,7 +12759,7 @@ YA:
 А для Купя-тян…[r]Аму наденет.[p]
 
 ""
-Line: 255
+Line: 257
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -12780,7 +12770,7 @@ YA:
 [font size=50]Фу-фун!?!?![resetfont][p]
 
 ""
-Line: 260
+Line: 262
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -12791,7 +12781,7 @@ YA:
 Не двигайся, ладно?[p]
 
 ""
-Line: 276
+Line: 278
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -12802,7 +12792,7 @@ YA:
 Купя-ан! Не хочу![r]Уне-уне холодное![p]
 
 ""
-Line: 281
+Line: 283
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -12813,7 +12803,7 @@ YA:
 Умю… Купя-тян такая[r]мягкая и теплая.[p]
 
 ""
-Line: 286
+Line: 288
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -12824,7 +12814,7 @@ YA:
 [font size=50]Купяааааааан![resetfont][p]
 
 ""
-Line: 293
+Line: 295
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -12835,7 +12825,7 @@ YA:
 [delay speed=300]...[resetdelay]Теперь Доэл поразмыслит.[p]
 
 ""
-Line: 308
+Line: 310
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -12846,7 +12836,7 @@ YA:
 Что случилось? Падший ангел.[p]
 
 ""
-Line: 318
+Line: 320
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -12857,7 +12847,7 @@ YA:
 Купядоэл и Асмодеус, хоть и являются ангелом и демоном,[r]но хорошо ладят друг с другом.[p]
 
 ""
-Line: 324
+Line: 326
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -12868,7 +12858,7 @@ YA:
 У тебя это так выглядит?[p]
 
 ""
-Line: 332
+Line: 334
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -12879,7 +12869,7 @@ YA:
 Да, я подумал, что мне тоже следует брать с них пример.[p]
 
 ""
-Line: 338
+Line: 340
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -12890,7 +12880,7 @@ YA:
 Хм… ну, если так,[r]то пусть будет так.[p]
 
 ""
-Line: 344
+Line: 346
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -12900,7 +12890,7 @@ YA:
 #Девилун
 
 ""
-Line: 350
+Line: 352
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -12911,7 +12901,7 @@ YA:
 Эй, Бубу![p]
 
 ""
-Line: 395
+Line: 397
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -12922,7 +12912,7 @@ YA:
 …Вель,[emb exp="f.name"][p]
 
 ""
-Line: 401
+Line: 403
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -12933,7 +12923,7 @@ YA:
 И Хардестар…[r]Тут какие-то странные вещи творятся.[p]
 
 ""
-Line: 409
+Line: 411
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -12944,7 +12934,7 @@ YA:
 Ну что, Бубу! Как и говорил,[r]все стало замечательно, да?[p]
 
 ""
-Line: 414
+Line: 416
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -12955,7 +12945,7 @@ YA:
 …Да, все выглядят[r]освеженными. Хорошо поработал.[p]
 
 ""
-Line: 420
+Line: 422
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -12966,7 +12956,7 @@ YA:
 Хе-хе-хе♥[p]
 
 ""
-Line: 426
+Line: 428
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -12977,7 +12967,7 @@ YA:
 И все же, этот Люцифер пал,[r]чтобы встретиться с [emb exp="f.name"]…[p]
 
 ""
-Line: 432
+Line: 434
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -12989,7 +12979,7 @@ YA:
 
 
 ""
-Line: 438
+Line: 440
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13000,7 +12990,7 @@ YA:
 …В любом случае,[emb exp="f.name"] похоже,[r]обладает настоящей силой.[p]
 
 ""
-Line: 445
+Line: 447
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13011,7 +13001,7 @@ YA:
 Ну да, [emb exp="f.name"] - [r]самый крутой напарник, которым я горжусь![p]
 
 ""
-Line: 460
+Line: 462
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13022,7 +13012,7 @@ YA:
 Впредь углубляйте свою связь [r]как хорошие партнеры.[p]
 
 ""
-Line: 465
+Line: 467
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13033,7 +13023,7 @@ YA:
 Вот, для сегодняшнего пира я заставил главного повара [r]из моих подчиненных приготовить еду. Ее много, так что ешь вволю.[p]
 
 ""
-Line: 477
+Line: 479
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13044,7 +13034,7 @@ YA:
 Дагья! Пицца с райскими яблоками! Главный повар из подчиненных... [r]Значит, это сделал тот ангел падший, похожий на птицу?[p]
 
 ""
-Line: 484
+Line: 486
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13055,7 +13045,7 @@ YA:
 Ну, в его поведении есть что-то неприятное, но [r]готовит он первоклассно... Это я признаю.[p]
 
 ""
-Line: 499
+Line: 501
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13066,7 +13056,7 @@ YA:
 Он хороший знаток в мире демонов, где нет культуры еды... [r]Я бы даже сказал, мой напарник.[p]
 
 ""
-Line: 506
+Line: 508
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13078,7 +13068,7 @@ YA:
 
 
 ""
-Line: 513
+Line: 515
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13089,7 +13079,7 @@ YA:
 Ты что, [r]до сих пор ничего не ел?[p]
 
 ""
-Line: 519
+Line: 521
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13100,7 +13090,7 @@ YA:
 Поскольку от еды низкая скорость подачи магической силы... [r]У меня не было возможности есть.[p]
 
 ""
-Line: 525
+Line: 527
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13111,7 +13101,7 @@ YA:
 [ruby text="⠀"]Не знать радости еды... Какая жалость. [r]Тогда позвольте мне составить вам компанию.[p]
 
 ""
-Line: 531
+Line: 533
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13121,7 +13111,7 @@ YA:
 #Назаар
 
 ""
-Line: 537
+Line: 574
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13132,7 +13122,7 @@ YA:
 Унуну... Как же это досадно, что меня дважды [r]вызвали в такую тесную комнату...[p]
 
 ""
-Line: 576
+Line: 578
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13143,7 +13133,7 @@ YA:
 Леви! Мы все собираемся устроить [r]пижамную вечеринку![p]
 
 ""
-Line: 591
+Line: 593
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13155,7 +13145,7 @@ YA:
 
 
 ""
-Line: 597
+Line: 599
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13167,7 +13157,7 @@ YA:
 
 
 ""
-Line: 613
+Line: 615
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13179,7 +13169,7 @@ YA:
 
 
 ""
-Line: 622
+Line: 624
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13190,7 +13180,7 @@ YA:
 Да ладно тебе, давай поленимся вместе, [r]Леви.[p]
 
 ""
-Line: 639
+Line: 641
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13201,7 +13191,7 @@ YA:
 Раз ты так говоришь... [r]Тогда я не против присоединиться... но...[p]
 
 ""
-Line: 645
+Line: 647
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13212,7 +13202,7 @@ YA:
 Кстати, скоро у тебя наступит период смены рогов, да? [r]Не чешется? Может, сделаю тебе что-нибудь, как в прошлый раз?[p]
 
 ""
-Line: 660
+Line: 662
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13223,7 +13213,7 @@ YA:
 [font size=50]Что?! Ты должен держать это в секрете![resetfont][p]
 
 ""
-Line: 678
+Line: 680
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13234,7 +13224,7 @@ YA:
 Ой, извини. [r]Забудь-лучом.[p]
 
 ""
-Line: 684
+Line: 686
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13245,7 +13235,7 @@ YA:
 Ч-ч-что это?[p]
 
 ""
-Line: 696
+Line: 698
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13256,7 +13246,7 @@ YA:
 Кажется, я вас уже встречал раньше.[p]
 
 ""
-Line: 702
+Line: 704
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13267,7 +13257,7 @@ YA:
 Когда вы оба касались рогов за занавеской [r]и проводили время в медовом месяце.[p]
 
 ""
-Line: 707
+Line: 709
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13278,7 +13268,7 @@ YA:
 Ха?! Э... э-это не то, что ты думаешь![p]
 
 ""
-Line: 715
+Line: 717
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13290,7 +13280,7 @@ YA:
 
 
 ""
-Line: 721
+Line: 723
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13301,7 +13291,7 @@ YA:
 [font size=80]Я тебя уничтожу...[resetfont][p]
 
 ""
-Line: 730
+Line: 732
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13312,7 +13302,7 @@ YA:
 Погоди, Леви, он только начал общение, [r]у него плохо получается общаться, прости его.[p]
 
 ""
-Line: 747
+Line: 749
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13322,7 +13312,7 @@ YA:
 #Манеко
 
 ""
-Line: 753
+Line: 796
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13333,7 +13323,7 @@ YA:
 Как всегда, тесный домик.[p]
 
 ""
-Line: 798
+Line: 800
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13344,7 +13334,7 @@ YA:
 Все, кого вызывают, сразу [r]ворчат, как же это раздражает.[p]
 
 ""
-Line: 804
+Line: 806
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13355,7 +13345,7 @@ YA:
 ...[p]
 
 ""
-Line: 810
+Line: 812
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13366,7 +13356,7 @@ YA:
 Что такое? [r]Есть что-то еще, что ты хочешь сказать?[p]
 
 ""
-Line: 816
+Line: 818
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13377,7 +13367,7 @@ YA:
 Ты, там. [r]Эээ... [emb exp="f.name"]?[p]
 
 ""
-Line: 822
+Line: 824
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13388,7 +13378,7 @@ YA:
 Я выражаю тебе особую благодарность.[p]
 
 ""
-Line: 827
+Line: 829
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13399,7 +13389,7 @@ YA:
 После этого у Его Высочества как будто вывели яд, [r]и исчезла вся напряженная атмосфера.[p]
 
 ""
-Line: 833
+Line: 835
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13410,7 +13400,7 @@ YA:
 Вы кое-что умеете![p]
 
 ""
-Line: 838
+Line: 840
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13421,7 +13411,7 @@ YA:
 Да ну, вот оно что![r]Хм, не думал, что доживу до дня, когда меня поблагодарят.[p]
 
 ""
-Line: 844
+Line: 846
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13432,7 +13422,7 @@ YA:
 И… где же этот ангел?[p]
 
 ""
-Line: 869
+Line: 871
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13443,7 +13433,7 @@ YA:
 Насчет Купя-тян?[r] Она сейчас занята.[p]
 
 ""
-Line: 880
+Line: 882
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13454,7 +13444,7 @@ YA:
 О, Аму.[r] Что-то ты выглядишь очень весело.[p]
 
 ""
-Line: 885
+Line: 887
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13465,7 +13455,7 @@ YA:
 Кстати, насчет дела, о котором ты спрашивала…[r] Как и обещала, я тебе помогу![p]
 
 ""
-Line: 891
+Line: 893
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13477,7 +13467,7 @@ YA:
 
 
 ""
-Line: 898
+Line: 900
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13488,7 +13478,7 @@ YA:
 Этот коронный фразочка была такой милой![p]
 
 ""
-Line: 905
+Line: 907
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13499,7 +13489,7 @@ YA:
 Уня… Ты…[r] Как ты это увидела?[p]
 
 ""
-Line: 914
+Line: 916
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13510,7 +13500,7 @@ YA:
 С тех пор, как ты впервые была призвана в эту комнату,[r] этот Клионе следил за тобой.[p]
 
 ""
-Line: 922
+Line: 924
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13522,7 +13512,7 @@ YA:
 
 
 ""
-Line: 939
+Line: 941
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13533,7 +13523,7 @@ YA:
 Умю-мю-мю-мю-вербоно,[r] я видела все твои похотливые позы.[p]
 
 ""
-Line: 956
+Line: 958
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13544,7 +13534,7 @@ YA:
 [font size=50]Что такое ЭЭЭЭЭччи![resetfont][p]
 
 ""
-Line: 962
+Line: 964
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13555,7 +13545,7 @@ YA:
 [font size=50]Что!? Нет! Это недоразумение![resetfont][r] Тот, кто следит за тобой без твоего ведома, — извращенец![p]
 
 ""
-Line: 979
+Line: 981
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13566,7 +13556,7 @@ YA:
 [font size=50]Этот похотливый Бельфегор![resetfont][p]
 
 ""
-Line: 986
+Line: 988
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13578,7 +13568,7 @@ YA:
 
 
 ""
-Line: 1016
+Line: 1018
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13589,7 +13579,7 @@ YA:
 [font size=50]Отвали отсюда!!![resetfont][p]
 
 ""
-Line: 1034
+Line: 1036
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13599,7 +13589,7 @@ YA:
 #D・RED
 
 ""
-Line: 1040
+Line: 1084
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13610,7 +13600,7 @@ YA:
 Га-ха-ха! Эй, мелкий песик![r] Это празднование успешной операции?[p]
 
 ""
-Line: 1087
+Line: 1089
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13621,7 +13611,7 @@ YA:
 Тц, ты выглядишь очень довольным…[r] Не думал, что у тебя, всегда злого, есть такая сторона.[p]
 
 ""
-Line: 1093
+Line: 1095
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13632,7 +13622,7 @@ YA:
 Что, что? Этот жнец…[r] Похоже, он стал собакой мелкого пса.[p]
 
 ""
-Line: 1109
+Line: 1111
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13644,7 +13634,7 @@ YA:
 
 
 ""
-Line: 1115
+Line: 1117
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13656,7 +13646,7 @@ YA:
 
 
 ""
-Line: 1127
+Line: 1129
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13668,7 +13658,7 @@ YA:
 
 
 ""
-Line: 1145
+Line: 1147
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13680,7 +13670,7 @@ YA:
 
 
 ""
-Line: 1162
+Line: 1164
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13692,7 +13682,7 @@ YA:
 
 
 ""
-Line: 1171
+Line: 1173
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13703,7 +13693,7 @@ YA:
 Что[delay speed=300]・・・[resetdelay]?[delay speed=300]・・・[resetdelay]?[p]
 
 ""
-Line: 1178
+Line: 1180
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13714,7 +13704,7 @@ YA:
 Не[delay speed=300]・・・[resetdelay][p]
 
 ""
-Line: 1183
+Line: 1185
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13725,7 +13715,7 @@ YA:
 [font size=50]Неужели меня боялись![resetfont][r] Прости, прости.[p]
 
 ""
-Line: 1195
+Line: 1197
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13736,7 +13726,7 @@ YA:
 [font size=50]Это страх другого типа![resetfont][r] Конечно, для демона быть страшным — это статус, но![p]
 
 ""
-Line: 1212
+Line: 1214
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13747,7 +13737,7 @@ YA:
 Хм, тем не менее, я[r] на удивление миролюбивый и дружелюбный.[p]
 
 ""
-Line: 1228
+Line: 1230
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13758,7 +13748,7 @@ YA:
 Демон и падший ангел…[r] Давайте продолжим сотрудничество в мире демонов в будущем![p]
 
 ""
-Line: 1233
+Line: 1235
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13769,7 +13759,7 @@ YA:
 Да, с удовольствием.[p]
 
 ""
-Line: 1240
+Line: 1242
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13780,7 +13770,7 @@ YA:
 Гю-ха-ха! Я покажу тебе свою коллекцию![r][p]
 
 ""
-Line: 1246
+Line: 1248
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13790,7 +13780,7 @@ YA:
 #Девилун
 
 ""
-Line: 1252
+Line: 1274
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13801,7 +13791,7 @@ YA:
 Теперь все в сборе.[p]
 
 ""
-Line: 1277
+Line: 1279
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13812,7 +13802,7 @@ YA:
 Никогда бы не подумал, что[ruby text="ジェネ"]Семь[ruby text="ラル"]Великих[ruby text="セブ"]Демонов[ruby text="ン"] соберутся вместе[r] для пижамной вечеринки…[delay speed=300]・・・[resetdelay][p]
 
 ""
-Line: 1283
+Line: 1285
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13823,7 +13813,7 @@ YA:
 Что ни говори, а все выглядят довольными,[r] и я, Оре-сама, тоже рад![p]
 
 ""
-Line: 1289
+Line: 1291
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13834,7 +13824,7 @@ YA:
 [delay speed=300]...[resetdelay][emb exp="f.name"][r]Тебе тоже весело?[p]
 
 ""
-Line: 1295
+Line: 1297
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13845,7 +13835,7 @@ YA:
 [delay speed=300]...[resetdelay][p]
 
 ""
-Line: 1306
+Line: 1308
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13856,7 +13846,7 @@ YA:
 Аа[delay speed=300]...[resetdelay]Пожалуй, да.[p]
 
 ""
-Line: 1313
+Line: 1315
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13867,7 +13857,7 @@ YA:
 Отлично, отлично.[p]
 
 ""
-Line: 1319
+Line: 1321
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -13878,7 +13868,7 @@ YA:
 [font size=50]Что-то прямо очень отлично![resetfont][p]
 
 ""
-Line: 1326
+Line: 1328
 RU:
 NULL
 File: Devil_Chapter3.ks
@@ -17539,7 +17529,7 @@ YA:
 Что, если, играя роль злодея, я помогу демонам[r]объединиться и укрепить свои узы?[p]
 
 ""
-Line: 417
+Line: 423
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17550,7 +17540,7 @@ YA:
 Неужели даже это[r]вы продумали до мелочей...[p]
 
 ""
-Line: 423
+Line: 429
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17561,7 +17551,7 @@ YA:
 Да.[p]
 
 ""
-Line: 429
+Line: 435
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17573,7 +17563,7 @@ YA:
 
 
 ""
-Line: 446
+Line: 452
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17585,7 +17575,7 @@ YA:
 
 
 ""
-Line: 452
+Line: 458
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17596,7 +17586,7 @@ YA:
 Простите, он был слишком взволнован танком и меня это напугало.[p]
 
 ""
-Line: 460
+Line: 466
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17608,7 +17598,7 @@ YA:
 
 
 ""
-Line: 467
+Line: 473
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17619,7 +17609,7 @@ YA:
 Но[delay speed=100]・・・[resetdelay]именно поэтому вы призвали меня,[r]чтобы спасти всех.[p]
 
 ""
-Line: 485
+Line: 491
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17630,7 +17620,7 @@ YA:
 Я еще раз убедился, что вы, как сосуд короля, достойны[r]получить божественное откровение.[p]
 
 ""
-Line: 490
+Line: 496
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17641,7 +17631,7 @@ YA:
 Итак, король...[r][if exp="sf.epilogue == 0][else]И снова[endif]чего вы желаете?[p]
 
 ""
-Line: 500
+Line: 506
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17652,7 +17642,7 @@ YA:
 Не стесняйтесь, призовите меня к чему угодно.[p]
 
 ""
-Line: 507
+Line: 513
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17662,7 +17652,7 @@ YA:
 #Хардестар
 
 ""
-Line: 533
+Line: 539
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17673,7 +17663,7 @@ YA:
 Что такое? Делайте со мной что хотите,[r]поступайте, как вам угодно.[p]
 
 ""
-Line: 542
+Line: 548
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17683,7 +17673,7 @@ YA:
 #Хардестар
 
 ""
-Line: 554
+Line: 560
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17694,7 +17684,7 @@ YA:
 [delay speed=300]・・・[resetdelay][p]
 
 ""
-Line: 563
+Line: 569
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17704,7 +17694,7 @@ YA:
 #Девилун
 
 ""
-Line: 595
+Line: 601
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17715,7 +17705,7 @@ YA:
 Что это за тип?[r]Ничего не понимаю.[p]
 
 ""
-Line: 604
+Line: 610
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17726,7 +17716,7 @@ YA:
 ・[wait time=300]・[wait time=300]・[wait time=300][p]
 
 ""
-Line: 628
+Line: 634
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17737,7 +17727,7 @@ YA:
 Хм... Ну как? Разве есть кто-то другой, кому бы так шел[r]костюм дворецкого?[p]
 
 ""
-Line: 639
+Line: 645
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17748,7 +17738,7 @@ YA:
 Если это угодно королю,[r]я приму участие в любой игре.[p]
 
 ""
-Line: 644
+Line: 650
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17759,7 +17749,7 @@ YA:
 Итак, что вы хотите дальше?[r]Наденем это на всех демонов?[p]
 
 ""
-Line: 649
+Line: 655
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17768,17 +17758,6 @@ YA:
 ""
 #Купядоэру
 К, купая... Это высокомерие или самоуверенность...[r]Может быть, вам стоит немного постесняться?[p]
-
-""
-Line: 655
-RU:
-NULL
-File: Devil_Hardester.ks
-
-YA:
-""
-#Хардестар
-・[wait time=300]・[wait time=300]・[wait time=300][p]
 
 ""
 Line: 661
@@ -17789,10 +17768,21 @@ File: Devil_Hardester.ks
 YA:
 ""
 #Хардестар
+・[wait time=300]・[wait time=300]・[wait time=300][p]
+
+""
+Line: 667
+RU:
+NULL
+File: Devil_Hardester.ks
+
+YA:
+""
+#Хардестар
 Почему?[p]
 
 ""
-Line: 679
+Line: 685
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17803,7 +17793,7 @@ YA:
 Деви-кун, выпей уже его магию![p]
 
 ""
-Line: 699
+Line: 705
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17814,7 +17804,7 @@ YA:
 ...Тьфу![p]
 
 ""
-Line: 704
+Line: 710
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17825,7 +17815,7 @@ YA:
 [delay speed=100]・・・[resetdelay][p]
 
 ""
-Line: 730
+Line: 736
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17836,7 +17826,7 @@ YA:
 Хм... Ну как? Разве есть кто-то другой, кому бы так шел[r]костюм кролика?[p]
 
 ""
-Line: 739
+Line: 745
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17847,7 +17837,7 @@ YA:
 Если это угодно королю,[r]я приму участие в любой игре.[p]
 
 ""
-Line: 745
+Line: 751
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17858,7 +17848,7 @@ YA:
 Итак, что вы хотите дальше?[r]Наденем это на всех демонов?[p]
 
 ""
-Line: 750
+Line: 756
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17869,7 +17859,7 @@ YA:
 К, купая... Это высокомерие или самоуверенность...[r]Может быть, вам стоит немного постесняться?[p]
 
 ""
-Line: 765
+Line: 771
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17880,7 +17870,7 @@ YA:
 [delay speed=300]・・・[resetdelay][p]
 
 ""
-Line: 771
+Line: 777
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17891,7 +17881,7 @@ YA:
 Почему?[p]
 
 ""
-Line: 789
+Line: 795
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17902,7 +17892,7 @@ YA:
 Деви-кун, пожалуйста, высоси еще магию.[p]
 
 ""
-Line: 809
+Line: 815
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17913,7 +17903,7 @@ YA:
 ...ッ[p]
 
 ""
-Line: 814
+Line: 820
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17924,7 +17914,7 @@ YA:
 Аа.[p]
 
 ""
-Line: 824
+Line: 830
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17936,7 +17926,7 @@ YA:
 
 
 ""
-Line: 832
+Line: 838
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17949,7 +17939,7 @@ YA:
 
 
 ""
-Line: 848
+Line: 854
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17960,7 +17950,7 @@ YA:
 Я отказался от личных желаний, поэтому у меня ничего нет... Если этого желает король, [r]пожалуйста, заколдуйте меня.[p]
 
 ""
-Line: 865
+Line: 871
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17971,7 +17961,7 @@ YA:
 Хотя бы один или два... Кстати, у Левиафана, поскольку он змея, должно быть два [r]пениса? Или птица... Теневой олень...[p]
 
 ""
-Line: 870
+Line: 876
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17982,7 +17972,7 @@ YA:
 Это уже нехороший поток, поэтому, [r]Деви-кун, пожалуйста, высоси еще магию.[p]
 
 ""
-Line: 878
+Line: 884
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17993,7 +17983,7 @@ YA:
 Не нужно притворяться, что [r]пытаешься высосать магию.[p]
 
 ""
-Line: 887
+Line: 893
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18004,7 +17994,7 @@ YA:
 [font size=50]Э, это такая эстетика![resetfont][p]
 
 ""
-Line: 895
+Line: 901
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18015,7 +18005,7 @@ YA:
 После этого будет время для малышей, верно? [r]Позвольте и мне поиграть.[p]
 
 ""
-Line: 913
+Line: 919
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18026,7 +18016,7 @@ YA:
 Вы забегаете вперед, и все ведь [r]не просто так уменьшились, чтобы поиграть![p]
 
 ""
-Line: 930
+Line: 936
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18036,7 +18026,7 @@ YA:
 #Хардестар
 
 ""
-Line: 937
+Line: 943
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18047,7 +18037,7 @@ YA:
 Рушааа![p]
 
 ""
-Line: 971
+Line: 977
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18058,7 +18048,7 @@ YA:
 Ч-ч-что это за [r]нарочито кошачий голос?[p]
 
 ""
-Line: 979
+Line: 985
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18069,7 +18059,7 @@ YA:
 Разве я не милый? Я подумал, что это понравится королю, [r]поэтому я попробовал имитировать сленг всех.[p]
 
 ""
-Line: 985
+Line: 991
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18080,7 +18070,7 @@ YA:
 [font size=50]Не копируй это![resetfont][r]Этот парень еще более неуловимый, чем я думал.[p]
 
 ""
-Line: 993
+Line: 999
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18091,7 +18081,7 @@ YA:
 Черт, не думал, что ты [r]все это подстроила.[p]
 
 ""
-Line: 999
+Line: 1005
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18103,7 +18093,7 @@ YA:
 
 
 ""
-Line: 1004
+Line: 1010
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18114,7 +18104,7 @@ YA:
 Если бы Оресама не стал великим демоном, [r]его бы не изгнали из мира демонов!? [p]
 
 ""
-Line: 1013
+Line: 1019
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18125,7 +18115,7 @@ YA:
 Но в этом будущем вы бы никогда не встретились [r][ruby text="ま"]с демоническим[ruby text="けも"] ребенком.[p]
 
 ""
-Line: 1019
+Line: 1025
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18136,7 +18126,7 @@ YA:
 Д-действительно[delay speed=100]...[resetdelay][p]
 
 ""
-Line: 1025
+Line: 1031
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18147,7 +18137,7 @@ YA:
 Хм[delay speed=100]...[resetdelay][r]В таком случае, спасибо.[p]
 
 ""
-Line: 1032
+Line: 1038
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18158,7 +18148,7 @@ YA:
 Я рад, что встретился с вами,[delay speed=100]...[resetdelay][r]Сейчас мне очень[delay speed=100]...[resetdelay] весело.[p]
 
 ""
-Line: 1038
+Line: 1044
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18169,7 +18159,7 @@ YA:
 [delay speed=100]...っ[resetdelay][p]
 
 ""
-Line: 1044
+Line: 1050
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18180,7 +18170,7 @@ YA:
 Кстати, если ты можешь видеть будущее, [r]почему бы тебе не рассказать мне что-нибудь о будущем!? [p]
 
 ""
-Line: 1050
+Line: 1056
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18191,7 +18181,7 @@ YA:
 [delay speed=300]...[resetdelay] Паджапа дес.[p]
 
 ""
-Line: 1056
+Line: 1062
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18202,7 +18192,7 @@ YA:
 Паджа[delay speed=100]...[resetdelay]? [r]Что это такое?[p]
 
 ""
-Line: 1062
+Line: 1068
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18213,7 +18203,7 @@ YA:
 Ну же, король. [r]Следующее откровение.[p]
 
 ""
-Line: 1068
+Line: 1074
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18223,7 +18213,7 @@ YA:
 #Купядоэру
 
 ""
-Line: 1073
+Line: 1079
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18235,7 +18225,7 @@ YA:
 
 
 ""
-Line: 1096
+Line: 1102
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18247,7 +18237,7 @@ YA:
 
 
 ""
-Line: 1119
+Line: 1125
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18258,7 +18248,7 @@ YA:
 Если это приказ короля, то что угодно.[p]
 
 ""
-Line: 1137
+Line: 1143
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18269,7 +18259,7 @@ YA:
 [font size=25]В конце концов, все зависит от приказа [emb exp="f.name"]-сана...[resetfont][p]
 
 ""
-Line: 1152
+Line: 1158
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18280,7 +18270,7 @@ YA:
 В таком случае, я подготовлюсь к общению с демонами [r]и поговорю с падшими ангелами мира демонов.[p]
 
 ""
-Line: 1157
+Line: 1163
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18291,7 +18281,7 @@ YA:
 Можете звать меня в любое время, Король.[wait time=1500][p]
 
 ""
-Line: 1175
+Line: 1181
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18302,7 +18292,7 @@ YA:
 [delay speed=300]...[resetdelay]Оказывается, можно пасть, если слишком много видеть будущее.[r]Вот как бывает...[p]
 
 ""
-Line: 1190
+Line: 1196
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18313,7 +18303,7 @@ YA:
 Готовность пожертвовать собой ради счастья...[r][delay speed=100]...[resetdelay]Действительно похоже на господина Люцифера.[p]
 
 ""
-Line: 1196
+Line: 1202
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18324,7 +18314,7 @@ YA:
 Я горжусь как ангел, и даже немного[r]восхищаюсь. Однако[delay speed=300]...[resetdelay][p]
 
 ""
-Line: 1202
+Line: 1208
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18335,7 +18325,7 @@ YA:
 У меня нет ни способностей, как у [emb exp="f.name"], ни уверенности, как у [r]Дестар-сан.[p]
 
 ""
-Line: 1208
+Line: 1214
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18346,7 +18336,7 @@ YA:
 Даже жертвуя собой, я не смогу ухватиться за счастливое будущее, [r]а скорее сделаю несчастными окружающих.[p]
 
 ""
-Line: 1213
+Line: 1219
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18357,7 +18347,7 @@ YA:
 [delay speed=300]...[resetdelay][p]
 
 ""
-Line: 1219
+Line: 1225
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18368,7 +18358,7 @@ YA:
 Поэтому я хочу понемногу помогать [r]всем в достижении счастья, делая то, что в моих силах![p]
 
 ""
-Line: 1234
+Line: 1240
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18380,7 +18370,7 @@ YA:
 
 
 ""
-Line: 1240
+Line: 1246
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18392,7 +18382,7 @@ YA:
 
 
 ""
-Line: 1256
+Line: 1262
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18404,7 +18394,7 @@ YA:
 
 
 ""
-Line: 1263
+Line: 1269
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18417,7 +18407,7 @@ YA:
 
 
 ""
-Line: 1270
+Line: 1276
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18428,7 +18418,7 @@ YA:
 Снова быть похваленной Дэвикуном, который собирался [r]совершить злодеяние, немного неприятно, но я рада![p]
 
 ""
-Line: 1278
+Line: 1284
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18440,7 +18430,7 @@ YA:
 
 
 ""
-Line: 1286
+Line: 1292
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18452,7 +18442,7 @@ YA:
 
 
 ""
-Line: 1293
+Line: 1299
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18463,7 +18453,7 @@ YA:
 Я хотела бы поговорить напрямую с Михаэль-сама…[r]Можно мне ненадолго отправиться в Небесный мир?[p]
 
 ""
-Line: 1299
+Line: 1305
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18475,7 +18465,7 @@ YA:
 
 
 ""
-Line: 1314
+Line: 1320
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18487,7 +18477,7 @@ YA:
 
 
 ""
-Line: 1330
+Line: 1336
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18499,7 +18489,7 @@ YA:
 
 
 ""
-Line: 1342
+Line: 1348
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18510,7 +18500,7 @@ YA:
 Эй! [emb exp="f.name"]! [wait time=300][r]Ты слишком мягок с Доэру!?[wait time=300][p]
 
 ""
-Line: 1348
+Line: 1354
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18521,7 +18511,7 @@ YA:
 Это мне надо возмущаться![wait time=300]Я ведь собирался ответить [r]на ваши чувства![wait time=300][p]
 
 ""
-Line: 1353
+Line: 1359
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18532,7 +18522,7 @@ YA:
 Черт! Так пренебрежительно [r]обращаться с этим Орэ-сама[delay speed=100]...[resetdelay][p]
 
 ""
-Line: 1361
+Line: 1367
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18544,7 +18534,7 @@ YA:
 
 
 ""
-Line: 1386
+Line: 1392
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18555,7 +18545,7 @@ YA:
 В конце концов, этот образ[delay speed=100]...[resetdelay]Ведь он крутой, [r]как думаешь, [emb exp="f.name"]-?[p]
 
 ""
-Line: 1392
+Line: 1398
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18566,7 +18556,7 @@ YA:
 ・[wait time=300]・[wait time=300]・[wait time=300][p]
 
 ""
-Line: 1397
+Line: 1403
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18578,7 +18568,7 @@ YA:
 
 
 ""
-Line: 1403
+Line: 1409
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18589,7 +18579,7 @@ YA:
 ・[wait time=300]・[wait time=300]・[wait time=300]・[wait time=300]・[wait time=300]・[wait time=300][p]
 
 ""
-Line: 1409
+Line: 1415
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18601,7 +18591,7 @@ YA:
 
 
 ""
-Line: 1416
+Line: 1422
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18613,7 +18603,7 @@ YA:
 
 
 ""
-Line: 1443
+Line: 1449
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18624,7 +18614,7 @@ YA:
 Купя!? Что вообще [r]происходит!?[p]
 
 ""
-Line: 1459
+Line: 1465
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18635,7 +18625,7 @@ YA:
 Хм, Купядоэру... Эта область [r]еще не доступна для твоего наблюдения.[p]
 
 ""
-Line: 1465
+Line: 1471
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18646,7 +18636,7 @@ YA:
 Будущее тех, чья воля достаточно сильна, чтобы [r]притянуть к себе идеальную судьбу, трудно поддается наблюдению.[p]
 
 ""
-Line: 1470
+Line: 1476
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18657,7 +18647,7 @@ YA:
 Может быть... речь идет о [r]Истинном Глазе?[p]
 
 ""
-Line: 1485
+Line: 1491
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18668,7 +18658,7 @@ YA:
 Да, я не могу сравниться с силой судьбы Короля, но я заметила, что [r]встречаюсь с этим в этом месте не в первый раз.[p]
 
 ""
-Line: 1490
+Line: 1496
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18679,7 +18669,7 @@ YA:
 Эта ангельская способность... вы все еще можете использовать ее даже после падения...[r]Значит, вы и есть Лю... эээ, Хардестар-сан?[p]
 
 ""
-Line: 1495
+Line: 1501
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18690,7 +18680,7 @@ YA:
 Да, я падший ангел гордыни Люцифер,[r]также известный как Хардестар.[p]
 
 ""
-Line: 1501
+Line: 1507
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18701,7 +18691,7 @@ YA:
 Пусть и есть в ней отблеск Люцифера, [r]но внешность и содержание у нее совершенно другие.[p]
 
 ""
-Line: 1507
+Line: 1513
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18712,7 +18702,7 @@ YA:
 Что-то у меня голова идет кругом, так что [r]буду звать вас Дестар-сан.[p]
 
 ""
-Line: 1513
+Line: 1519
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18724,7 +18714,7 @@ YA:
 
 
 ""
-Line: 1519
+Line: 1525
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -22853,7 +22843,7 @@ File: gekizyou_END1.ks
 YA:
 ""
 #Купядоэру
-Наконец-то я появился в театре Купядогя![r][wait time=300][ruby text="⠀"]И сегодня я [ruby text="ひそ"]тайно[/ruby] с вами![p]
+Наконец-то я появился в театре Купядогя![r][wait time=300][ruby text="⠀"]И сегодня я [ruby text="ひそ"]тайно с вами![p]
 
 
 
@@ -41372,7 +41362,7 @@ File: kupya.ks
 YA:
 ""
 #Купядоэру
-Если вам что-нибудь понадобится, пожалуйста, звоните мне в любое время,[r]Мне, ангелу любви Купядоэру![p]
+Если вам что-нибудь понадобится, пожалуйста, позовите меня в любое время,[r]Меня, ангелу любви Купядоэру![p]
 [if exp="f.kupya_inori == 1][delay speed=100]...[resetdelay]Купя~[r]На этом я прощаюсь с вами[else]Купя~[delay speed=100]...[resetdelay][r]Да пребудет с вами вечное счастье[delay speed=100]...[resetdelay][endif][p]
 
 
@@ -41632,8 +41622,8 @@ File: loop_Chapter1.ks
 YA:
 ""
 #①Марусу①
-こ、[wait time=300]こんばんは。[emb exp="f.name"][if exp="f.seibetu == 1]くん[else]さん[endif]…[r][wait time=300]夜分遅くにすみません。[p]
-ソルシエール魔法学校、担任のマルスです。[r][wait time=300]えと…覚えてないかもしれませんが…[p]
+Д-добрый вечер.[wait time=300] [emb exp="f.name"][if exp="f.seibetu == 1]くん[else]さん[endif]…[r][wait time=300]Простите, что так поздно.[p]
+Я Марс, классный руководитель из Волшебной школы Сорушель.[r][wait time=300]Хм... возможно, вы меня не помните, но...[p]
 
 ""
 Line: 17
@@ -41644,7 +41634,7 @@ File: loop_Chapter1.ks
 YA:
 ""
 #①Марусу①
-最後に[emb exp="f.name"][if exp="f.seibetu == 1]くん[else]さん[endif]が魔法学校に来てから[r]丸1か月が経ち、心配で様子を見に来てしまいました…[p]
+С тех пор, как [emb exp="f.name"][if exp="f.seibetu == 1]くん[else]さん[endif] в последний раз приходили в волшебную школу, прошел месяц, и я забеспокоился и решил посмотреть, как вы.[p]
 
 ""
 Line: 24
@@ -41655,7 +41645,7 @@ File: loop_Chapter1.ks
 YA:
 ""
 #①Марусу①
-えと…キミは本当に成績優秀ですから。授業が退屈だったり[r]周りから一目置かれてしまうこともあるとは思いますが[p]
+Эм... вы ведь действительно очень способный ученик. Я думаю, что вам может быть скучно на уроках, и окружающие могут смотреть на вас с восхищением, но...[p]
 
 ""
 Line: 29
@@ -41666,7 +41656,7 @@ File: loop_Chapter1.ks
 YA:
 ""
 #①Марусу①
-こ、[wait time=200]こんな僕でよければ…なんでも相談に乗りますので、[r]いつでも魔法学校に来てくださいね。[p]
+Е-если такой, как я, вам подойдет... Я могу помочь вам с чем угодно, пожалуйста, приходите в волшебную школу в любое время.[p]
 
 ""
 Line: 35
@@ -41688,7 +41678,7 @@ File: loop_Chapter1.ks
 YA:
 ""
 #①Марусу①
-そ、それではここいらで失礼いたします[p]
+Ч-что ж, тогда я пойду отсюда.[p]
 
 ""
 Line: 47
@@ -41709,7 +41699,7 @@ File: loop_Chapter1.ks
 YA:
 ""
 #???①
-[delay speed=100]・・・[resetdelay]ぴゃ[p]
+[delay speed=100]・・・[resetdelay]Пья[p]
 
 
 ""
@@ -41721,7 +41711,7 @@ File: loop_Chapter1.ks
 YA:
 ""
 #???①
-くぴゃ～[p]
+Купя~[p]
 
 
 ""
@@ -41745,7 +41735,7 @@ File: loop_Chapter1.ks
 YA:
 ""
 #Купядоэру
-こんばんわぁ。[r]ワタクシは愛の天使、クピャドエルと申します。[p]
+Добрый вечер.[r]Я ангел любви, Купядоэль.[p]
 
 
 
@@ -41758,7 +41748,7 @@ File: loop_Chapter1.ks
 YA:
 ""
 #Купядоэру
-[ruby text="⠀"]突然ですがあなた…悪魔を[ruby text="かくま"]匿われていますね！？[wait time=500]
+[ruby text="⠀"]Внезапно, но вы... укрываете демона[ruby text="かくま"]!? [wait time=500]
 
 
 ""
@@ -41770,7 +41760,7 @@ File: loop_Chapter1.ks
 YA:
 ""
 #Купядоэру
-正直でよろしいですぅ。[wait time=300][r][l]で、[wait time=100]そのぉ…彼の本当の名はご存知で？[p]
+Вы честны, это хорошо.[wait time=300][r][l]Так, [wait time=100]знаете ли вы его настоящее имя?[p]
 
 
 
@@ -41783,7 +41773,7 @@ File: loop_Chapter1.ks
 YA:
 ""
 #Купядоэру
-隠さずとも、天使には何でもお見通しですよ。[wait time=300][r][l]で、[wait time=100]そのぉ…彼の本当の名はご存知で？[p]
+Не нужно скрывать, ангелы всё видят насквозь.[wait time=300][r][l]Так, [wait time=100]знаете ли вы его настоящее имя?[p]
 
 
 
@@ -41796,7 +41786,7 @@ File: loop_Chapter1.ks
 YA:
 ""
 #Купядоэру
-[delay speed=300]・・・[resetdelay]さすがに知る由もありませんよね。[r][wait time=200]しかしそれに関してあなたは知る必要があります。[p]
+[delay speed=300]...[resetdelay]Конечно, вам неоткуда знать.[r][wait time=200]Но вам нужно это узнать.[p]
 
 
 ""
@@ -41808,7 +41798,7 @@ File: loop_Chapter1.ks
 YA:
 ""
 #Купядоэру
-…あの悪魔は厄介です。一刻も早くどうにかしないと[r]あなたに。[wait time=300]いや、この世界に災いが訪れることでしょう[p]
+…Этот демон очень хлопотный. Если мы не разберемся с ним как можно скорее, то беда придет к вам.[wait time=300]Нет, к этому миру.[p]
 
 
 ""
@@ -41820,7 +41810,7 @@ File: loop_Chapter1.ks
 YA:
 ""
 #Купядоэру
-そこでワタクシに提案があるのです。[wait time=300]一緒に協力して[r][wait time=100]あの悪魔を捕らえてはくれないでしょうか？[wait time=500]
+Поэтому у меня есть к вам предложение.[wait time=300]Не могли бы вы сотрудничать со мной и поймать этого демона?[wait time=500]
 
 ""
 Line: 187
@@ -41831,8 +41821,8 @@ File: loop_Chapter1.ks
 YA:
 ""
 #Купядоэру
-彼はずぼらですから。[r][wait time=200]不意をつけば捕まえることは簡単です。[p]
-あなたのような迷える子羊をひとりでも[r]多く救うのがワタクシ天使の役目…[p]
+Он неряха.[r][wait time=200]Если вы застанете его врасплох, его легко поймать.[p]
+Задача нас, ангелов, - спасти как можно больше заблудших овец, таких как вы...[p]
 
 ""
 Line: 197
@@ -41843,7 +41833,7 @@ File: loop_Chapter1.ks
 YA:
 ""
 #Купядоэру
-それではあなたのローブの中に[r]入り込みますのでそのまま自然にしていてくださいね♪[p]
+Теперь я войду в ваш плащ, поэтому, пожалуйста, ведите себя естественно.[p]
 
 
 ""
@@ -48143,7 +48133,7 @@ File: loop_kupya_1.ks
 YA:
 ""
 #Купядоэль
-Фу-фу, если вам что-нибудь понадобится,[r]просто позвоните в колокольчик с ландышами.[p]
+Хи-хи, если вам что-нибудь понадобится,[r]просто позвоните в колокольчик с ландышами.[p]
 
 
 
@@ -53859,7 +53849,7 @@ YA:
 
 
 ""
-Line: 212
+Line: 224
 RU:
 NULL
 File: mp_hantei_kill.ks
@@ -53871,7 +53861,7 @@ YA:
 
 
 ""
-Line: 218
+Line: 230
 RU:
 NULL
 File: mp_hantei_kill.ks
@@ -53883,7 +53873,7 @@ YA:
 
 
 ""
-Line: 224
+Line: 236
 RU:
 NULL
 File: mp_hantei_kill.ks
@@ -53894,7 +53884,7 @@ YA:
 Бесполезные фамильяры мне не нужны.[p]
 
 ""
-Line: 253
+Line: 265
 RU:
 NULL
 File: mp_hantei_kill.ks
@@ -53905,7 +53895,7 @@ YA:
 Но, с другой стороны, жалко убивать…[r]Что же с тобой сделать…[p]
 
 ""
-Line: 259
+Line: 271
 RU:
 NULL
 File: mp_hantei_kill.ks
@@ -53916,7 +53906,7 @@ YA:
 …Твоё тело, способное накапливать огромное количество магии…[p]
 
 ""
-Line: 265
+Line: 277
 RU:
 NULL
 File: mp_hantei_kill.ks
@@ -53928,7 +53918,7 @@ YA:
 
 
 ""
-Line: 272
+Line: 284
 RU:
 NULL
 File: mp_hantei_kill.ks
@@ -53939,7 +53929,7 @@ YA:
 [if exp="f.day== 3]Видишь?[r]Я воплотил один из корней лени.[else]Это корень лени,[r]моя способность злого бога.[endif][p]
 
 ""
-Line: 281
+Line: 293
 RU:
 NULL
 File: mp_hantei_kill.ks
@@ -53950,7 +53940,7 @@ YA:
 Я напрямую "соединю" его с тобой.[p]
 
 ""
-Line: 286
+Line: 298
 RU:
 NULL
 File: mp_hantei_kill.ks
@@ -53961,7 +53951,7 @@ YA:
 [if exp="f.day== 0]Он ещё несовершенен и способен выращивать лишь несколько корней…[r]Ты будешь отличным подопытным.[else]Он ещё нестабилен, так как я только пробудился, поэтому я рад, что ты станешь моим резервуаром магии.[endif][p]
 
 ""
-Line: 291
+Line: 303
 RU:
 NULL
 File: mp_hantei_kill.ks
@@ -53972,7 +53962,7 @@ YA:
 [if exp="f.day== 0]Будешь сопротивляться – будет больно.[r]Тогда я просто оторву тебе конечности.[else]Ты станешь пищей для меня,[r][ruby text="⠀"]разве ты, как фанатик, не [ruby text="よろこ"]рад этому?[endif][p]
 
 ""
-Line: 297
+Line: 309
 RU:
 NULL
 File: mp_hantei_kill.ks
@@ -53983,7 +53973,7 @@ YA:
 А теперь закрой глаза и открой рот.[r]Будет скользко![p]
 
 ""
-Line: 308
+Line: 320
 RU:
 NULL
 File: mp_hantei_kill.ks
@@ -53995,7 +53985,7 @@ YA:
 
 
 ""
-Line: 313
+Line: 325
 RU:
 NULL
 File: mp_hantei_kill.ks
@@ -54006,7 +53996,7 @@ YA:
 Ну же, старайся♥ Старайся♥[p]
 
 ""
-Line: 319
+Line: 331
 RU:
 NULL
 File: mp_hantei_kill.ks
@@ -54017,7 +54007,7 @@ YA:
 Сначала будет больно, но постепенно привыкнешь.[p]
 
 ""
-Line: 324
+Line: 336
 RU:
 NULL
 File: mp_hantei_kill.ks
@@ -54028,7 +54018,7 @@ YA:
 Хм[delay speed=100]・・・[resetdelay]Фух, кажется, всё соединилось до самого конца.[delay speed=100]・・・[resetdelay][p]
 
 ""
-Line: 329
+Line: 341
 RU:
 NULL
 File: mp_hantei_kill.ks
@@ -54039,7 +54029,7 @@ YA:
 Мы[delay speed=100]・・・[resetdelay]стали одним целым.[p]
 
 ""
-Line: 334
+Line: 346
 RU:
 NULL
 File: mp_hantei_kill.ks
@@ -54050,7 +54040,7 @@ YA:
 Сейчас тебе будет трудно дышать, но не волнуйся.[r]Постепенно твой разум и тело падут, а мозги отупеют.[p]
 
 ""
-Line: 339
+Line: 351
 RU:
 NULL
 File: mp_hantei_kill.ks
@@ -54061,7 +54051,7 @@ YA:
 А теперь медленно доверься мне.[delay speed=100]・・・[resetdelay][p]
 
 ""
-Line: 346
+Line: 358
 RU:
 NULL
 File: mp_hantei_kill.ks
@@ -54072,7 +54062,7 @@ YA:
 Та-а-ак, как следует использую тебя [r]как бездонный резервуар магии[delay speed=100]...[resetdelay]♥[p]
 
 ""
-Line: 351
+Line: 363
 RU:
 NULL
 File: mp_hantei_kill.ks
@@ -58064,7 +58054,7 @@ YA:
 [font size=50][quake_text][delay speed=200]Я достиг новой формы![resetdelay][free_quake_text][resetfont][p]
 
 ""
-Line: 15
+Line: 16
 RU:
 NULL
 File: omake_neodebi.ks
@@ -58074,7 +58064,7 @@ YA:
 #Купядоэру
 
 ""
-Line: 20
+Line: 21
 RU:
 NULL
 File: omake_neodebi.ks
@@ -58085,7 +58075,7 @@ YA:
 Зачем тебе так зацикливаться на новой версии себя![r] И обычный Деби-кун... тоже хорош...! [p]
 
 ""
-Line: 43
+Line: 44
 RU:
 NULL
 File: omake_neodebi.ks
@@ -58098,7 +58088,7 @@ YA:
 
 
 ""
-Line: 48
+Line: 49
 RU:
 NULL
 File: omake_neodebi.ks
@@ -58110,7 +58100,7 @@ YA:
 
 
 ""
-Line: 56
+Line: 57
 RU:
 NULL
 File: omake_neodebi.ks
@@ -58124,7 +58114,7 @@ YA:
 
 
 ""
-Line: 64
+Line: 65
 RU:
 NULL
 File: omake_neodebi.ks
@@ -58134,7 +58124,7 @@ YA:
 #НеоДевилун
 
 ""
-Line: 73
+Line: 74
 RU:
 NULL
 File: omake_neodebi.ks
@@ -58145,7 +58135,7 @@ YA:
 [quake_text][delay speed=100]・・・[resetdelay]Ч-что ты такое сделал, [wait time=300]что ты сделал?[free_quake_text][p]
 
 ""
-Line: 90
+Line: 91
 RU:
 NULL
 File: omake_neodebi.ks
@@ -58158,7 +58148,7 @@ YA:
 
 
 ""
-Line: 96
+Line: 97
 RU:
 NULL
 File: omake_neodebi.ks
@@ -58169,7 +58159,7 @@ YA:
 [quake_text]У, [wait time=300]упустил из виду![wait time=300]Неужели…[free_quake_text][p]
 
 ""
-Line: 104
+Line: 105
 RU:
 NULL
 File: omake_neodebi.ks
@@ -58182,7 +58172,7 @@ YA:
 
 
 ""
-Line: 109
+Line: 110
 RU:
 NULL
 File: omake_neodebi.ks
@@ -58196,7 +58186,7 @@ YA:
 
 
 ""
-Line: 128
+Line: 129
 RU:
 NULL
 File: omake_neodebi.ks
@@ -58208,7 +58198,7 @@ YA:
 
 
 ""
-Line: 137
+Line: 138
 RU:
 NULL
 File: omake_neodebi.ks
@@ -58221,7 +58211,7 @@ YA:
 
 
 ""
-Line: 152
+Line: 153
 RU:
 NULL
 File: omake_neodebi.ks
@@ -58231,7 +58221,7 @@ YA:
 #Купядоэль
 
 ""
-Line: 163
+Line: 165
 RU:
 NULL
 File: omake_neodebi.ks
@@ -58244,7 +58234,7 @@ YA:
 
 
 ""
-Line: 187
+Line: 189
 RU:
 NULL
 File: omake_neodebi.ks
@@ -58255,7 +58245,7 @@ YA:
 А? Уже повержен![p]
 
 ""
-Line: 204
+Line: 206
 RU:
 NULL
 File: omake_neodebi.ks
@@ -70679,7 +70669,7 @@ YA:
 [font face="YOWAKU"][delay speed=300]...[resetdelay]В прошлом, ученик говорил мне то же самое.[r] Почему это так, почему...[resetfont][p]
 
 ""
-Line: 591
+Line: 592
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70690,7 +70680,7 @@ YA:
 [font size=50]Потому что твое поведение выглядит глупо![resetfont][r]А, оказывается, он такой ранимый...[p]
 
 ""
-Line: 601
+Line: 602
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70701,7 +70691,7 @@ YA:
 [font face="YOWAKU"]Хнык-хнык... С комедией покончено...[resetfont][r]Давай, бери это![p]
 
 ""
-Line: 607
+Line: 608
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70712,7 +70702,7 @@ YA:
 [font size=50]Эй-эй-эй! Не вытирай им нос![r][resetfont]Что это за тряпка![p]
 
 ""
-Line: 615
+Line: 616
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70723,7 +70713,7 @@ YA:
 [if exp="f.HANYOU == 1]Да! Ты хорошо понимаешь.[r]Я бы хотел, чтобы Фууга тоже уважал это.[else]Угу! Хорошо![r]Немедленно, но...[endif][p]
 
 ""
-Line: 625
+Line: 626
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70734,7 +70724,7 @@ YA:
 [if exp="f.HANYOU == 1]Немедленно, но...[r]Вот, бери это.[else]Вот, бери это.[endif][p]
 
 ""
-Line: 631
+Line: 632
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70744,7 +70734,7 @@ YA:
 #Девилун
 
 ""
-Line: 636
+Line: 637
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70761,7 +70751,7 @@ YA:
 
 
 ""
-Line: 661
+Line: 662
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70771,7 +70761,7 @@ YA:
 #Девилун
 
 ""
-Line: 673
+Line: 674
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70784,7 +70774,7 @@ YA:
 
 
 ""
-Line: 690
+Line: 691
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70801,7 +70791,7 @@ YA:
 
 
 ""
-Line: 703
+Line: 704
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70812,7 +70802,7 @@ YA:
 [p]Причина, по которой я ношу маску, не только в том, чтобы моими демоническими глазами не [r]пугать окружающих, но и не только.[p]
 
 ""
-Line: 728
+Line: 729
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70823,7 +70813,7 @@ YA:
 Это также для того, чтобы максимально раскрыть эту силу[p]
 
 ""
-Line: 733
+Line: 734
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70834,7 +70824,7 @@ YA:
 Не смотри, а чувствуй ауру от магической силы.[p]
 
 ""
-Line: 738
+Line: 739
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70845,7 +70835,7 @@ YA:
 Если доведешь до предела, зрение будет [r]вливаться в мозг даже через маску. На этот раз это повязка на глаза для этого.[p]
 
 ""
-Line: 744
+Line: 745
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70856,7 +70846,7 @@ YA:
 Демонические глаза активируются, пока веки открыты. [r]Попробуй сконцентрировать свои демонические глаза. Постепенно ты начнешь видеть.[wait time=2000][p]
 
 ""
-Line: 762
+Line: 767
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70869,7 +70859,7 @@ YA:
 
 
 ""
-Line: 767
+Line: 772
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70883,7 +70873,7 @@ YA:
 
 
 ""
-Line: 774
+Line: 779
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70898,7 +70888,7 @@ YA:
 
 
 ""
-Line: 782
+Line: 787
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70910,7 +70900,7 @@ YA:
 
 
 ""
-Line: 791
+Line: 796
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70921,7 +70911,7 @@ YA:
 Ну, для начала, покажи мне свой [r][font color=0xEC6FC5 bold=true]демонический глазной поиск[resetfont].[p]
 
 ""
-Line: 799
+Line: 804
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70933,7 +70923,7 @@ YA:
 
 
 ""
-Line: 804
+Line: 809
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70943,7 +70933,7 @@ YA:
 #Гаулуос
 
 ""
-Line: 830
+Line: 835
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70954,7 +70944,7 @@ YA:
 [if exp="f.kansou2 == 1]Повторяй размышления. Я ударю с той стороны, где находится демон. [r]Присядь, если думаешь, что слева. Прыгай, если думаешь, что справа[else]Что ж. Я ударю с той стороны, где находится демон, хорошо? [r]Присядь, если думаешь, что слева. Прыгай, если думаешь, что справа[endif][p]
 
 ""
-Line: 861
+Line: 866
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70966,7 +70956,7 @@ YA:
 
 
 ""
-Line: 884
+Line: 889
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70977,7 +70967,7 @@ YA:
 Эй, ты... [if exp="f.kansou3 == 1]Опять не хватает магической силы... [else]Должно быть, тебе не хватает магической силы[endif][r]Черт, я возьму немного из накопленного, чтобы залатать это![p]
 
 ""
-Line: 959
+Line: 964
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70988,7 +70978,7 @@ YA:
 Ты[delay speed=300]・・・[resetdelay][wait time=5000][p]
 
 ""
-Line: 1016
+Line: 1021
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70999,7 +70989,7 @@ YA:
 [ruby text="⠀"]Ты не различаешь лево и право? Мой [ruby text="まな"]любимый[ruby text="で"]уче[ruby text="し"]ник Фууга тоже такой... [r]К тому же он пространственно дезориентирован и всегда теряется, и я волнуюсь...[p]
 
 ""
-Line: 1033
+Line: 1038
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71010,7 +71000,7 @@ YA:
 А, я разрезал повязку, но... [r]Хорошо, что я едва не попал в тебя! Га-ха-ха[p]
 
 ""
-Line: 1039
+Line: 1044
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71023,7 +71013,7 @@ YA:
 
 
 ""
-Line: 1055
+Line: 1060
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71036,7 +71026,7 @@ YA:
 
 
 ""
-Line: 1063
+Line: 1068
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71048,7 +71038,7 @@ YA:
 
 
 ""
-Line: 1081
+Line: 1086
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71060,7 +71050,7 @@ YA:
 
 
 ""
-Line: 1090
+Line: 1095
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71072,7 +71062,7 @@ YA:
 
 
 ""
-Line: 1097
+Line: 1102
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71087,7 +71077,7 @@ YA:
 
 
 ""
-Line: 1113
+Line: 1118
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71099,7 +71089,7 @@ YA:
 
 
 ""
-Line: 1122
+Line: 1127
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71111,7 +71101,7 @@ YA:
 
 
 ""
-Line: 1163
+Line: 1168
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71122,7 +71112,7 @@ YA:
 Ч-что происходит?[p]
 
 ""
-Line: 1169
+Line: 1174
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71133,7 +71123,7 @@ YA:
 ...Похоже, демон еще не может вмешиваться в твои [r]мысли при демоническом глазном поиске.[p]
 
 ""
-Line: 1174
+Line: 1179
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71144,7 +71134,7 @@ YA:
 Ну, можешь снимать повязку.[l][r]
 
 ""
-Line: 1201
+Line: 1206
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71155,7 +71145,7 @@ YA:
 Только не ты, демон.[p]
 
 ""
-Line: 1207
+Line: 1212
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71167,7 +71157,7 @@ YA:
 
 
 ""
-Line: 1213
+Line: 1218
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71179,7 +71169,7 @@ YA:
 
 
 ""
-Line: 1230
+Line: 1235
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71192,7 +71182,7 @@ YA:
 
 
 ""
-Line: 1238
+Line: 1243
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71207,7 +71197,7 @@ YA:
 
 
 ""
-Line: 1256
+Line: 1261
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71219,7 +71209,7 @@ YA:
 
 
 ""
-Line: 1265
+Line: 1270
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71231,7 +71221,7 @@ YA:
 
 
 ""
-Line: 1274
+Line: 1279
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71242,7 +71232,7 @@ YA:
 [font face="DZUYOKU"][font size=75]Да сделай ты лучше купальник![resetfont][p]
 
 ""
-Line: 1286
+Line: 1291
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71253,7 +71243,7 @@ YA:
 [font size=75]О чем ты вообще говоришь!?[resetfont][p]
 
 ""
-Line: 1305
+Line: 1310
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71264,7 +71254,7 @@ YA:
 Этот парень, похоже, незаметно [r]читает твои воспоминания?[p]
 
 ""
-Line: 1320
+Line: 1325
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71275,7 +71265,7 @@ YA:
 Если выбирать между купальником и рисовым колобком, то купальник, конечно...[r]Лучше синица в руках, чем журавль в небе.[p]
 
 ""
-Line: 1326
+Line: 1331
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71286,7 +71276,7 @@ YA:
 [font face="DZUYOKU"][font size=75]Гха...[resetfont][p]
 
 ""
-Line: 1337
+Line: 1342
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71297,7 +71287,7 @@ YA:
 Что случилось внезапно!?[r][font size=25]Умер?[resetfont][p]
 
 ""
-Line: 1362
+Line: 1367
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71308,7 +71298,7 @@ YA:
 Фуга в купальнике[delay speed=300]...[resetdelay][r]Милашка.[p]
 
 ""
-Line: 1369
+Line: 1374
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71319,7 +71309,7 @@ YA:
 Этот парень, похоже, незаметно [r]читает твои воспоминания?[p]
 
 ""
-Line: 1386
+Line: 1391
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71330,7 +71320,7 @@ YA:
 Вы, ребята[delay speed=300]...[resetdelay][p]
 
 ""
-Line: 1392
+Line: 1397
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71341,7 +71331,7 @@ YA:
 У вас хороший вкус.[p]
 
 ""
-Line: 1399
+Line: 1404
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71352,7 +71342,7 @@ YA:
 Этот мечник, оказывается, обычно [r]тренируется с таким парнем... мне его немного жаль.[p]
 
 ""
-Line: 1407
+Line: 1412
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71363,7 +71353,7 @@ YA:
 Что ж, это второе испытание.[p]
 
 ""
-Line: 1424
+Line: 1429
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71374,7 +71364,7 @@ YA:
 [emb exp="f.name"]...Ты, похоже, помимо чтения мыслей, [r]скрываешь еще какие-то способности.[p]
 
 ""
-Line: 1429
+Line: 1434
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71386,7 +71376,7 @@ YA:
 
 
 ""
-Line: 1434
+Line: 1439
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71398,7 +71388,7 @@ YA:
 
 
 ""
-Line: 1440
+Line: 1445
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71408,7 +71398,7 @@ YA:
 #Гаурлос
 
 ""
-Line: 1448
+Line: 1453
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71421,7 +71411,7 @@ YA:
 [ruby text="⠀"]Это воспоминания о том, как мой любимый ученик Фуга встретился и заключил контракт с духом ветра.[p]
 
 ""
-Line: 1482
+Line: 1487
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71433,7 +71423,7 @@ YA:
 Вместе есть, вместе сражаться.[r]Такие мелочи становятся ключом к отношениям с фамильяром.[p]
 
 ""
-Line: 1490
+Line: 1495
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71446,7 +71436,7 @@ YA:
 
 
 ""
-Line: 1497
+Line: 1502
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71457,7 +71447,7 @@ YA:
 Демон не слышит этот разговор.[p]
 
 ""
-Line: 1525
+Line: 1530
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71468,7 +71458,7 @@ YA:
 Демон не может прочитать поиск магического ока, потому что [r]нет коннект-связи, вот так.[p]
 
 ""
-Line: 1530
+Line: 1535
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71480,7 +71470,7 @@ YA:
 
 
 ""
-Line: 1535
+Line: 1540
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71491,7 +71481,7 @@ YA:
 [font face="YOWAKU"][font size=25]Спиии...[resetfont][p]
 
 ""
-Line: 1543
+Line: 1548
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71504,7 +71494,7 @@ YA:
 
 
 ""
-Line: 1549
+Line: 1554
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71515,7 +71505,7 @@ YA:
 ...Завтра этот парень будет захвачен злым глазом [r]и превратится в уродливого монстра?[p]
 
 ""
-Line: 1559
+Line: 1564
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71527,7 +71517,7 @@ YA:
 
 
 ""
-Line: 1564
+Line: 1569
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71539,7 +71529,7 @@ YA:
 
 
 ""
-Line: 1571
+Line: 1576
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71551,7 +71541,7 @@ YA:
 
 
 ""
-Line: 1577
+Line: 1582
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71563,7 +71553,7 @@ YA:
 
 
 ""
-Line: 1584
+Line: 1589
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71576,7 +71566,7 @@ YA:
 
 
 ""
-Line: 1590
+Line: 1595
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71588,7 +71578,7 @@ YA:
 
 
 ""
-Line: 1597
+Line: 1602
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71599,7 +71589,7 @@ YA:
 [delay speed=300]・・・[resetdelay]Хорошо.[r]Это последнее испытание.[p]
 
 ""
-Line: 1604
+Line: 1609
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71610,7 +71600,7 @@ YA:
 Стань сильнее.[r]Преодолей слабость своего сердца.[p]
 
 ""
-Line: 1610
+Line: 1615
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71621,7 +71611,7 @@ YA:
 Ты пытаешься найти место для этого демона.[r]Но…[p]
 
 ""
-Line: 1615
+Line: 1620
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71632,7 +71622,7 @@ YA:
 Слабые не должны зависеть друг от друга.[r]Нельзя рухнуть вместе.[p]
 
 ""
-Line: 1620
+Line: 1625
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71645,7 +71635,7 @@ YA:
 
 
 ""
-Line: 1627
+Line: 1632
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71655,7 +71645,7 @@ YA:
 #Гауруос
 
 ""
-Line: 1662
+Line: 1667
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71666,7 +71656,7 @@ YA:
 [font size=75]Иди![resetfont][p]
 
 ""
-Line: 1671
+Line: 1676
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71678,7 +71668,7 @@ YA:
 
 
 ""
-Line: 1697
+Line: 1702
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71690,7 +71680,7 @@ YA:
 
 
 ""
-Line: 1703
+Line: 1708
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71702,7 +71692,7 @@ YA:
 
 
 ""
-Line: 1709
+Line: 1714
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71714,7 +71704,7 @@ YA:
 
 
 ""
-Line: 1720
+Line: 1725
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71725,7 +71715,7 @@ YA:
 Фу-а-а…[r]Отлично выспался в маске для глаз, ну и поспал же я![p]
 
 ""
-Line: 1737
+Line: 1742
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71741,7 +71731,7 @@ YA:
 
 
 ""
-Line: 1744
+Line: 1749
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71753,7 +71743,7 @@ YA:
 
 
 ""
-Line: 1766
+Line: 1771
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71764,7 +71754,7 @@ YA:
 [delay speed=300]・・・・・・[resetdelay][p]
 
 ""
-Line: 1811
+Line: 1816
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71776,7 +71766,7 @@ YA:
 
 
 ""
-Line: 1816
+Line: 1821
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71787,7 +71777,7 @@ YA:
 Однако, раз уж ты использовал эту запретную технику, то,[r]то, что ты стоишь на ногах, не сойдя с ума…[p]
 
 ""
-Line: 1825
+Line: 1830
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71799,7 +71789,7 @@ YA:
 ""
 
 
-Line: 1831
+Line: 1836
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71813,7 +71803,7 @@ YA:
 
 
 ""
-Line: 1838
+Line: 1843
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71826,7 +71816,7 @@ YA:
 
 
 ""
-Line: 1848
+Line: 1853
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71837,7 +71827,7 @@ YA:
 Фу-а-а…[r]Отлично выспался в маске для глаз, ну и поспал же я![p]
 
 ""
-Line: 1865
+Line: 1870
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71853,7 +71843,7 @@ YA:
 
 
 ""
-Line: 1872
+Line: 1877
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71869,7 +71859,7 @@ YA:
 
 
 ""
-Line: 1894
+Line: 1899
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71883,7 +71873,7 @@ YA:
 
 
 ""
-Line: 1905
+Line: 1910
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71900,7 +71890,7 @@ YA:
 
 
 ""
-Line: 1914
+Line: 1919
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71910,7 +71900,7 @@ YA:
 #Гауруос
 
 ""
-Line: 1928
+Line: 1933
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71925,7 +71915,7 @@ YA:
 
 
 ""
-Line: 1942
+Line: 1947
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71935,7 +71925,7 @@ YA:
 #Девилун
 
 ""
-Line: 1954
+Line: 1959
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71948,7 +71938,7 @@ YA:
 
 
 ""
-Line: 1977
+Line: 1982
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71959,7 +71949,7 @@ YA:
 Тем не менее, если просто смотреть в глаза друг другу, то можно общаться в голове,[r]поэтому, когда ко мне вдруг обращаются, я пугаюсь…[p]
 
 ""
-Line: 1986
+Line: 1991
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71970,7 +71960,7 @@ YA:
 Злой глаз, помимо способности читать мысли,[r]обладает различными свойствами, в зависимости от владельца.[p]
 
 ""
-Line: 1992
+Line: 1997
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71981,7 +71971,7 @@ YA:
 Этот волк в маске, наверное, как и ты,[r]может читать память других.[p]
 
 ""
-Line: 1997
+Line: 2002
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71992,7 +71982,7 @@ YA:
 Хм, способность видеть прошлое... кажется, можно ухватить слабости противника[r]и неплохо этим злоупотребить, ку-фу-фу![p]
 
 ""
-Line: 2003
+Line: 2008
 RU:
 NULL
 File: scenario_gauru.ks
@@ -72005,7 +71995,7 @@ YA:
 
 
 ""
-Line: 2027
+Line: 2032
 RU:
 NULL
 File: scenario_gauru.ks
@@ -72018,7 +72008,7 @@ YA:
 
 
 ""
-Line: 2039
+Line: 2044
 RU:
 NULL
 File: scenario_gauru.ks
@@ -72031,7 +72021,7 @@ YA:
 
 
 ""
-Line: 2052
+Line: 2057
 RU:
 NULL
 File: scenario_gauru.ks
@@ -72042,7 +72032,7 @@ YA:
 Ку-фу-фу... неплохо получается![p]
 
 ""
-Line: 2060
+Line: 2065
 RU:
 NULL
 File: scenario_gauru.ks
@@ -72053,7 +72043,7 @@ YA:
 Троллинг - это коронка дьявола! Кажется, ты постепенно приближаешься[r]к дьявольской сущности, а-а![p]
 
 ""
-Line: 2065
+Line: 2070
 RU:
 NULL
 File: scenario_gauru.ks
@@ -72068,7 +72058,7 @@ YA:
 
 
 ""
-Line: 2071
+Line: 2076
 RU:
 NULL
 File: scenario_gauru.ks
@@ -72080,7 +72070,7 @@ YA:
 
 
 ""
-Line: 2098
+Line: 2103
 RU:
 NULL
 File: scenario_gauru.ks
@@ -72092,7 +72082,7 @@ YA:
 
 
 ""
-Line: 2107
+Line: 2112
 RU:
 NULL
 File: scenario_gauru.ks
@@ -72106,7 +72096,7 @@ YA:
 
 
 ""
-Line: 2115
+Line: 2120
 RU:
 NULL
 File: scenario_gauru.ks
@@ -72117,7 +72107,7 @@ YA:
 [font face="DZUYOKU"][font size=80]Фугья!?[resetfont][p]
 
 ""
-Line: 2137
+Line: 2142
 RU:
 NULL
 File: scenario_gauru.ks
@@ -72130,7 +72120,7 @@ YA:
 
 
 ""
-Line: 2145
+Line: 2150
 RU:
 NULL
 File: scenario_gauru.ks
@@ -72142,7 +72132,7 @@ YA:
 
 
 ""
-Line: 2172
+Line: 2177
 RU:
 NULL
 File: scenario_gauru.ks
@@ -72154,7 +72144,7 @@ YA:
 
 
 ""
-Line: 2179
+Line: 2184
 RU:
 NULL
 File: scenario_gauru.ks
@@ -72166,7 +72156,7 @@ YA:
 
 
 ""
-Line: 2187
+Line: 2192
 RU:
 NULL
 File: scenario_gauru.ks
@@ -72959,8 +72949,8 @@ File: scenario_ject.ks
 
 YA:
 ""
-#でびるん
-[font size=50]ぎゃはははは情けなすぎだろ！[resetfont][r]ひーおもしれーw[p]
+#Девилун
+[font size=50]Гяхахахаха, ну ты и жалкий![resetfont][r]Хи-и, как забавно! w[p]
 
 
 ""
@@ -72971,8 +72961,8 @@ File: scenario_ject.ks
 
 YA:
 ""
-#でびるん
-どぉしよっかにゃあ・・・[r]このまま放置してもいいよなぁ・・・[p]
+#Девилун
+И что же мне с тобой делать...[r]Может, так и оставить?[p]
 
 
 
@@ -72984,8 +72974,8 @@ File: scenario_ject.ks
 
 YA:
 ""
-#ジェクト
-[font face="YOWAKU"]あ、 あのっ！ 魔力ならいくらでも[r]渡しますんで、ほんとに・・・[resetfont][p]
+#Джект
+[font face="YOWAKU"]А, э-э! Я вам сколько угодно магии [r]отдам, только, пожалуйста...[resetfont][p]
 
 ""
 Line: 940
@@ -72995,8 +72985,8 @@ File: scenario_ject.ks
 
 YA:
 ""
-#ジェクト
-[font size=56]ほんとに勘弁してくださいぃいぃいぃ！[resetfont][p]
+#Джект
+[font size=56]Пожалуйста, пощадите![resetfont][p]
 
 ""
 Line: 947
@@ -73006,8 +72996,8 @@ File: scenario_ject.ks
 
 YA:
 ""
-#でびるん
-やっちまおうぜーっ！[r]魔力回収ッ！[p]
+#Девилун
+Давай прикончим его![r]Забираем магию![p]
 
 
 
@@ -73019,8 +73009,8 @@ File: scenario_ject.ks
 
 YA:
 ""
-#ジェクト
-ふふ・・・残念だったな。[r]頑丈なコートの上からじゃ効かないぞ！[p]
+#Джект
+Хе-хе... Как жаль.[r]Через мою прочную куртку магия не пройдет![p]
 
 ""
 Line: 985
@@ -73030,9 +73020,9 @@ File: scenario_ject.ks
 
 YA:
 ""
-#でびるん
-くそっ！せっかくのチャンスだったのに[r]選択ミスったか！[p]
-また何か手を出される前に[r]魔力回収して撤退だ！[p]
+#Девилун
+Черт! Такой шанс был, а я [r]выбрал не то![p]
+Надо забрать магию и свалить, [r]пока он что-нибудь не предпринял![p]
 
 ""
 Line: 1009
@@ -73042,8 +73032,8 @@ File: scenario_ject.ks
 
 YA:
 ""
-#ジェクト
-と、ととととととトイレ！[p]
+#Джект
+В-в-в-в-в-в туалет![p]
 
 
 ""
@@ -73054,7 +73044,7 @@ File: scenario_ject.ks
 
 YA:
 ""
-#でびるん
+#Девилун
 
 ""
 Line: 1035
@@ -73064,8 +73054,8 @@ File: scenario_ject.ks
 
 YA:
 ""
-#でびるん
-ぎゃはは！いやー最後面白かったなー！[r]笑った笑った・・・[p]
+#Девилун
+Гяхаха! Ой, как весело было в конце![r]Насмеялся от души...[p]
 
 
 ""
@@ -73076,8 +73066,8 @@ File: scenario_ject.ks
 
 YA:
 ""
-#でびるん
-[font size=50]な、なんだよっ！[resetfont][p]
+#Девилун
+[font size=50]Э, ч-чего?[resetfont][p]
 
 ""
 Line: 1080
@@ -73087,8 +73077,8 @@ File: scenario_ject.ks
 
 YA:
 ""
-#でびるん
-[font size=50]ツンツンやめろ！[resetfont][p]
+#Девилун
+[font size=50]Не тыкай меня![resetfont][p]
 
 ""
 Line: 1101
@@ -73098,8 +73088,8 @@ File: scenario_ject.ks
 
 YA:
 ""
-#でびるん
-あ、あのくすぐりが弱いっていうのはな・・・[r]あっあれは嘘だ[p]
+#Девилун
+А, ну то, что щекотка слабая, это...[r]Ах, это я соврал![p]
 
 
 ""
@@ -73110,8 +73100,8 @@ File: scenario_ject.ks
 
 YA:
 ""
-#でびるん
-ほんとに嘘だって！[p]
+#Девилун
+Да правда, соврал![p]
 
 
 ""
@@ -73122,8 +73112,8 @@ File: scenario_ject.ks
 
 YA:
 ""
-#でびるん
-[font size=75]信じろよ！[resetfont][p]
+#Девилун
+[font size=75]Ну поверь![resetfont][p]
 
 ""
 Line: 1122
@@ -73133,8 +73123,8 @@ File: scenario_ject.ks
 
 YA:
 ""
-#でびるん
-[delay speed=100]・・・[resetdelay]おい、顔を上げんか[p]
+#Девилун
+[delay speed=100]...[resetdelay]Эй, подними лицо.[p]
 
 
 ""
@@ -73145,8 +73135,8 @@ File: scenario_jewelrypink.ks
 
 YA:
 ""
-#ジュエリーピンク
-この間、急に浴室から[r]サフィールちゃんが居なくなったの[p]
+#Джуэлери:Пинку
+Недавно Сафир-тян внезапно [r]исчезла из ванной.[p]
 
 
 
@@ -73158,8 +73148,8 @@ File: scenario_jewelrypink.ks
 
 YA:
 ""
-#ジュエリーピンク
-でも、今分かったわ。[p]
+#Джуэлери:Пинку
+Но теперь я поняла.[p]
 
 
 
@@ -73171,8 +73161,8 @@ File: scenario_jewelrypink.ks
 
 YA:
 ""
-#ジュエリーピンク
-[font size=50]あれはアナタたちの仕業だったのね！[resetfont][p]
+#Джуэлери:Пинку
+[font size=50]Это все ваших рук дело, да?[resetfont][p]
 
 
 ""
@@ -73183,8 +73173,8 @@ File: scenario_jewelrypink.ks
 
 YA:
 ""
-#でびるん
-[font size=50]ふぎゃ！？[r]思ってたのとなんかちげー！[resetfont][p]
+#Девилун
+[font size=50]Фюгя?! [r]Я думал, будет как-то иначе![resetfont][p]
 
 ""
 Line: 93
@@ -88646,7 +88636,7 @@ YA:
 
 
 ""
-Line: 151
+Line: 150
 RU:
 NULL
 File: scenario_Peter.ks
@@ -88660,7 +88650,7 @@ YA:
 
 
 ""
-Line: 160
+Line: 159
 RU:
 NULL
 File: scenario_Peter.ks
@@ -88675,7 +88665,7 @@ YA:
 
 
 ""
-Line: 169
+Line: 168
 RU:
 NULL
 File: scenario_Peter.ks
@@ -88688,7 +88678,7 @@ YA:
 
 
 ""
-Line: 179
+Line: 178
 RU:
 NULL
 File: scenario_Peter.ks
@@ -88706,7 +88696,7 @@ YA:
 
 
 ""
-Line: 187
+Line: 186
 RU:
 NULL
 File: scenario_Peter.ks
@@ -88724,7 +88714,7 @@ YA:
 
 
 ""
-Line: 199
+Line: 198
 RU:
 NULL
 File: scenario_Peter.ks
@@ -88740,7 +88730,7 @@ YA:
 
 
 ""
-Line: 212
+Line: 211
 RU:
 NULL
 File: scenario_Peter.ks
@@ -88758,7 +88748,7 @@ YA:
 
 
 ""
-Line: 223
+Line: 222
 RU:
 NULL
 File: scenario_Peter.ks
@@ -88776,7 +88766,7 @@ YA:
 
 
 ""
-Line: 239
+Line: 238
 RU:
 NULL
 File: scenario_Peter.ks
@@ -88787,7 +88777,7 @@ YA:
 Я выращиваю "невидимые корни" в тех, кого вижу своим злым глазом,[r]и высасываю всю магическую силу тех, кто их касается.[p]
 
 ""
-Line: 268
+Line: 267
 RU:
 NULL
 File: scenario_Peter.ks
@@ -88798,7 +88788,7 @@ YA:
 [ruby text="⠀"]Твоя способность злого бога [ruby text="じ"]рас[ruby text="う"]пространяется по всей Маджилисии с огромной скоростью,[r]подобно посаженной малине.[p]
 
 ""
-Line: 273
+Line: 272
 RU:
 NULL
 File: scenario_Peter.ks
@@ -88813,7 +88803,7 @@ YA:
 
 
 ""
-Line: 278
+Line: 277
 RU:
 NULL
 File: scenario_Peter.ks
@@ -88825,7 +88815,7 @@ YA:
 
 
 ""
-Line: 288
+Line: 287
 RU:
 NULL
 File: scenario_Peter.ks
@@ -88836,7 +88826,7 @@ YA:
 [ruby text="⠀"]Я рассыпал [ruby text="りん"]пыльцу[ruby text="ぷん"] Бельбер,[r]экстракт чеснока, который не любят демоны, и святую воду, смешанную с мочой ангела.[p]
 
 ""
-Line: 295
+Line: 294
 RU:
 NULL
 File: scenario_Peter.ks
@@ -88848,7 +88838,7 @@ YA:
 
 
 ""
-Line: 312
+Line: 311
 RU:
 NULL
 File: scenario_Peter.ks
@@ -88859,7 +88849,7 @@ YA:
 И все же, злой бог лени довольно трудолюбив.[p]
 
 ""
-Line: 318
+Line: 317
 RU:
 NULL
 File: scenario_Peter.ks
@@ -88871,7 +88861,7 @@ YA:
 
 
 ""
-Line: 324
+Line: 323
 RU:
 NULL
 File: scenario_Peter.ks
@@ -88882,7 +88872,7 @@ YA:
 [font face="DZUYOKU"]Кхе-кхе...[resetfont]Ну, чем больше магической силы, [r]тем лучше...[p]
 
 ""
-Line: 340
+Line: 339
 RU:
 NULL
 File: scenario_Peter.ks
@@ -88894,7 +88884,7 @@ YA:
 
 
 ""
-Line: 346
+Line: 345
 RU:
 NULL
 File: scenario_Peter.ks
@@ -88906,7 +88896,7 @@ YA:
 
 
 ""
-Line: 353
+Line: 352
 RU:
 NULL
 File: scenario_Peter.ks
@@ -88917,7 +88907,7 @@ YA:
 Э, эй? Не пойми неправильно! Я просто [emb exp="f.name"]двигался так, чтобы [r]не вызывать подозрений...[p]
 
 ""
-Line: 371
+Line: 370
 RU:
 NULL
 File: scenario_Peter.ks
@@ -88928,7 +88918,7 @@ YA:
 [emb exp="f.name"][delay speed=300]...[resetdelay]Только ты можешь [r]спасти его.[p]
 
 ""
-Line: 378
+Line: 377
 RU:
 NULL
 File: scenario_Peter.ks
@@ -88939,7 +88929,7 @@ YA:
 Назови его истинное имя![r]Его...[delay speed=300]...[resetdelay]истинное имя демона...[p]
 
 ""
-Line: 385
+Line: 384
 RU:
 NULL
 File: scenario_Peter.ks
@@ -88951,7 +88941,7 @@ YA:
 
 
 ""
-Line: 390
+Line: 389
 RU:
 NULL
 File: scenario_Peter.ks
@@ -88962,7 +88952,7 @@ YA:
 
 
 ""
-Line: 411
+Line: 410
 RU:
 NULL
 File: scenario_Peter.ks
@@ -88974,7 +88964,7 @@ YA:
 
 
 ""
-Line: 435
+Line: 434
 RU:
 NULL
 File: scenario_Peter.ks
@@ -88987,7 +88977,7 @@ YA:
 
 
 ""
-Line: 441
+Line: 440
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89000,7 +88990,7 @@ YA:
 
 
 ""
-Line: 449
+Line: 448
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89014,7 +89004,7 @@ YA:
 
 
 ""
-Line: 466
+Line: 465
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89026,7 +89016,7 @@ YA:
 
 
 ""
-Line: 475
+Line: 474
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89038,7 +89028,7 @@ YA:
 
 
 ""
-Line: 482
+Line: 481
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89049,7 +89039,7 @@ YA:
 Его нужно остановить твоими руками.[r]Он же твой важный [delay speed=300]...[resetdelay]ДРУГ, верно?[wait time=500]
 
 ""
-Line: 488
+Line: 487
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89059,7 +89049,7 @@ YA:
 #Питер
 
 ""
-Line: 511
+Line: 510
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89070,7 +89060,7 @@ YA:
 Сейчас его личность начала поглощаться злым глазом,[r]он становится жестоким.[p]
 
 ""
-Line: 520
+Line: 519
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89082,7 +89072,7 @@ YA:
 
 
 ""
-Line: 525
+Line: 524
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89093,7 +89083,7 @@ YA:
 Поэтому останови его своими руками.[r]Ведь он...[p]
 
 ""
-Line: 531
+Line: 530
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89103,7 +89093,7 @@ YA:
 #Питер
 
 ""
-Line: 543
+Line: 542
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89114,7 +89104,7 @@ YA:
 Если он оступится...[r]Направь его.[p]
 
 ""
-Line: 551
+Line: 550
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89125,7 +89115,7 @@ YA:
 [if exp="f.kansou1 == 1"]Ведь это и есть [delay speed=300]...[resetdelay][r]То, что называют друзьями, верно?[else]Он твой важный [delay speed=300]...[resetdelay][r]Друг, верно?[endif]
 
 ""
-Line: 578
+Line: 577
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89136,7 +89126,7 @@ YA:
 [delay speed=300]...[resetdelay][p]
 
 ""
-Line: 607
+Line: 606
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89147,7 +89137,7 @@ YA:
 Ха! Да ты смеёшься![r]Что такое друзья?[p]
 
 ""
-Line: 622
+Line: 621
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89160,7 +89150,7 @@ YA:
 
 
 ""
-Line: 654
+Line: 653
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89172,7 +89162,7 @@ YA:
 
 
 ""
-Line: 685
+Line: 684
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89183,7 +89173,7 @@ YA:
 Заткнись [delay speed=100]...[resetdelay]Заткнись, заткнись![p]
 
 ""
-Line: 692
+Line: 691
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89194,7 +89184,7 @@ YA:
 Чего ты вообще хочешь...[p]
 
 ""
-Line: 698
+Line: 697
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89206,7 +89196,7 @@ YA:
 
 
 ""
-Line: 715
+Line: 714
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89217,7 +89207,7 @@ YA:
 [delay speed=300]...[resetdelay]Да ты же отлично знаешь,[r][emb exp="f.name"][p]
 
 ""
-Line: 738
+Line: 737
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89228,7 +89218,7 @@ YA:
 Ты мой послушный фамильяр.[r]Мой слуга.[p]
 
 ""
-Line: 743
+Line: 742
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89239,7 +89229,7 @@ YA:
 Давай, как обычно, сделай это![r]Я вытащу твою ауру эмоций.[p]
 
 ""
-Line: 758
+Line: 757
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89249,7 +89239,7 @@ YA:
 #Питер
 
 ""
-Line: 782
+Line: 781
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89260,7 +89250,7 @@ YA:
 [emb exp="f.name"]...Ты ищешь у него[r]место, где тебе рады, верно?[p]
 
 ""
-Line: 790
+Line: 789
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89272,7 +89262,7 @@ YA:
 
 
 ""
-Line: 795
+Line: 794
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89283,7 +89273,7 @@ YA:
 В детстве меня предал[ruby text="ま"]ма[ruby text="けも"]мон…[r]да ещё и собственная мать.[p]
 
 ""
-Line: 801
+Line: 800
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89294,7 +89284,7 @@ YA:
 И после побега из дома,[r]источником душ стало моим домом.[p]
 
 ""
-Line: 807
+Line: 806
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89305,7 +89295,7 @@ YA:
 Это место словно Неверленд.[r]Теперь я защищаю, почитаю и верую в богов-демонов.[p]
 
 ""
-Line: 812
+Line: 811
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89317,7 +89307,7 @@ YA:
 
 
 ""
-Line: 817
+Line: 816
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89327,7 +89317,7 @@ YA:
 #Питер
 
 ""
-Line: 839
+Line: 838
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89338,7 +89328,7 @@ YA:
 [delay speed=300]...[resetdelay]Сейчас на меня ничего не действует благодаря защите фей.[p]
 
 ""
-Line: 853
+Line: 852
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89350,7 +89340,7 @@ YA:
 
 
 ""
-Line: 868
+Line: 867
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89362,7 +89352,7 @@ YA:
 
 
 ""
-Line: 884
+Line: 883
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89372,7 +89362,7 @@ YA:
 #Белбер
 
 ""
-Line: 892
+Line: 891
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89384,7 +89374,7 @@ YA:
 
 
 ""
-Line: 905
+Line: 904
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89397,7 +89387,7 @@ YA:
 
 
 ""
-Line: 912
+Line: 911
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89410,7 +89400,7 @@ YA:
 
 
 ""
-Line: 919
+Line: 918
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89421,7 +89411,7 @@ YA:
 Этот мир [delay speed=300]...[resetdelay]в опасности – Маджирисия.[r]Ты же не для этого заключала с ним контракт, верно?[p]
 
 ""
-Line: 926
+Line: 925
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89433,7 +89423,7 @@ YA:
 Пожалуйста. Поверь мне.[endif][wait time=500]
 
 ""
-Line: 931
+Line: 930
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89443,7 +89433,7 @@ YA:
 #Питер
 
 ""
-Line: 973
+Line: 972
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89455,7 +89445,7 @@ YA:
 
 
 ""
-Line: 983
+Line: 982
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89467,7 +89457,7 @@ YA:
 
 
 ""
-Line: 990
+Line: 989
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89478,7 +89468,7 @@ YA:
 Так что все в порядке, я не причиню ему ни вреда, ни боли.[p]
 
 ""
-Line: 996
+Line: 995
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89489,7 +89479,7 @@ YA:
 Если получится запечатать, я отведу его к Источнику Душ[r]и верну магию этой земле.[p]
 
 ""
-Line: 1001
+Line: 1000
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89500,7 +89490,7 @@ YA:
 Тогда его злоба исчезнет, и он станет спокойным.[r]После этого он будет жить в Источнике Душ.[p]
 
 ""
-Line: 1006
+Line: 1005
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89511,7 +89501,7 @@ YA:
 [ruby text="⠀"]Я также забочусь о злых богах, у которых нет дома.[r][ruby text="⠀"]В Источнике Душ полно его сородичей, так что не волнуйся.[p]
 
 ""
-Line: 1011
+Line: 1010
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89522,7 +89512,7 @@ YA:
 Точно! Я позабочусь о том, чтобы ты тоже мог иногда с ним видеться.[p]
 
 ""
-Line: 1017
+Line: 1016
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89533,7 +89523,7 @@ YA:
 В Источник Душ нельзя попасть без разрешения великой феи Фэйри Дью,[r]но я попробую ее убедить.[p]
 
 ""
-Line: 1022
+Line: 1021
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89544,7 +89534,7 @@ YA:
 Он будет жить спокойно и умиротворенно в святилище[r]...Я уверен, что он этого хочет.[p]
 
 ""
-Line: 1027
+Line: 1026
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89555,7 +89545,7 @@ YA:
 Так что, позови его.[r]Его имя...[p]
 
 ""
-Line: 1036
+Line: 1035
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89567,7 +89557,7 @@ YA:
 
 
 ""
-Line: 1041
+Line: 1040
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89577,7 +89567,7 @@ YA:
 #Девилун
 
 ""
-Line: 1048
+Line: 1047
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89589,7 +89579,7 @@ YA:
 
 
 ""
-Line: 1080
+Line: 1079
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89603,7 +89593,7 @@ YA:
 
 
 ""
-Line: 1086
+Line: 1085
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89617,7 +89607,7 @@ YA:
 
 
 ""
-Line: 1094
+Line: 1093
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89631,7 +89621,7 @@ YA:
 
 
 ""
-Line: 1102
+Line: 1101
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89645,7 +89635,7 @@ YA:
 
 
 ""
-Line: 1110
+Line: 1109
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89659,7 +89649,7 @@ YA:
 
 
 ""
-Line: 1119
+Line: 1118
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89669,7 +89659,7 @@ YA:
 #Девилун
 
 ""
-Line: 1143
+Line: 1142
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89680,7 +89670,7 @@ YA:
 [font face="kowai"]Ха-а, я же тебя предупреждал.[delay speed=300]...[resetdelay][r]Если контрактный дух исчез, то сочувствую.[resetfont][p]
 
 ""
-Line: 1148
+Line: 1147
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89692,7 +89682,7 @@ YA:
 
 
 ""
-Line: 1167
+Line: 1166
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89704,7 +89694,7 @@ YA:
 
 
 ""
-Line: 1181
+Line: 1180
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89716,7 +89706,7 @@ YA:
 
 
 ""
-Line: 1195
+Line: 1194
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89728,7 +89718,7 @@ YA:
 
 
 ""
-Line: 1222
+Line: 1221
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89740,7 +89730,7 @@ YA:
 
 
 ""
-Line: 1420
+Line: 1419
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89754,7 +89744,7 @@ YA:
 
 
 ""
-Line: 1427
+Line: 1426
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89768,7 +89758,7 @@ YA:
 
 
 ""
-Line: 1436
+Line: 1435
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89782,7 +89772,7 @@ YA:
 
 
 ""
-Line: 1445
+Line: 1444
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89796,7 +89786,7 @@ YA:
 
 
 ""
-Line: 1454
+Line: 1453
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89810,7 +89800,7 @@ YA:
 
 
 ""
-Line: 1463
+Line: 1462
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89824,7 +89814,7 @@ YA:
 
 
 ""
-Line: 1472
+Line: 1471
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89837,7 +89827,7 @@ YA:
 
 
 ""
-Line: 1481
+Line: 1480
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89853,7 +89843,7 @@ YA:
 
 
 ""
-Line: 1489
+Line: 1488
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89867,7 +89857,7 @@ YA:
 
 
 ""
-Line: 1500
+Line: 1499
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89878,7 +89868,7 @@ YA:
 [font face="kowai"][delay speed=150]Ха… ха…[r]Прошу, добейте меня.[resetdelay][resetfont][p]
 
 ""
-Line: 1510
+Line: 1509
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89893,7 +89883,7 @@ YA:
 
 
 ""
-Line: 1517
+Line: 1516
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89907,7 +89897,7 @@ YA:
 
 
 ""
-Line: 1527
+Line: 1526
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89922,7 +89912,7 @@ YA:
 
 
 ""
-Line: 1536
+Line: 1535
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89935,7 +89925,7 @@ YA:
 
 
 ""
-Line: 1546
+Line: 1545
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89950,7 +89940,7 @@ YA:
 
 
 ""
-Line: 1556
+Line: 1555
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89960,7 +89950,7 @@ YA:
 #Девилун
 
 ""
-Line: 1590
+Line: 1589
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89971,7 +89961,7 @@ YA:
 [font face="kowai"][delay speed=300]…[resetdelay]Я кое-что понял.[resetfont][p]
 
 ""
-Line: 1602
+Line: 1601
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89982,7 +89972,7 @@ YA:
 [font face="kowai"]Ты…[resetfont][p]
 
 ""
-Line: 1616
+Line: 1615
 RU:
 NULL
 File: scenario_Peter.ks
@@ -89993,7 +89983,7 @@ YA:
 [font face="kowai"]Не можешь предать меня.[resetfont][p]
 
 ""
-Line: 1630
+Line: 1629
 RU:
 NULL
 File: scenario_Peter.ks
@@ -90004,7 +89994,7 @@ YA:
 [font face="kowai"]Эта преданность, она отлично видна по твоим поступкам.[resetfont][p]
 
 ""
-Line: 1647
+Line: 1646
 RU:
 NULL
 File: scenario_Peter.ks
@@ -90015,7 +90005,7 @@ YA:
 [font face="kowai"]Твоя преданность, она отлично видна по твоим поступкам![resetfont][p]
 
 ""
-Line: 1654
+Line: 1653
 RU:
 NULL
 File: scenario_Peter.ks
@@ -90026,7 +90016,7 @@ YA:
 [font face="kowai"][ruby text="⠀"]Я —[ruby text="нана"]Семь[ruby text="дай"]Великих[ruby text="аку"]Злых[ruby text="ма"]Демонов,[ruby text="хито"]Один[ruby text="хасира"]Столп,[r]Вельфегор Ленивый![resetfont][p]
 
 ""
-Line: 1660
+Line: 1659
 RU:
 NULL
 File: scenario_Peter.ks
@@ -90037,7 +90027,7 @@ YA:
 [font face="kowai"]Будем верными партнерами[r]До конца жизни![resetfont][p]
 
 ""
-Line: 1666
+Line: 1665
 RU:
 NULL
 File: scenario_Peter.ks
@@ -90048,7 +90038,7 @@ YA:
 [font face="kowai"]Что…♥[r][emb exp="f.name"].[resetfont][p]
 
 ""
-Line: 1686
+Line: 1685
 RU:
 NULL
 File: scenario_Peter.ks
@@ -90058,7 +90048,7 @@ YA:
 #Питер
 
 ""
-Line: 1720
+Line: 1719
 RU:
 NULL
 File: scenario_Peter.ks
@@ -90069,7 +90059,7 @@ YA:
 Прости, но тебе придется временно[r]Побыть в этом камне заточения.[p]
 
 ""
-Line: 1730
+Line: 1729
 RU:
 NULL
 File: scenario_Peter.ks
@@ -90081,7 +90071,7 @@ YA:
 
 
 ""
-Line: 1739
+Line: 1738
 RU:
 NULL
 File: scenario_Peter.ks
@@ -90092,7 +90082,7 @@ YA:
 Хе-хе! Недооценил меня. В пыльце Бельбель[r]заключена огромная сила![p]
 
 ""
-Line: 1755
+Line: 1754
 RU:
 NULL
 File: scenario_Peter.ks
@@ -90104,7 +90094,7 @@ YA:
 
 
 ""
-Line: 1760
+Line: 1759
 RU:
 NULL
 File: scenario_Peter.ks
@@ -90116,7 +90106,7 @@ YA:
 
 
 ""
-Line: 1766
+Line: 1765
 RU:
 NULL
 File: scenario_Peter.ks
@@ -90128,7 +90118,7 @@ YA:
 
 
 ""
-Line: 1774
+Line: 1773
 RU:
 NULL
 File: scenario_Peter.ks
@@ -90142,7 +90132,7 @@ YA:
 
 
 ""
-Line: 1781
+Line: 1780
 RU:
 NULL
 File: scenario_Peter.ks
@@ -90155,7 +90145,7 @@ YA:
 
 
 ""
-Line: 1789
+Line: 1788
 RU:
 NULL
 File: scenario_Peter.ks
@@ -90169,7 +90159,7 @@ YA:
 
 
 ""
-Line: 1796
+Line: 1795
 RU:
 NULL
 File: scenario_Peter.ks
@@ -90180,7 +90170,7 @@ YA:
 Даже если ты злой бог, я думаю, мы сможем[r]Стать хорошими друзьями, раз ты так боготворишь демонов.[p]
 
 ""
-Line: 1804
+Line: 1803
 RU:
 NULL
 File: scenario_Peter.ks
@@ -90193,7 +90183,7 @@ YA:
 
 
 ""
-Line: 1810
+Line: 1809
 RU:
 NULL
 File: scenario_Peter.ks
@@ -90204,7 +90194,7 @@ YA:
 Смотри, [emb exp="f.name"],[r]Он уже сторонится тебя.[p]
 
 ""
-Line: 1817
+Line: 1816
 RU:
 NULL
 File: scenario_Peter.ks
@@ -90217,7 +90207,7 @@ YA:
 
 
 ""
-Line: 1823
+Line: 1822
 RU:
 NULL
 File: scenario_Peter.ks
@@ -90230,7 +90220,7 @@ YA:
 
 
 ""
-Line: 1831
+Line: 1830
 RU:
 NULL
 File: scenario_Peter.ks
@@ -90241,7 +90231,7 @@ YA:
 До встречи,[r][emb exp="f.name"]![p]
 
 ""
-Line: 1848
+Line: 1847
 RU:
 NULL
 File: scenario_Peter.ks
