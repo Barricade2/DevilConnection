@@ -42,11 +42,313 @@ f.phrase = 'Этот существо мне больше не нужен!';
 Line: 89, File: syoukan_k.ks
 f.phrase = 'Как-то всё расплывчато…<br>Плохо видно…';
 Line: 93, File: syoukan_k.ks
+[tb_ptext_show  x="602"  y="846"  size="34"  color="0x5da3ad"  time="500"  text="Привет"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 69, File: Chapter4_NEO.ks
+[tb_ptext_show  x="263"  y="844"  size="34"  color="0x5da3ad"  time="500"  text="Это Нео-Вселенная, мир только для меня и тебя"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 72, File: Chapter4_NEO.ks
+[tb_ptext_show  x="397"  y="846"  size="34"  color="0x5da3ad"  time="500"  text="...Я рад видеть твоё лицо"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 75, File: Chapter4_NEO.ks
+[tb_ptext_show  x="351"  y="844"  size="34"  color="0x5da3ad"  time="800"  text="Отдохни, пока идёт загрузка"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 78, File: Chapter4_NEO.ks
+[tb_ptext_show  x="558"  y="846"  size="34"  color="0x5da3ad"  time="1000"  text="..........."  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 81, File: Chapter4_NEO.ks
+[tb_ptext_show  x="457"  y="844"  size="34"  color="0x5da3ad"  time="500"  text="Не в таком случае...?"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 85, File: Chapter4_NEO.ks
+[tb_ptext_show  x="423"  y="843"  size="34"  color="0x5da3ad"  time="500"  text="Тогда я не буду насильно тебя останавливать"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 89, File: Chapter4_NEO.ks
+[tb_ptext_show  x="472"  y="844"  size="34"  color="0x5da3ad"  time="500"  text="Я должен спасти его... не так ли?"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 93, File: Chapter4_NEO.ks
+[tb_ptext_show  x="415"  y="845"  size="34"  color="0x5da3ad"  time="500"  text="Ты действительно трудолюбивый, не так ли?"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 100, File: Chapter4_NEO.ks
+[tb_ptext_show  x="255"  y="843"  size="34"  color="0x5da3ad"  time="500"  text="...Это замечательно, когда ты можешь стараться ради кого-то"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 104, File: Chapter4_NEO.ks
+[tb_ptext_show  x="380"  y="844"  size="34"  color="0x5da3ad"  time="500"  text="Эй, эй, я тоже становлюсь лучше?"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 108, File: Chapter4_NEO.ks
+[tb_ptext_show  x="299"  y="844"  size="34"  color="0x5da3ad"  time="500"  text="Я рад, что наконец-то вижу тебя счастливым"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 112, File: Chapter4_NEO.ks
+[tb_ptext_show  x="380"  y="844"  size="34"  color="0x5da3ad"  time="500"  text="Я присматриваю за твоим счастьем ближе всех"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 116, File: Chapter4_NEO.ks
+[tb_ptext_show  x="341"  y="843"  size="34"  color="0x5da3ad"  time="500"  text="Ты так интересуешься мной?"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 123, File: Chapter4_NEO.ks
+[tb_ptext_show  x="404"  y="846"  size="34"  color="0x5da3ad"  time="500"  text="...Что ты хочешь знать обо мне?"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 126, File: Chapter4_NEO.ks
+[tb_ptext_show  x="596"  y="845"  size="34"  color="0x5da3ad"  time="500"  text="Нет"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 141, File: Chapter4_NEO.ks
+[tb_ptext_show  x="399"  y="844"  size="34"  color="0x5da3ad"  time="500"  text="...Я ненавижу быть связанным именем"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 144, File: Chapter4_NEO.ks
+[tb_ptext_show  x="222"  y="844"  size="34"  color="0x5da3ad"  time="500"  text="Но, возможно, это неплохо, когда ты даёшь мне имя снова"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 149, File: Chapter4_NEO.ks
+[tb_ptext_show  x="317"  y="843"  size="34"  color="0x5da3ad"  time="500"  text="Бог, вместивший волю того ребёнка, которого ты хочешь спасти"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 157, File: Chapter4_NEO.ks
+[tb_ptext_show  x="347"  y="844"  size="34"  color="0x5da3ad"  time="500"  text="Но сейчас я только твой Бог... вот так"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 161, File: Chapter4_NEO.ks
+[tb_ptext_show  x="349"  y="844"  size="34"  color="0x5da3ad"  time="500"  text="Ты можешь сильно положиться на меня"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 165, File: Chapter4_NEO.ks
+[tb_ptext_show  x="246"  y="844"  size="34"  color="0x5da3ad"  time="500"  text="Я уверен, что ангел тоже поможет тебе"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 169, File: Chapter4_NEO.ks
+[tb_ptext_show  x="368"  y="844"  size="34"  color="0x5da3ad"  time="500"  text="Это наша третья встреча"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 176, File: Chapter4_NEO.ks
+[tb_ptext_show  x="467"  y="844"  size="34"  color="0x5da3ad"  time="500"  text="Конечно, считая с нуля"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 180, File: Chapter4_NEO.ks
+[tb_ptext_show  x="319"  y="844"  size="34"  color="0x5da3ad"  time="500"  text="...Это напоминает мне о тех днях"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 184, File: Chapter4_NEO.ks
+[tb_ptext_show  x="261"  y="844"  size="34"  color="0x5da3ad"  time="500"  text="Единственная твоя реакция, не являющаяся моим творением, всегда свежа"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 187, File: Chapter4_NEO.ks
+[tb_ptext_show  x="358"  y="844"  size="34"  color="0x5da3ad"  time="500"  text="Я мог сделать всё, что угодно, даже если это было хлопотно, если бы ты этого хотел"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 190, File: Chapter4_NEO.ks
+[tb_ptext_show  x="255"  y="844"  size="34"  color="0x5da3ad"  time="500"  text="Но... ты всегда думал только о том ребёнке, которого не смог спасти"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 194, File: Chapter4_NEO.ks
+[tb_ptext_show  x="323"  y="845"  size="34"  color="0x5da3ad"  time="500"  text="Я хотел бы быть местом, где ты мог бы быть... "  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 197, File: Chapter4_NEO.ks
+[tb_ptext_show  x="346"  y="844"  size="34"  color="0x5da3ad"  time="500"  text="Я уверен, что это невозможно, пока есть этот конец"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 200, File: Chapter4_NEO.ks
+[tb_ptext_show  x="251"  y="844"  size="34"  color="0x5da3ad"  time="500"  text="Но именно потому, что всё идёт не так, как мы хотим, я смог принять решение"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 203, File: Chapter4_NEO.ks
+[tb_ptext_show  x="374"  y="844"  size="34"  color="0x5da3ad"  time="500"  text="Я должен сделать тебя местом, где ты можешь быть"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 208, File: Chapter4_NEO.ks
+[tb_ptext_show  x="332"  y="844"  size="34"  color="0x5da3ad"  time="500"  text="Нельзя останавливаться здесь"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 216, File: Chapter4_NEO.ks
+[tb_ptext_show  x="307"  y="844"  size="34"  color="0x5da3ad"  time="500"  text="В конце концов, ты уже не тот, что был раньше"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 220, File: Chapter4_NEO.ks
+[tb_ptext_show  x="335"  y="844"  size="34"  color="0x5da3ad"  time="1000"  text="На самом деле я не хотел быть богом"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 229, File: Chapter4_NEO.ks
+[tb_ptext_show  x="282"  y="844"  size="34"  color="0x5da3ad"  time="1000"  text="Сколько бы всемогущества я ни получал, даже если бы я контролировал весь этот мир"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 232, File: Chapter4_NEO.ks
+[tb_ptext_show  x="321"  y="844"  size="34"  color="0x5da3ad"  time="1000"  text="Ты не удовлетворён, поэтому и я не удовлетворён"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 235, File: Chapter4_NEO.ks
+[tb_ptext_show  x="305"  y="844"  size="34"  color="0x5da3ad"  time="500"  text="Как бы мы ни старались, этот путь - тупик для тебя"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 238, File: Chapter4_NEO.ks
+[tb_ptext_show  x="404"  y="848"  size="34"  color="0x5da3ad"  time="500"  text="Вот почему я стал одним с тобой"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 241, File: Chapter4_NEO.ks
+[tb_ptext_show  x="384"  y="845"  size="34"  color="0x5da3ad"  time="500"  text="Ты в то время тоже этого сильно хотел"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 244, File: Chapter4_NEO.ks
+[tb_ptext_show  x="360"  y="845"  size="34"  color="0x5da3ad"  time="500"  text="Я ленив, но мне не нравится скука"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 248, File: Chapter4_NEO.ks
+[tb_ptext_show  x="502"  y="838"  size="34"  color="0x5da3ad"  time="500"  text="Пора заканчивать с позой"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 251, File: Chapter4_NEO.ks
+[tb_ptext_show  x="462"  y="838"  size="34"  color="0x5da3ad"  time="500"  text="Прекрасное время снова начнёт двигаться"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 254, File: Chapter4_NEO.ks
+[tb_ptext_show  x="353"  y="844"  size="34"  color="0x5da3ad"  time="500"  text="Но если мы продолжим так, я снова рожусь"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 257, File: Chapter4_NEO.ks
+[tb_ptext_show  x="392"  y="844"  size="34"  color="0x5da3ad"  time="500"  text="Ну же... Открой книгу и загрузи её"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 261, File: Chapter4_NEO.ks
+[tb_ptext_show  x="374"  y="845"  size="34"  color="0x5da3ad"  time="500"  text="Покажи мне поиски концовки, которую ты хочешь"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 265, File: Chapter4_NEO.ks
+[tb_ptext_show  x="602"  y="846"  size="34"  color="0x5da3ad"  time="500"  text="Привет"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 418, File: Chapter4_NEO.ks
+[tb_ptext_show  x="310"  y="844"  size="34"  color="0x5da3ad"  time="500"  text="Я не думал, что вернусь сюда снова"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 421, File: Chapter4_NEO.ks
+[tb_ptext_show  x="327"  y="844"  size="34"  color="0x5da3ad"  time="500"  text="Ты действительно интересный, мне не надоедает смотреть на тебя"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 425, File: Chapter4_NEO.ks
+[tb_ptext_show  x="355"  y="844"  size="34"  color="0x5da3ad"  time="500"  text="Ты можешь повторять это в любое время и сколько угодно раз"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 428, File: Chapter4_NEO.ks
+[tb_ptext_show  x="418"  y="844"  size="34"  color="0x5da3ad"  time="500"  text="Я всегда буду внутри тебя"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 432, File: Chapter4_NEO.ks
+[tb_ptext_show  x="602"  y="846"  size="34"  color="0x5da3ad"  time="500"  text="Привет"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 463, File: Chapter4_NEO.ks
+[tb_ptext_show  x="175"  y="844"  size="34"  color="0x5da3ad"  time="500"  text="Я думал, что смогу спокойно уснуть, но я не ожидал, что вернусь сюда снова"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 466, File: Chapter4_NEO.ks
+[tb_ptext_show  x="292"  y="844"  size="34"  color="0x5da3ad"  time="500"  text="...Может быть, ты слишком любишь меня?"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 470, File: Chapter4_NEO.ks
+[tb_ptext_show  x="598"  y="844"  size="34"  color="0x5da3ad"  time="500"  text="..."  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 473, File: Chapter4_NEO.ks
+[tb_ptext_show  x="279"  y="844"  size="34"  color="0x5da3ad"  time="500"  text="Нет, тебе нравится этот мир, я знаю"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 477, File: Chapter4_NEO.ks
+[tb_ptext_show  x="297"  y="844"  size="34"  color="0x5da3ad"  time="500"  text="Я хотел бы быть богом, который может создать такой мир"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 481, File: Chapter4_NEO.ks
+[tb_ptext_show  x="341"  y="844"  size="34"  color="0x5da3ad"  time="500"  text="...У меня есть такое чувство, но"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 485, File: Chapter4_NEO.ks
+[tb_ptext_show  x="291"  y="844"  size="34"  color="0x5da3ad"  time="500"  text="...С моей силой этот мир может быть каким угодно"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 488, File: Chapter4_NEO.ks
+[tb_ptext_show  x="191"  y="844"  size="34"  color="0x5da3ad"  time="500"  text="Я знаю путь к счастью, хорошо, если ты проведёшь разные исследования"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 492, File: Chapter4_NEO.ks
+[tb_ptext_show  x="289"  y="844"  size="34"  color="0x5da3ad"  time="500"  text="Я буду смотреть на тебя всё время"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 496, File: Chapter4_NEO.ks
+[tb_ptext_show  x="554"  y="408"  size="34"  color="0x5da3ad"  time="500"  text="Что случилось?"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 503, File: Chapter4_NEO.ks
+[tb_ptext_show  x="354"  y="408"  size="34"  color="0x5da3ad"  time="500"  text="Может быть... Ты ждёшь меня?"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 506, File: Chapter4_NEO.ks
+[tb_ptext_show  x="394"  y="408"  size="34"  color="0x5da3ad"  time="500"  text="Я рад, что я тебе нужен"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 509, File: Chapter4_NEO.ks
+[tb_ptext_show  x="324"  y="408"  size="34"  color="0x5da3ad"  time="500"  text="Фуваа... Внутри тебя так тепло, мне это та-а-ак нравится"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 512, File: Chapter4_NEO.ks
+[tb_ptext_show  x="280"  y="408"  size="34"  color="0x5da3ad"  time="500"  text="Фуваа... Использовать силу Лоада на полную катушку — на удивление утомительно"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 518, File: Chapter4_NEO.ks
+[tb_ptext_show  x="445"  y="408"  size="34"  color="0x5da3ad"  time="500"  text="Дайте немного отдохнуть..."  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 521, File: Chapter4_NEO.ks
+[tb_ptext_show  x="515"  y="408"  size="34"  color="0x5da3ad"  time="500"  text="Муня-муня..."  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 524, File: Chapter4_NEO.ks
+[tb_ptext_show  x="633"  y="844"  size="34"  color="0x5da3ad"  time="500"  text="Привет"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 33, File: Devil_Chapter4.ks
+[tb_ptext_show  x="492"  y="844"  size="34"  color="0x5da3ad"  time="500"  text="Прошу прощения, что беспокою во время сна"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 36, File: Devil_Chapter4.ks
+[tb_ptext_show  x="413"  y="844"  size="34"  color="0x5da3ad"  time="500"  text="Рад снова встретиться с тобой"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 39, File: Devil_Chapter4.ks
+[tb_ptext_show  x="351"  y="844"  size="34"  color="0x5da3ad"  time="500"  text="Последнюю неделю я отдыхал, но..."  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 43, File: Devil_Chapter4.ks
+[tb_ptext_show  x="359"  y="844"  size="34"  color="0x5da3ad"  time="500"  text="Похоже, ты снова использовал мою силу"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 46, File: Devil_Chapter4.ks
+[tb_ptext_show  x="204"  y="844"  size="34"  color="0x5da3ad"  time="500"  text="Ты не только его одного делаешь счастливым, но и направляешь всех к счастью, ты действительно потрясающий"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 50, File: Devil_Chapter4.ks
+[tb_ptext_show  x="243"  y="844"  size="34"  color="0x5da3ad"  time="500"  text="... Меня смущает, что за этим наблюдал падший ангел"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 53, File: Devil_Chapter4.ks
+[tb_ptext_show  x="282"  y="844"  size="34"  color="0x5da3ad"  time="500"  text="Но... похоже, в ближайшее время я не понадоблюсь"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 57, File: Devil_Chapter4.ks
+[tb_ptext_show  x="578"  y="844"  size="34"  color="0x5da3ad"  time="500"  text="..."  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 61, File: Devil_Chapter4.ks
+[tb_ptext_show  x="235"  y="844"  size="34"  color="0x5da3ad"  time="500"  text="Если я понадоблюсь, ты всегда можешь обратиться ко мне"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 64, File: Devil_Chapter4.ks
+[tb_ptext_show  x="245"  y="844"  size="34"  color="0x5da3ad"  time="500"  text="Поскольку это ты, ты, вероятно, захочешь исследовать еще много разных возможностей"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 67, File: Devil_Chapter4.ks
+[tb_ptext_show  x="331"  y="844"  size="34"  color="0x5da3ad"  time="500"  text="В этом случае возьми книгу и вернись к началу цикла"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 71, File: Devil_Chapter4.ks
+[tb_ptext_show  x="352"  y="844"  size="34"  color="0x5da3ad"  time="500"  text="Может быть, мое счастье в том, что я тебе нужен?"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 75, File: Devil_Chapter4.ks
+[tb_ptext_show  x="536"  y="844"  size="34"  color="0x5da3ad"  time="500"  text="...да ну что я"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 79, File: Devil_Chapter4.ks
+[tb_ptext_show  x="325"  y="844"  size="34"  color="0x5da3ad"  time="500"  text="Я, начиная с этого момента, не собираюсь доживать до завтра"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 82, File: Devil_Chapter4.ks
+[tb_ptext_show  x="452"  y="844"  size="34"  color="0x5da3ad"  time="500"  text="С вами все будет в порядке"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 86, File: Devil_Chapter4.ks
+[tb_ptext_show  x="445"  y="844"  size="34"  color="0x5da3ad"  time="500"  text="Вы можете проложить себе путь к любой судьбе"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 89, File: Devil_Chapter4.ks
+[tb_ptext_show  x="371"  y="844"  size="34"  color="0x5da3ad"  time="500"  text="Фуваа... Я тоже немного посплю"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 94, File: Devil_Chapter4.ks
+[tb_ptext_show  x="508"  y="844"  size="34"  color="0x5da3ad"  time="500"  text="Спокойной ночи..."  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 97, File: Devil_Chapter4.ks
+[tb_ptext_show  x="170"  y="255"  size="33"  color="0xffffff"  time="500"  anim="false"  face="craftmincho"  text="&tf.endData.phrase"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+Line: 61, File: end.ks
+[tb_ptext_show  x="505"  y="414"  size="34"  color="0x5da3ad"  time="500"  text="С тобой одни хлопоты"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="false"  in_effect="fadeInDown"  out_effect="flipOutX"  ]
+Line: 1755, File: loop_Chapter4.ks
+[tb_ptext_show  x="464"  y="95"  size="34"  color="0x5da3ad"  time="500"  text="Я хочу, чтобы ты обнял меня..."  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 1068, File: mp_kill.ks
+[tb_ptext_show  x="300"  y="95"  size="34"  color="0x5da3ad"  time="500"  text="Того тебя, которого я не мог спасти, всегда заботили только демоны"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 1071, File: mp_kill.ks
+[tb_ptext_show  x="300"  y="95"  size="34"  color="0x5da3ad"  time="500"  text="Ты даже не взглянул на меня, того, кто был рядом"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 1075, File: mp_kill.ks
+[tb_ptext_show  x="615"  y="95"  size="34"  color="0x5da3ad"  time="500"  text="Но сейчас"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 1079, File: mp_kill.ks
+[tb_ptext_show  x="343"  y="95"  size="34"  color="0x5da3ad"  time="500"  text="Мне кажется, ты смотришь на меня прямо"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 1082, File: mp_kill.ks
+[tb_ptext_show  x="355"  y="95"  size="34"  color="0x5da3ad"  time="500"  text="Ах, такой конец... Я... очень счастлив"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 1086, File: mp_kill.ks
+[tb_ptext_show  x="458"  y="415"  size="30"  color="0xff0000"  time="3000"  text="~Исследование Бельфегора~"  anim="true"  face="kowai"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 67, File: scene1.ks
+[tb_ptext_show  x="520"  y="416"  size="30"  color="0x2ea6b6"  time="1000"  text="~Исследование возможностей~"  anim="true"  face="Yawamin"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 73, File: scene1.ks
+[tb_ptext_show  x="520"  y="416"  size="30"  color="0x2ea6b6"  time="1000"  text="~Исследование концовки~"  anim="true"  face="Yawamin"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 79, File: scene1.ks
+[tb_ptext_show  x="520"  y="416"  size="30"  color="0x2ea6b6"  time="1000"  text="~Поиск истинного имени~"  anim="true"  face="Yawamin"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+Line: 85, File: scene1.ks
+[tb_ptext_show  x="85"  y="96"  size="33"  color="0xffffff"  time="100"  anim="false"  face="craftmincho"  text="Сначала я покажу тебе силу<br>демона.<br>Так что давай, попробуй меня призвать!"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+Line: 20, File: syoukan.ks
+[tb_ptext_show  x="92"  y="96"  size="33"  color="0xffffff"  time="100"  anim="false"  face="craftmincho"  text="&tf.tipsList[f.tips++%tf.tipsList.length]"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+Line: 26, File: syoukan.ks
+[tb_ptext_show  x="86"  y="119"  size="33"  color="0xffffff"  time="100"  anim="false"  face="craftmincho"  text="Куда это ты пропадал, а?!<br>Не заставляй меня ждать слишком долго!"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+Line: 42, File: syoukan.ks
+[tb_ptext_show  x="83"  y="120"  size="33"  color="0xffffff"  time="100"  anim="false"  face="craftmincho"  text="Дело уже сделано?<br>Не заставляй меня слишком ждать!"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+Line: 55, File: syoukan.ks
+[tb_ptext_show  x="85"  y="114"  size="33"  color="0xffffff"  time="50"  anim="false"  face="craftmincho"  text="&f.phrase"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+Line: 105, File: syoukan.ks
+[tb_ptext_show  x="85"  y="129"  size="33"  color="0xffffff"  time="0"  anim="false"  face="craftmincho"  text="&tf.crownPhases[f.crown].phrase"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+Line: 227, File: syoukan.ks
+[tb_ptext_show  x="85"  y="129"  size="33"  color="0xffffff"  time="0"  anim="false"  face="craftmincho"  text="&tf.sawaruPhases[f.sawaru].phrase"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+Line: 269, File: syoukan.ks
+[tb_ptext_show  x="85"  y="129"  size="33"  color="0xffffff"  time="0"  anim="false"  face="craftmincho"  text="&tf.mimiPhases[f.mimi].phrase"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+Line: 315, File: syoukan.ks
+[tb_ptext_show  x="85"  y="129"  size="33"  color="0xffffff"  time="0"  anim="false"  face="craftmincho"  text="&tf.tunoTexts[f.tuno]"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+Line: 357, File: syoukan.ks
+[tb_ptext_show  x="85"  y="129"  size="33"  color="0xffffff"  time="0"  anim="false"  face="craftmincho"  text="&tf.tunoTexts[f.tuno]"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+Line: 375, File: syoukan.ks
+[tb_ptext_show  x="85"  y="129"  size="33"  color="0xffffff"  time="0"  anim="false"  face="craftmincho"  text="&tf.atamaPhases[f.atama].phrase"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+Line: 443, File: syoukan.ks
+[tb_ptext_show  x="85"  y="129"  size="33"  color="0xffffff"  time="0"  anim="false"  face="craftmincho"  text="Не трогай."  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+Line: 470, File: syoukan.ks
+[tb_ptext_show  x="87"  y="141"  size="33"  color="0xffffff"  time="0"  anim="false"  face="craftmincho"  text="Ха... Я не сплю"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+Line: 496, File: syoukan.ks
+[tb_ptext_show  x="89"  y="117"  size="33"  color="0xffffff"  time="50"  anim="false"  face="craftmincho"  text="Нет, это невозможно...<br>Выбери что-то другое"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+Line: 560, File: syoukan.ks
+[tb_ptext_show  x="85"  y="129"  size="33"  color="0xffffff"  time="50"  anim="false"  face="craftmincho"  text="Уже закончилось, верно!"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+Line: 576, File: syoukan.ks
+[tb_ptext_show  x="85"  y="114"  size="33"  color="0xffffff"  time="50"  anim="false"  face="craftmincho"  text="С&nbsp;этим&nbsp;типом&nbsp;коннект...<br>сделаем~?"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+Line: 596, File: syoukan.ks
+[tb_ptext_show  x="89"  y="95"  size="33"  color="0xffffff"  time="0"  anim="false"  face="craftmincho"  text="Какой приятный звук~<br>Мое MP немного увеличилось!<br>Только из-за "увеличилось"... вот так!"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+Line: 775, File: syoukan.ks
+[tb_ptext_show  x="85"  y="129"  size="33"  color="0xffffff"  time="0"  anim="false"  face="craftmincho"  text="Даже если ты будешь играть снова и снова, это не сработает.<br>Сделай это позже."  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+Line: 783, File: syoukan.ks
+[tb_ptext_show  x="92"  y="96"  size="33"  color="0xffffff"  time="100"  anim="false"  face="craftmincho"  text="Вы закончили с покупками?<br>Когда призовёте 3 питомца,<br>Давайте съедим вкусняшку!"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+Line: 23, File: syoukan_bell.ks
+[tb_ptext_show  x="92"  y="96"  size="33"  color="0xffffff"  time="100"  anim="false"  face="craftmincho"  text="Хаа хаа... Еще больше с<br>этими ребятами коннект <br>и отнимем магию...! "  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+Line: 35, File: syoukan_bell.ks
+[tb_ptext_show  x="85"  y="114"  size="33"  color="0xffffff"  time="50"  anim="false"  face="craftmincho"  text="Что это за шумный колокольчик,<br>быстро остановите его!"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+Line: 48, File: syoukan_bell.ks
+[tb_ptext_show  x="85"  y="114"  size="33"  color="0xffffff"  time="50"  anim="false"  face="craftmincho"  text="Этот колокольчик снова шумит,<br>выбросить его, что ли?"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+Line: 52, File: syoukan_bell.ks
+[tb_ptext_show  x="92"  y="96"  size="33"  color="0xffffff"  time="100"  anim="false"  face="KaiseiDecol-Bold"  text="&tf.tipsList[f.tips++%tf.tipsList.length]"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+Line: 18, File: syoukan_Devil.ks
+[tb_ptext_show  x="83"  y="120"  size="33"  color="0xffffff"  time="100"  anim="false"  face="KaiseiDecol-Bold"  text="Спасибо за старания!<br>Вы нашли то, что искали?"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+Line: 26, File: syoukan_Devil.ks
+[tb_ptext_show  x="85"  y="94"  size="33"  color="0xffffff"  time="50"  anim="false"  face="KaiseiDecol-Bold"  text="&f.phrase"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+Line: 76, File: syoukan_Devil.ks
+[tb_ptext_show  x="89"  y="117"  size="33"  color="0xffffff"  time="50"  anim="false"  face="KaiseiDecol-Bold"  text="Похоже, еще не время"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+Line: 163, File: syoukan_Devil.ks
+[tb_ptext_show  x="85"  y="129"  size="33"  color="0xffffff"  time="50"  anim="false"  face="KaiseiDecol-Bold"  text="Вы уже призвали меня?"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+Line: 179, File: syoukan_Devil.ks
+[tb_ptext_show  x="85"  y="114"  size="33"  color="0xffffff"  time="50"  anim="false"  face="KaiseiDecol-Bold"  text="Итак! Коннект... <br>сделаем~?"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+Line: 199, File: syoukan_Devil.ks
+[tb_ptext_show  x="85"  y="129"  size="33"  color="0xffffff"  time="50"  anim="false"  face="KaiseiDecol-Bold"  text="&tf.tapPhrase[f.syoukanDevilTap]"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+Line: 403, File: syoukan_Devil.ks
 [tb_ptext_show  name="syoukan_devi_phrase"  x="92"  y="96"  size="33"  color="0xffffff"  time="100"  anim="false"  face="craftmincho"  text="&tf.tipsList[f.tips++%tf.tipsList.length]"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
 Line: 21, File: syoukan_k.ks
 [tb_ptext_show  name="syoukan_devi_phrase"  x="85"  y="114"  size="33"  color="0xffffff"  time="100"  anim="false"  face="craftmincho"  text="・・・"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
 Line: 41, File: syoukan_k.ks
-[tb_ptext_show  name="syoukan_devi_phrase"  x="85"  y="114"  size="33"  color="0xffffff"  time="100"  anim="false"  face="craftmincho"  text="Куда это ты запропастился, а?<br>Не заставляй Великого Меня ждать!"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+[tb_ptext_show  name="syoukan_devi_phrase"  x="85"  y="114"  size="33"  color="0xffffff"  time="100"  anim="false"  face="craftmincho"  text="Куда это ты запропастился, а?<br>Не заставляй Меня ждать!"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
 Line: 46, File: syoukan_k.ks
-[tb_ptext_show  name="syoukan_devi_phrase"  x="88"  y="114"  size="33"  color="0xffffff"  time="100"  anim="false"  face="craftmincho"  text="Закончил?<br>Хе, не заставляй Великого Меня ждать, понял?"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+[tb_ptext_show  name="syoukan_devi_phrase"  x="88"  y="114"  size="33"  color="0xffffff"  time="100"  anim="false"  face="craftmincho"  text="Закончил?<br>Хе, не заставляй Меня ждать, понял?"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
 Line: 67, File: syoukan_k.ks
+[tb_ptext_show  x="85"  y="114"  size="33"  color="0xffffff"  time="50"  anim="false"  face="craftmincho"  text="&f.phrase"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+Line: 116, File: syoukan_k.ks
+[tb_ptext_show  x="85"  y="129"  size="33"  color="0xffffff"  time="0"  anim="false"  face="craftmincho"  text="&tf.crownPhases[f.crown].phrase"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+Line: 229, File: syoukan_k.ks
+[tb_ptext_show  x="85"  y="129"  size="33"  color="0xffffff"  time="0"  anim="false"  face="craftmincho"  text="&tf.sawaruPhases[f.sawaru].phrase"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+Line: 288, File: syoukan_k.ks
+[tb_ptext_show  x="85"  y="129"  size="33"  color="0xffffff"  time="0"  anim="false"  face="craftmincho"  text="&tf.mimiPhases[f.mimi].phrase"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+Line: 351, File: syoukan_k.ks
+[tb_ptext_show  x="85"  y="129"  size="33"  color="0xffffff"  time="0"  anim="false"  face="craftmincho"  text="&tf.tunoPhases[f.tuno].phrase"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+Line: 448, File: syoukan_k.ks
+[tb_ptext_show  x="85"  y="129"  size="33"  color="0xffffff"  time="0"  anim="false"  face="craftmincho"  text="&tf.tunoPhases[f.tuno].phrase"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+Line: 481, File: syoukan_k.ks
+[tb_ptext_show  x="85"  y="114"  size="33"  color="0xffffff"  time="0"  anim="false"  face="craftmincho"  text="&tf.atamaPhases[f.atama].phrase"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+Line: 538, File: syoukan_k.ks
+[tb_ptext_show  x="85"  y="129"  size="33"  color="0xffffff"  time="0"  anim="false"  face="craftmincho"  text="Не трогай."  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+Line: 565, File: syoukan_k.ks
+[tb_ptext_show  x="85"  y="129"  size="33"  color="0xffffff"  time="0"  anim="false"  face="craftmincho"  text="Ха… Я не сплю!"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+Line: 591, File: syoukan_k.ks
+[tb_ptext_show  x="84"  y="119"  size="33"  color="0xffffff"  time="50"  anim="false"  face="craftmincho"  text="Разве не понятно, что это невозможно?<br>Возьми что-нибудь другое."  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+Line: 655, File: syoukan_k.ks
+[tb_ptext_show  x="85"  y="129"  size="33"  color="0xffffff"  time="50"  anim="false"  face="craftmincho"  text="Разве все уже не закончилось?"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+Line: 671, File: syoukan_k.ks
+[tb_ptext_show  x="85"  y="114"  size="33"  color="0xffffff"  time="50"  anim="false"  face="craftmincho"  text="Может, выкачаем магию из этого…<br>Силой?"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+Line: 691, File: syoukan_k.ks
+[tb_ptext_show  x="84"  y="115"  size="33"  color="0xffffff"  time="0"  anim="false"  face="craftmincho"  text="Тихий, еле слышный звук…<br>Мое MP немного увеличилось."  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+Line: 864, File: syoukan_k.ks
+[tb_ptext_show  x="83"  y="118"  size="33"  color="0xffffff"  time="0"  anim="false"  face="craftmincho"  text="Даже если ты подуешь много раз, эффекта не будет.<br>Попробуй позже, когда пройдет время."  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+Line: 872, File: syoukan_k.ks
+[tb_ptext_show  x="89"  y="118"  size="33"  color="0xffffff"  time="0"  anim="false"  face="craftmincho"  text="Мой злой глаз сияет!<br>Давай сделаем это!"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+Line: 913, File: syoukan_k.ks
+[tb_ptext_show  x="91"  y="139"  size="33"  color="0xffffff"  time="100"  anim="false"  face="craftmincho"  text="Что такое в такое время…"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+Line: 5, File: syoukan_nezeru.ks
+[tb_ptext_show  x="100"  y="106"  size="36"  color="0xffffff"  time="100"  anim="false"  face="craftmincho"  text="Эй…!? <br>Не влез ли ты сюда самовольно, а?!"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+Line: 16, File: syoukan_nezeru.ks
+[tb_ptext_show  x="91"  y="139"  size="33"  color="0xffffff"  time="100"  anim="false"  face="craftmincho"  text="Оэээ! Каха!"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+Line: 8, File: syoukan_Peter.ks
+[tb_ptext_show  x="91"  y="139"  size="33"  color="0xffffff"  time="100"  anim="false"  face="craftmincho"  text="Хаа… Хаа…"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+Line: 14, File: syoukan_Peter.ks
+[tb_ptext_show  x="95"  y="120"  size="33"  color="0xffffff"  time="100"  anim="false"  face="craftmincho"  text="Магия в моем теле<br>Бесится как никогда."  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+Line: 18, File: syoukan_Peter.ks
+[tb_ptext_show  x="91"  y="139"  size="33"  color="0xffffff"  time="100"  anim="false"  face="craftmincho"  text="Черт… И голова болит."  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+Line: 21, File: syoukan_Peter.ks
+[tb_ptext_show  x="91"  y="139"  size="33"  color="0xffffff"  time="100"  anim="false"  face="craftmincho"  text="…………Пошли."  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+Line: 25, File: syoukan_Peter.ks
+[tb_ptext_show  name="debi_text"  x="170"  y="255"  size="33"  color="0xffffff"  time="500"  anim="false"  face="craftmincho"  text="&`${f.name} этот<br>Он похож на пустую оболочку`"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+Line: 89, File: tenkai.ks
