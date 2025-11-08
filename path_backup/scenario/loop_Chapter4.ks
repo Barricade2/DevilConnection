@@ -1752,7 +1752,7 @@
 [wait  time="500"  ]
 [free layer=4 name="kuro" time="1000"  ]
 
-[tb_ptext_show  x="505"  y="414"  size="34"  color="0x5da3ad"  time="500"  text="С тобой одни хлопоты"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="false"  in_effect="fadeInDown"  out_effect="flipOutX"  ]
+[tb_ptext_show  x="505"  y="414"  size="34"  color="0x5da3ad"  time="500"  text="С&nbsp;тобой&nbsp;одни&nbsp;хлопоты"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="false"  in_effect="fadeInDown"  out_effect="flipOutX"  ]
 [wait  time="3000"  ]
 [l  ]
 [tb_ptext_hide  time="500"  ]

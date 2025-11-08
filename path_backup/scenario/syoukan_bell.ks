@@ -20,7 +20,7 @@
 
 [wait  time="770"  ]
 [bg  time="200"  method="crossfade"  storage="hazime_loop.webp"  ]
-[tb_ptext_show  x="92"  y="96"  size="33"  color="0xffffff"  time="100"  anim="false"  face="craftmincho"  text="Вы закончили с покупками?<br>Когда призовёте 3 питомца,<br>Давайте съедим вкусняшку!"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+[tb_ptext_show  x="92"  y="96"  size="33"  color="0xffffff"  time="100"  anim="false"  face="craftmincho"  text="Вы&nbsp;закончили&nbsp;с&nbsp;покупками?<br>Когда&nbsp;призовёте&nbsp;3&nbsp;питомца,<br>Давайте&nbsp;съедим&nbsp;вкусняшку!"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
 [free_apng name="hazime1"]
 
 [elsif exp="f.day==3"]
@@ -32,7 +32,7 @@
 
 [wait  time="770"  ]
 [bg  time="200"  method="crossfade"  storage="k_hazime_loop.webp"  ]
-[tb_ptext_show  x="92"  y="96"  size="33"  color="0xffffff"  time="100"  anim="false"  face="craftmincho"  text="Хаа хаа... Еще больше с<br>этими ребятами коннекшн <br>и отнимем магию...! "  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+[tb_ptext_show  x="92"  y="96"  size="33"  color="0xffffff"  time="100"  anim="false"  face="craftmincho"  text="Хаа&nbsp;хаа...&nbsp;Еще&nbsp;больше&nbsp;с<br>этими&nbsp;ребятами&nbsp;коннект&nbsp;<br>и&nbsp;отнимем&nbsp;магию...!&nbsp;"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
 [free_apng name="k_hazime1"]
 
 [endif]
@@ -45,11 +45,11 @@
 [if exp="f.day==1"]
 
 [bg  time="200"  method="crossfade"  storage="25.webp"  ]
-[tb_ptext_show  x="85"  y="114"  size="33"  color="0xffffff"  time="50"  anim="false"  face="craftmincho"  text="Что это за шумный колокольчик,<br>быстро остановите его!"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+[tb_ptext_show  x="85"  y="114"  size="33"  color="0xffffff"  time="50"  anim="false"  face="craftmincho"  text="Что&nbsp;это&nbsp;за&nbsp;шумный&nbsp;колокольчик,<br>быстро&nbsp;остановите&nbsp;его!"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
 [elsif exp="f.day==3"]
 
 [bg  time="200"  method="crossfade"  storage="bell.webp"  ]
-[tb_ptext_show  x="85"  y="114"  size="33"  color="0xffffff"  time="50"  anim="false"  face="craftmincho"  text="Этот колокольчик снова шумит,<br>выбросить его, что ли?"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+[tb_ptext_show  x="85"  y="114"  size="33"  color="0xffffff"  time="50"  anim="false"  face="craftmincho"  text="Этот&nbsp;колокольчик&nbsp;снова&nbsp;шумит,<br>выбросить&nbsp;его,&nbsp;что&nbsp;ли?"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
 [endif]
 
 [image name="syoukan_item,ベル" layer=1 width="97"  height="104"  left="635"  top="649" folder="image" storage="bell/move.png"]

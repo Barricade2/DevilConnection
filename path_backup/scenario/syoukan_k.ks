@@ -43,7 +43,7 @@
 
 [else]
 
-[tb_ptext_show  name="syoukan_devi_phrase"  x="85"  y="114"  size="33"  color="0xffffff"  time="100"  anim="false"  face="craftmincho"  text="Куда это ты запропастился, а?<br>Не заставляй Меня ждать!"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+[tb_ptext_show  name="syoukan_devi_phrase"  x="85"  y="114"  size="33"  color="0xffffff"  time="100"  anim="false"  face="craftmincho"  text="Куда&nbsp;это&nbsp;ты&nbsp;запропастился,&nbsp;а?<br>Не&nbsp;заставляй&nbsp;Меня&nbsp;ждать!"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
 [endif]
 
 [call  target="*item_glink"  storage=""  ]
@@ -64,7 +64,7 @@
 [bg  time="200"  method="crossfade"  storage="k_doko.webp"  ]
 [call  target="*item_glink"  storage=""  ]
 [call  target="*item_image"  storage=""  ]
-[tb_ptext_show  name="syoukan_devi_phrase"  x="88"  y="114"  size="33"  color="0xffffff"  time="100"  anim="false"  face="craftmincho"  text="Закончил?<br>Хе, не заставляй Меня ждать, понял?"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+[tb_ptext_show  name="syoukan_devi_phrase"  x="88"  y="114"  size="33"  color="0xffffff"  time="100"  anim="false"  face="craftmincho"  text="Закончил?<br>Хе,&nbsp;не&nbsp;заставляй&nbsp;Меня&nbsp;ждать,&nbsp;понял?"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
 [image name="menu_kari" layer="0" folder="image" storage="menu_syoukan.png" x="784" y="809" width="496" height="151" cond="$('.menu_kari').length==0"]
 *text_end
 
@@ -562,7 +562,7 @@ f.timerId = null;
 [bg  time="200"  method="crossfade"  storage="k_atama2.webp"  ]
 [quake  time="300"  count="5"  hmax="3"  wait="false"  ]
 [tb_ptext_hide  time="0"  ]
-[tb_ptext_show  x="85"  y="129"  size="33"  color="0xffffff"  time="0"  anim="false"  face="craftmincho"  text="Не трогай."  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+[tb_ptext_show  x="85"  y="129"  size="33"  color="0xffffff"  time="0"  anim="false"  face="craftmincho"  text="Не&nbsp;трогай."  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
 [flash_off  time="0"  effect="fadeOut"  ]
 
 [wait  time="1500"  ]
@@ -588,7 +588,7 @@ f.timerId = null;
 [bg  time="200"  method="crossfade"  storage="k_atama.webp"  ]
 [quake  time="300"  count="5"  hmax="3"  wait="false"  ]
 [tb_ptext_hide  time="0"  ]
-[tb_ptext_show  x="85"  y="129"  size="33"  color="0xffffff"  time="0"  anim="false"  face="craftmincho"  text="Ха… Я не сплю!"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+[tb_ptext_show  x="85"  y="129"  size="33"  color="0xffffff"  time="0"  anim="false"  face="craftmincho"  text="Ха…&nbsp;Я&nbsp;не&nbsp;сплю!"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
 [flash_off  time="0"  effect="fadeOut"  ]
 
 [wait  time="1500"  ]
@@ -652,7 +652,7 @@ f.timerId = null;
 
 [bg  time="200"  method="crossfade"  storage="&f.finished.slice(-1)[0]=='ルビー'?'k_hatena_ruby.webp':'k_hatena.webp'"  ]
 [tb_ptext_hide  time="0"  ]
-[tb_ptext_show  x="84"  y="119"  size="33"  color="0xffffff"  time="50"  anim="false"  face="craftmincho"  text="Разве не понятно, что это невозможно?<br>Возьми что-нибудь другое."  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+[tb_ptext_show  x="84"  y="119"  size="33"  color="0xffffff"  time="50"  anim="false"  face="craftmincho"  text="Разве&nbsp;не&nbsp;понятно,&nbsp;что&nbsp;это&nbsp;невозможно?<br>Возьми&nbsp;что-нибудь&nbsp;другое."  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
 [wait  time="1500"  ]
 [jump  storage="syoukan_k.ks"  target="*modoru"  ]
 *sumi
@@ -668,7 +668,7 @@ f.timerId = null;
 
 [bg  time="200"  method="crossfade"  storage="k_no2.webp"  ]
 [tb_ptext_hide  time="0"  ]
-[tb_ptext_show  x="85"  y="129"  size="33"  color="0xffffff"  time="50"  anim="false"  face="craftmincho"  text="Разве все уже не закончилось?"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+[tb_ptext_show  x="85"  y="129"  size="33"  color="0xffffff"  time="50"  anim="false"  face="craftmincho"  text="Разве&nbsp;все&nbsp;уже&nbsp;не&nbsp;закончилось?"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
 [wait  time="1500"  ]
 [jump  storage="syoukan_k.ks"  target="*modoru"  ]
 *confirm
@@ -688,7 +688,7 @@ f.timerId = null;
 [tb_eval  exp="f.nemumi=0"  name="nemumi"  cmd="="  op="t"  val="0"  val_2="undefined"  ]
 [tb_ptext_hide  time="0"  ]
 [bg  time="200"  method="crossfade"  storage="k_connection.webp"  ]
-[tb_ptext_show  x="85"  y="114"  size="33"  color="0xffffff"  time="50"  anim="false"  face="craftmincho"  text="Может, выкачаем магию из этого…<br>Силой?"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+[tb_ptext_show  x="85"  y="114"  size="33"  color="0xffffff"  time="50"  anim="false"  face="craftmincho"  text="Может,&nbsp;выкачаем&nbsp;магию&nbsp;из&nbsp;этого…<br>Силой?"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
 [tb_start_tyrano_code]
 [preload  storage="./data/image/ui/waku_small_.png"  ]
 [glink name="waku_small" font_color="white" target="*go" face="KaiseiDecol-Bold"  text="Да" x="161" y="470" width="352" height="79" size="30" graphic="ui/waku_small.png" enterimg="ui/waku_small_.png" enterse="tap.ogg"]
@@ -861,7 +861,7 @@ f.timerId = null;
 [tb_ptext_hide  time="0"  ]
 [bg  time="200"  method="crossfade"  storage="k_connection.webp"  ]
 [layermode_movie  mode="screen"  speed="1"  volume="100"  loop="true"  time="500"  wait="false"  video="hue.mp4"  ]
-[tb_ptext_show  x="84"  y="115"  size="33"  color="0xffffff"  time="0"  anim="false"  face="craftmincho"  text="Тихий, еле слышный звук…<br>Мое MP немного увеличилось."  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+[tb_ptext_show  x="84"  y="115"  size="33"  color="0xffffff"  time="0"  anim="false"  face="craftmincho"  text="Тихий,&nbsp;еле&nbsp;слышный&nbsp;звук…<br>Мое&nbsp;MP&nbsp;немного&nbsp;увеличилось."  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
 [tb_eval  exp="f.mp+=5"  name="mp"  cmd="+="  op="t"  val="5"  val_2="undefined"  ]
 [tb_eval  exp="f.fue=1"  name="fue"  cmd="="  op="t"  val="1"  val_2="undefined"  ]
 [call  storage="mp.ks"  target="*update"  ]
@@ -869,7 +869,7 @@ f.timerId = null;
 
 [tb_ptext_hide  time="0"  ]
 [bg  time="200"  method="crossfade"  storage="k_no.webp"  ]
-[tb_ptext_show  x="83"  y="118"  size="33"  color="0xffffff"  time="0"  anim="false"  face="craftmincho"  text="Даже если ты подуешь много раз, эффекта не будет.<br>Попробуй позже, когда пройдет время."  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+[tb_ptext_show  x="83"  y="118"  size="33"  color="0xffffff"  time="0"  anim="false"  face="craftmincho"  text="Даже&nbsp;если&nbsp;ты&nbsp;подуешь&nbsp;много&nbsp;раз,&nbsp;эффекта&nbsp;не&nbsp;будет.<br>Попробуй&nbsp;позже,&nbsp;когда&nbsp;пройдет&nbsp;время."  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
 [endif]
 
 [wait  time="300"  ]
@@ -910,7 +910,7 @@ f.timerId = null;
 
 [cm  ]
 [bg  time="200"  method="crossfade"  storage="k_goal.webp"  ]
-[tb_ptext_show  x="89"  y="118"  size="33"  color="0xffffff"  time="0"  anim="false"  face="craftmincho"  text="Мой злой глаз сияет!<br>Давай сделаем это!"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+[tb_ptext_show  x="89"  y="118"  size="33"  color="0xffffff"  time="0"  anim="false"  face="craftmincho"  text="Мой&nbsp;злой&nbsp;глаз&nbsp;сияет!<br>Давай&nbsp;сделаем&nbsp;это!"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
 [wait  time="300"  ]
 [l  ]
 [jump  storage="syoukan_k.ks"  target="*modoru"  ]

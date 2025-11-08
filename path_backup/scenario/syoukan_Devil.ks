@@ -23,7 +23,7 @@
 [bg  time="200"  method="crossfade"  storage="kupya_syo1.webp"  ]
 [call  target="*item_glink"  storage=""  ]
 [call  target="*item_image"  storage=""  ]
-[tb_ptext_show  x="83"  y="120"  size="33"  color="0xffffff"  time="100"  anim="false"  face="KaiseiDecol-Bold"  text="Спасибо за старания!<br>Вы нашли то, что искали?"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+[tb_ptext_show  x="83"  y="120"  size="33"  color="0xffffff"  time="100"  anim="false"  face="KaiseiDecol-Bold"  text="Спасибо&nbsp;за&nbsp;старания!<br>Вы&nbsp;нашли&nbsp;то,&nbsp;что&nbsp;искали?"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
 [image name="menu_kari" layer="0" folder="image" storage="menu_syoukan.png" x="784" y="809" width="496" height="151" cond="$('.menu_kari').length==0"]
 *text_end
 
@@ -160,7 +160,7 @@ f.timerId = null;
 
 [bg  time="200"  method="crossfade"  storage="kupya_syo2.webp"  ]
 [tb_ptext_hide  time="0"  ]
-[tb_ptext_show  x="89"  y="117"  size="33"  color="0xffffff"  time="50"  anim="false"  face="KaiseiDecol-Bold"  text="Похоже, еще не время"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+[tb_ptext_show  x="89"  y="117"  size="33"  color="0xffffff"  time="50"  anim="false"  face="KaiseiDecol-Bold"  text="Похоже,&nbsp;еще&nbsp;не&nbsp;время"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
 [wait  time="1500"  ]
 [jump  storage="syoukan_Devil.ks"  target="*modoru"  ]
 *sumi
@@ -176,7 +176,7 @@ f.timerId = null;
 
 [bg  time="200"  method="crossfade"  storage="kupya_syo1.webp"  ]
 [tb_ptext_hide  time="0"  ]
-[tb_ptext_show  x="85"  y="129"  size="33"  color="0xffffff"  time="50"  anim="false"  face="KaiseiDecol-Bold"  text="Вы уже призвали меня?"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+[tb_ptext_show  x="85"  y="129"  size="33"  color="0xffffff"  time="50"  anim="false"  face="KaiseiDecol-Bold"  text="Вы&nbsp;уже&nbsp;призвали&nbsp;меня?"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
 [wait  time="1500"  ]
 [jump  storage="syoukan_Devil.ks"  target="*modoru"  ]
 *confirm
@@ -196,7 +196,7 @@ f.timerId = null;
 [tb_eval  exp="f.nemumi=0"  name="nemumi"  cmd="="  op="t"  val="0"  val_2="undefined"  ]
 [tb_ptext_hide  time="0"  ]
 [bg  time="200"  method="crossfade"  storage="kupya_syo0.webp"  ]
-[tb_ptext_show  x="85"  y="114"  size="33"  color="0xffffff"  time="50"  anim="false"  face="KaiseiDecol-Bold"  text="Итак! Коннекшн... <br>сделаем~?"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
+[tb_ptext_show  x="85"  y="114"  size="33"  color="0xffffff"  time="50"  anim="false"  face="KaiseiDecol-Bold"  text="Итак!&nbsp;Коннект...&nbsp;<br>сделаем~?"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
 [tb_start_tyrano_code]
 [preload  storage="./data/image/ui/waku_small_.png"  ]
 [glink name="waku_small" font_color="white" target="*go" face="KaiseiDecol-Bold"  text="Да" x="161" y="470" width="352" height="79" size="30" graphic="ui/waku_small.png" enterimg="ui/waku_small_.png" enterse="tap.ogg"]

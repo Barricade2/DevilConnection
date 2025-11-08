@@ -64,25 +64,25 @@
 [eval exp="f.subtitle='bel'"]
 
 [bg  time="1000"  method="crossfade"  storage="kuro.webp"  wait="false"  ]
-[tb_ptext_show  x="458"  y="415"  size="30"  color="0xff0000"  time="3000"  text="~Исследование Бельфегора~"  anim="true"  face="kowai"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+[tb_ptext_show  x="458"  y="415"  size="30"  color="0xff0000"  time="3000"  text="~Исследование&nbsp;Бельфегора~"  anim="true"  face="kowai"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
 [elsif exp="f.end_complete==1"]
 
 [comment  c="↓end_completepしたとき"  ]
 [eval exp="f.subtitle='kanou'"]
 
-[tb_ptext_show  x="520"  y="416"  size="30"  color="0x2ea6b6"  time="1000"  text="~Исследование возможностей~"  anim="true"  face="Yawamin"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+[tb_ptext_show  x="520"  y="416"  size="30"  color="0x2ea6b6"  time="1000"  text="~Исследование&nbsp;возможностей~"  anim="true"  face="Yawamin"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
 [elsif exp="f.bel_name>0||f.bel_name_first>0"]
 
 [comment  c="↓2周目以降、名前が分かっている場合"  ]
 [eval exp="f.subtitle='end'"]
 
-[tb_ptext_show  x="520"  y="416"  size="30"  color="0x2ea6b6"  time="1000"  text="~Исследование концовки~"  anim="true"  face="Yawamin"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+[tb_ptext_show  x="520"  y="416"  size="30"  color="0x2ea6b6"  time="1000"  text="~Исследование&nbsp;концовки~"  anim="true"  face="Yawamin"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
 [elsif exp="f.currentLoop>=2"]
 
 [comment  c="↓2周目以降、名前が分からない場合"  ]
 [eval exp="f.subtitle='name'"]
 
-[tb_ptext_show  x="520"  y="416"  size="30"  color="0x2ea6b6"  time="1000"  text="~Поиск истинного имени~"  anim="true"  face="Yawamin"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
+[tb_ptext_show  x="520"  y="416"  size="30"  color="0x2ea6b6"  time="1000"  text="~Поиск&nbsp;истинного&nbsp;имени~"  anim="true"  face="Yawamin"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
 [else]
 
 [wait  time="2000"  ]
