@@ -774,7 +774,7 @@ YA:
 ""
 #①
 ▶Сила демона[font size=28]～Глубокая связь между именем и душой～[resetfont]◀[p]
-Высшие великие демоны обладают частями тела, которые управляют шестым чувством, такими как [ruby text="じゃ"]дзя[ruby text="がん"]ган[ruby text="じゃ"]дзя[ruby text="ぐち"]гучи[ruby text="じゃ"]дзя[ruby text="しゅ"]сю,[r]и вводят в заблуждение[p]
+Высшие великие демоны обладают [ruby text="дьявольскими"]глазами [ruby text="дьявольскими"]ртами [ruby text="дьявольскими"]руками,[r]органами, управляющими шестым чувством, чтобы вводить в заблуждение.[p]
 Заключив несправедливый контракт с неизвестным демоном и используя силу этого демона,[r]эта сила также овладевает самим контрактником[p]
 После этого душа захватывается демоном, и в зависимости от степени веры[r]сила может передаваться из поколения в поколение[p]
 Или придется нести большую цену, например, переродиться в демона[r]
@@ -6518,7 +6518,7 @@ File: Chapter4_trueEND.ks
 YA:
 ""
 #Бельзебуб
-[delay speed=100]こちらから願い出させて欲しい[resetdelay][p]
+[delay speed=100]Позволь мне обратиться с просьбой.[resetdelay][p]
 
 ""
 Line: 663
@@ -6529,7 +6529,7 @@ File: Chapter4_trueEND.ks
 YA:
 ""
 #Бельзебуб
-[delay speed=100]お主に、ベル・・・[r]いや、Девилунを任せてもいいか？[resetdelay]
+[delay speed=100]Могу ли я доверить тебе, Бель...[r]Нет, Девилун?[resetdelay]
 
 ""
 Line: 668
@@ -6540,7 +6540,7 @@ File: Chapter4_trueEND.ks
 YA:
 ""
 #Бельзебуб
-[delay speed=100]Девилун・・・ふっ[r]いい名前を貰ったな[resetdelay][p]
+[delay speed=100]Девилун... хех.[r]Хорошее имя ты получил.[resetdelay][p]
 
 ""
 Line: 686
@@ -6551,7 +6551,7 @@ File: Chapter4_trueEND.ks
 YA:
 ""
 #Бельзебуб
-[delay speed=100]これからよろしく頼んだぞ。[r][emb exp="f.name"][resetdelay][p]
+[delay speed=100]С этого момента рассчитываю на тебя.[r][emb exp="f.name"][resetdelay][p]
 
 ""
 Line: 692
@@ -6562,7 +6562,7 @@ File: Chapter4_trueEND.ks
 YA:
 ""
 #Купядоэру
-[emb exp="f.name"]さん[p]
+[emb exp="f.name"]-сан[p]
 
 ""
 Line: 29
@@ -6573,7 +6573,7 @@ File: Chapter4_trueEND2.ks
 YA:
 ""
 #Купядоэру
-[font size=50][emb exp="f.name"]さぁーん！[resetfont][p]
+[font size=50][emb exp="f.name"]-саааан![resetfont][p]
 
 ""
 Line: 34
@@ -6584,7 +6584,7 @@ File: Chapter4_trueEND2.ks
 YA:
 ""
 #Купядоэру
-ようやくお目覚めですねぇ[r]おはようございますぅ！[p]
+Наконец-то вы проснулись.[r]Доброе утро![p]
 
 ""
 Line: 44
@@ -6595,7 +6595,7 @@ File: Chapter4_trueEND2.ks
 YA:
 ""
 #Купядоэру
-あの後、ブブさんに魔力を供給していただき[r]Девилунすっかり元通りになりましたよぅ！[p]
+После этого Бубу-сан дал мне магической силы,[r]Девилун полностью пришел в норму![p]
 
 ""
 Line: 49
@@ -6606,7 +6606,7 @@ File: Chapter4_trueEND2.ks
 YA:
 ""
 #Купядоэру
-ほらぁ！[p]
+Вот![p]
 
 ""
 Line: 60
@@ -6627,7 +6627,7 @@ File: Chapter4_trueEND2.ks
 YA:
 ""
 #Девилун
-[delay speed=100]・・・[resetdelay]よ、[wait time=300]よぅ[p]
+[delay speed=100]...[resetdelay]Д-да,[wait time=300]да.[p]
 
 ""
 Line: 77
@@ -6638,7 +6638,7 @@ File: Chapter4_trueEND2.ks
 YA:
 ""
 #Девилун
-[delay speed=150]・・・[resetdelay]なぁ[r][emb exp="f.name"][p]
+[delay speed=150]...[resetdelay]Эй,[r][emb exp="f.name"][p]
 
 ""
 Line: 82
@@ -6649,7 +6649,7 @@ File: Chapter4_trueEND2.ks
 YA:
 ""
 #Девилун
-[delay speed=150]・・・[resetdelay]おみゃーが昨日言ってた[r]トモダチになろうってのは、[wait time=200]ほんとうか？[wait time=500]
+[delay speed=150]...[resetdelay]То, что ты вчера говорил,[r]стать друзьями,[wait time=200]это правда?[wait time=500]
 
 ""
 Line: 87
@@ -6660,7 +6660,7 @@ File: Chapter4_trueEND2.ks
 YA:
 ""
 #Девилун
-[delay speed=100]・・・[resetdelay]ほんとに、[wait time=200]ほんとうかぁー？[wait time=500]
+[delay speed=100]...[resetdelay]Правда,[wait time=200]правда?[wait time=500]
 
 ""
 Line: 105
@@ -6671,7 +6671,7 @@ File: Chapter4_trueEND2.ks
 YA:
 ""
 #Девилун
-[font size=50]！[resetfont][p]
+[font size=50]![resetfont][p]
 
 
 ""
@@ -6683,7 +6683,7 @@ File: Chapter4_trueEND2.ks
 YA:
 ""
 #Девилун
-ま、まーぁ[delay speed=100]・・・[resetdelay]？[p]
+Н-ну, м-может[delay speed=100]...[resetdelay]?[p]
 
 ""
 Line: 147
@@ -6694,7 +6694,7 @@ File: Chapter4_trueEND2.ks
 YA:
 ""
 #Девилун
-特別にィ？[r]本契約してやってもいいけどぉ[p]
+Специально?[r]Могу заключить настоящий контракт, но...[p]
 
 ""
 Line: 153
@@ -6705,7 +6705,7 @@ File: Chapter4_trueEND2.ks
 YA:
 ""
 #Девилун
-そぉーんなに[r]このオレサマがいいなんて[delay speed=100]・・・[resetdelay][p]
+Неужели я настолько[r]хорош, что...[delay speed=100]...[resetdelay][p]
 
 ""
 Line: 158
@@ -6716,7 +6716,7 @@ File: Chapter4_trueEND2.ks
 YA:
 ""
 #Девилун
-[font size=50]ほんっとオレサマのこと[r]好きすぎかよ～❤[resetfont][p]
+[font size=50]Неужели я так сильно тебе[r]нравлюсь? ❤[resetfont][p]
 
 ""
 Line: 165
@@ -6727,7 +6727,7 @@ File: Chapter4_trueEND2.ks
 YA:
 ""
 #Купядоэру
-くぴゃあ～すっかり[r]いつものでびくんですねぇ[p]
+Купяаа, как всегда,[r]обычный Деви-кун.[p]
 
 ""
 Line: 191
@@ -6738,7 +6738,7 @@ File: Chapter4_trueEND2.ks
 YA:
 ""
 #Девилун
-う、[wait time=100]うっせぇ！[p]
+Т-тц, заткнись![p]
 
 ""
 Line: 196
@@ -6749,7 +6749,7 @@ File: Chapter4_trueEND2.ks
 YA:
 ""
 #Девилун
-Доэру。[wait time=100]おみゃーは[r]これからどうすんだよ[p]
+Доэру,[wait time=100]что ты собираешься делать[r]теперь?[p]
 
 ""
 Line: 202
@@ -6760,7 +6760,7 @@ File: Chapter4_trueEND2.ks
 YA:
 ""
 #Купядоэру
-勝手に結んでしまった[emb exp="f.name"]さんとの[r]仮契約は解消して天界に戻りますよ[p]
+Расторгну временный контракт,[emb exp="f.name"] который я заключила самовольно,[r]и вернусь на небеса.[p]
 
 ""
 Line: 208
@@ -6771,7 +6771,7 @@ File: Chapter4_trueEND2.ks
 YA:
 ""
 #Купядоэру
-まだまだ天使としての任務が山積みなのですぅ[p]
+У меня еще много ангельских задач.[p]
 
 ""
 Line: 213
@@ -6782,7 +6782,7 @@ File: Chapter4_trueEND2.ks
 YA:
 ""
 #Девилун
-[delay speed=150]・・・[resetdelay][p]
+[delay speed=150]...[resetdelay][p]
 
 ""
 Line: 218
@@ -6793,7 +6793,7 @@ File: Chapter4_trueEND2.ks
 YA:
 ""
 #Девилун
-[delay speed=120]・・・[resetdelay]ほんとはここに居たいんだろ[p]
+[delay speed=120]...[resetdelay]На самом деле ты хочешь остаться здесь, верно?[p]
 
 ""
 Line: 225
@@ -6804,7 +6804,7 @@ File: Chapter4_trueEND2.ks
 YA:
 ""
 #Купядоэру
-ですが[delay speed=120]・・・[resetdelay]しかし[p]
+Но[delay speed=120]...[resetdelay]однако...[p]
 
 ""
 Line: 230
@@ -6815,7 +6815,7 @@ File: Chapter4_trueEND2.ks
 YA:
 ""
 #Девилун
-おみゃーらしいな。またそうやって[r]無理して自分の気持ちに嘘ついて[p]
+Типично для тебя. Снова делаешь что-то,[r]насильно лжешь своим чувствам.[p]
 
 ""
 Line: 235
@@ -6826,7 +6826,7 @@ File: Chapter4_trueEND2.ks
 YA:
 ""
 #Девилун
-んならこのオレサマが任務を与えてやろう[p]
+Тогда я дам тебе задание.[p]
 
 ""
 Line: 240
@@ -6837,7 +6837,7 @@ File: Chapter4_trueEND2.ks
 YA:
 ""
 #Девилун
-[font size=50]一緒にいろ！そして[r]オレサマのことを幸せにしろ！[resetfont][p]
+[font size=50]Будь рядом! И[r]сделай меня счастливым![resetfont][p]
 
 ""
 Line: 246
@@ -6848,7 +6848,7 @@ File: Chapter4_trueEND2.ks
 YA:
 ""
 #Девилун
-おみゃーがいた方が[r]きっと、[wait time=300]この先もっと、[wait time=300]幸せだから。[p]
+Когда ты рядом,[r]уверен,[wait time=300]в будущем будет[wait time=300]счастливее.[p]
 
 ""
 Line: 251
@@ -6859,7 +6859,7 @@ File: Chapter4_trueEND2.ks
 YA:
 ""
 #Купядоэру
-[delay speed=50][delay speed=100]・・・[resetdelay]Девилун[resetdelay][p]
+[delay speed=50][delay speed=100]...[resetdelay]Девилун...[resetdelay][p]
 
 ""
 Line: 256
@@ -6870,7 +6870,7 @@ File: Chapter4_trueEND2.ks
 YA:
 ""
 #Купядоэру
-[font size=50]Девилунっ！[resetfont][p]
+[font size=50]Девилууун![resetfont][p]
 
 ""
 Line: 279
@@ -6881,7 +6881,7 @@ File: Chapter4_trueEND2.ks
 YA:
 ""
 #Девилун
-[font size=50]だぎゃっ！？[resetfont][r]なななんだよ急にくっついて[resetfont][p]
+[font size=50]Дагья!?[resetfont][r]Что это ты вдруг прилипла?[resetfont][p]
 
 ""
 Line: 284
@@ -6892,7 +6892,7 @@ File: Chapter4_trueEND2.ks
 YA:
 ""
 #Купядоэру
-やっぱりでびくんはお優しいのですっ[r]お優しいのですうぅっうっ[p]
+В конце концов, Деви-кун очень добрый![r]Очень добрый...[p]
 
 ""
 Line: 289
@@ -6903,7 +6903,7 @@ File: Chapter4_trueEND2.ks
 YA:
 ""
 #Купядоэру
-もうずっと、こうしていても[delay speed=100]・・・[resetdelay][r]いいのですね[delay speed=100]・・・[resetdelay][p]
+Можно мне и дальше так[delay speed=100]...[resetdelay][r]быть рядом?[delay speed=100]...[resetdelay][p]
 
 ""
 Line: 294
@@ -6914,7 +6914,7 @@ File: Chapter4_trueEND2.ks
 YA:
 ""
 #Девилун
-[delay speed=100]・・・[resetdelay]っ！[p]
+[delay speed=100]...[resetdelay]![p]
 
 ""
 Line: 300
@@ -41450,7 +41450,7 @@ File: kupya_3.ks
 YA:
 ""
 #Купядоэру
-[emb exp="f.name"]さんこんばんは[r]何かワタクシがお力になれることはありますか？[wait time=300]
+[emb exp="f.name"]-сан, добрый вечер.[r]Могу ли я чем-нибудь помочь?[wait time=300]
 
 
 
@@ -41464,7 +41464,7 @@ File: kupya_3.ks
 YA:
 ""
 #Купядоэру
-くぴゃたっち…[r]これでもう7回目ですよぅ？[p]
+Купя-тач…[r]Это уже седьмой раз, знаете ли?[p]
 
 
 ""
@@ -41476,7 +41476,7 @@ File: kupya_tap_no.ks
 YA:
 ""
 #Купядоэру
-えぇと…ほかに何かありますか？[wait time=300]
+Э-э… еще что-нибудь есть?[wait time=300]
 
 
 ""
@@ -41488,7 +41488,7 @@ File: kupya_tap_no.ks
 YA:
 ""
 #Купядоэру
-そんなにワタクシを[r]おさわりしたいのですかぁ？[p]
+Неужели вам так хочется[r]потрогать меня?[p]
 
 
 ""
@@ -41500,7 +41500,7 @@ File: kupya_tap_no.ks
 YA:
 ""
 #Купядоэру
-まぁワタクシはくせになるほどの[r]ふわもっちですからねぇ[wait time=300]
+Ну, я ведь такая, что вызывает привыкание,[r]мягкая и пушистая.[wait time=300]
 
 
 ""
@@ -41512,7 +41512,7 @@ File: kupya_tap_no.ks
 YA:
 ""
 #Купядоэру
-いくらワタクシが極上ふわもっち[r]だからって触りすぎですぅ！[p]
+Даже если я очень мягкая и пушистая,[r]нельзя же трогать меня слишком много![p]
 
 ""
 Line: 47
@@ -41523,7 +41523,7 @@ File: kupya_tap_no.ks
 YA:
 ""
 #Купядоэру
-んもう…[emb exp="f.name"]さんの[r]えっちぃ！ってやつですぅ[wait time=300]
+Ну вот… [emb exp="f.name"]-сан, вы[r]извращенец![wait time=300]
 
 
 ""
@@ -41535,7 +41535,7 @@ File: kupya_tap_no.ks
 YA:
 ""
 #Купядоэру
-しつこいのはあまりよろしくないですよぅ[wait time=300]
+Надоедать — это не очень хорошо.[wait time=300]
 
 ""
 Line: 62
@@ -41546,7 +41546,7 @@ File: kupya_tap_no.ks
 YA:
 ""
 #Купядоэру
-やぁん！ですぅ[wait time=300]
+Я-а-а![wait time=300]
 
 ""
 Line: 75
@@ -41557,7 +41557,7 @@ File: kupya_tap_no.ks
 YA:
 ""
 #Купядоэру
-くぴゃぁん[delay speed=100]・・・[resetdelay][wait time=300]
+Купя-а-а[delay speed=100]…[resetdelay][wait time=300]
 
 ""
 Line: 88
@@ -41568,7 +41568,7 @@ File: kupya_tap_no.ks
 YA:
 ""
 #Купядоэру
-もしかして[r][emb exp="f.name"]さん[delay speed=100]・・・・・・[resetdelay][p]
+Не может быть, [r][emb exp="f.name"]-сан[delay speed=100]…[resetdelay][p]
 
 ""
 Line: 102
@@ -41579,7 +41579,7 @@ File: kupya_tap_no.ks
 YA:
 ""
 #Купядоэру
-天使の救済が・・・[r]欲しいのですね[p]
+Хотите…[r]спасения от ангела?[p]
 
 ""
 Line: 118
@@ -41590,7 +41590,7 @@ File: kupya_tap_no.ks
 YA:
 ""
 #Купядоэру
-天使であろうこのワタクシが[r]気付かずに申し訳ございません[delay speed=100]・・・[resetdelay][p]
+Простите, что я, ангел,[r]не заметила этого.[delay speed=100]…[resetdelay][p]
 
 ""
 Line: 123
@@ -41601,7 +41601,7 @@ File: kupya_tap_no.ks
 YA:
 ""
 #Купядоэру
-できればこのような方法は[r]取りたくないのですが[delay speed=100]・・・[resetdelay][p]
+Я бы не хотела[r]прибегать к такому способу, но…[delay speed=100]…[resetdelay][p]
 
 ""
 Line: 128
@@ -54463,7 +54463,7 @@ File: mp_kill.ks
 YA:
 ""
 #⑥
-[font color=0xab0009 bold=true][quake_text][delay speed=100]目玉の彼と同じようなことを懇願してたのに[resetdelay][free_quake_text][resetfont][p]
+[font color=0xab0009 bold=true][quake_text][delay speed=100]Ты ведь тоже умолял… точно так же, как тот с глазом…[resetdelay][free_quake_text][resetfont][p]
 
 ""
 Line: 384
@@ -54474,7 +54474,7 @@ File: mp_kill.ks
 YA:
 ""
 #⑥
-[font color=0xab0009 bold=true][quake_text][delay speed=100]なのに[resetdelay][free_quake_text][resetfont][p]
+[font color=0xab0009 bold=true][quake_text][delay speed=100]Но почему?[resetdelay][free_quake_text][resetfont][p]
 
 ""
 Line: 393
@@ -54485,7 +54485,7 @@ File: mp_kill.ks
 YA:
 ""
 #⑥
-[font color=0xab0009 bold=true][quake_text][delay speed=100][if exp="dc.aibou()"]やっとの思いで掴めたトゥルーエンドすら無に帰して[r]悪魔にボクを売ろうとするなんて[else]悪魔にボクを売ろうとするなんて[endif][resetdelay][free_quake_text][resetfont][p]
+[font color=0xab0009 bold=true][quake_text][delay speed=100][if exp="dc.aibou()"]Ты собираешься свести на нет даже тот тру-энд, которого я достиг с таким трудом,[r]и продать меня дьяволу?[else]Ты собираешься продать меня дьяволу?[endif][resetdelay][free_quake_text][resetfont][p]
 
 ""
 Line: 399
@@ -54496,7 +54496,7 @@ File: mp_kill.ks
 YA:
 ""
 #⑥
-[font color=0xab0009 bold=true][quake_text][delay speed=100]あぁ・・・やっぱりキミはもう[r]ボクの知ってるキミじゃないんだね[resetdelay][free_quake_text][resetfont][p]
+[font color=0xab0009 bold=true][quake_text][delay speed=100]Ах... В конце концов, ты уже[r]не та, кого я знал.[resetdelay][free_quake_text][resetfont][p]
 
 ""
 Line: 405
@@ -54507,7 +54507,7 @@ File: mp_kill.ks
 YA:
 ""
 #⑥
-[font color=0xab0009 bold=true][quake_text][delay speed=100]あの頃のキミの覚悟を踏みにじるな[resetdelay][free_quake_text][resetfont][p]
+[font color=0xab0009 bold=true][quake_text][delay speed=100]Не попирай решимость той тебя, что была тогда.[resetdelay][free_quake_text][resetfont][p]
 
 ""
 Line: 412
@@ -54518,7 +54518,7 @@ File: mp_kill.ks
 YA:
 ""
 #⑥
-[font color=0xab0009 bold=true][quake_text][delay speed=300]・・・[resetdelay][free_quake_text][resetfont][p]
+[font color=0xab0009 bold=true][quake_text][delay speed=300]...[resetdelay][free_quake_text][resetfont][p]
 
 ""
 Line: 418
@@ -54529,7 +54529,7 @@ File: mp_kill.ks
 YA:
 ""
 #⑥
-[font color=0xab0009 bold=true][quake_text][delay speed=300]・・・・・・[resetdelay][free_quake_text][resetfont][p]
+[font color=0xab0009 bold=true][quake_text][delay speed=300]........[resetdelay][free_quake_text][resetfont][p]
 
 ""
 Line: 424
@@ -54540,7 +54540,7 @@ File: mp_kill.ks
 YA:
 ""
 #⑥
-[font color=0xab0009 bold=true][quake_text][delay speed=100]この先もずっと[resetdelay][free_quake_text][resetfont][p]
+[font color=0xab0009 bold=true][quake_text][delay speed=100]И в будущем тоже.[resetdelay][free_quake_text][resetfont][p]
 
 ""
 Line: 430
@@ -54551,7 +54551,7 @@ File: mp_kill.ks
 YA:
 ""
 #⑥
-[font color=0xab0009 bold=true][quake_text]オ[wait time=200]マ[wait time=200]エ[wait time=200]の[wait time=200]行[wait time=200]い[wait time=200]は[wait time=200]忘[wait time=200]れ[wait time=200]て[wait time=200]や[wait time=200]ら[wait time=200]な[wait time=200]い[wait time=200]か[wait time=200]ら[free_quake_text][resetfont][p]
+[font color=0xab0009 bold=true][quake_text]Я[wait time=200]тво[wait time=200]и[wait time=200]дей[wait time=200]ст[wait time=200]ви[wait time=200]я[wait time=200]ни[wait time=200]ко[wait time=200]гда[wait time=200]не[wait time=200]за[wait time=200]бу[wait time=200]ду[wait time=200].[free_quake_text][resetfont][p]
 
 ""
 Line: 440
@@ -54562,7 +54562,7 @@ File: mp_kill.ks
 YA:
 ""
 #⑥
-[font color=0xab0009 bold=true][quake_text][delay speed=100]そうはさせないよ[resetdelay][free_quake_text][resetfont][p]
+[font color=0xab0009 bold=true][quake_text][delay speed=100]Я тебе не позволю.[resetdelay][free_quake_text][resetfont][p]
 
 ""
 Line: 450
@@ -54573,7 +54573,7 @@ File: mp_kill.ks
 YA:
 ""
 #⑥
-[font color=0xab0009 bold=true][quake_text][delay speed=100]またしても同じ過ちを繰り返すんだね[resetdelay][free_quake_text][resetfont][p]
+[font color=0xab0009 bold=true][quake_text][delay speed=100]Ты снова повторяешь ту же ошибку.[resetdelay][free_quake_text][resetfont][p]
 
 ""
 Line: 455
@@ -54584,7 +54584,7 @@ File: mp_kill.ks
 YA:
 ""
 #⑥
-[font color=0xab0009 bold=true][quake_text][delay speed=100]オマエは誰だ[resetdelay][free_quake_text][resetfont][p]
+[font color=0xab0009 bold=true][quake_text][delay speed=100]Кто ты такой?[resetdelay][free_quake_text][resetfont][p]
 
 ""
 Line: 462
@@ -54595,7 +54595,7 @@ File: mp_kill.ks
 YA:
 ""
 #⑥
-[font color=0xab0009 bold=true][quake_text][delay speed=100]なぜこんなことをする[resetdelay][free_quake_text][resetfont][p]
+[font color=0xab0009 bold=true][quake_text][delay speed=100]Зачем ты это делаешь?[resetdelay][free_quake_text][resetfont][p]
 
 ""
 Line: 468
@@ -54606,7 +54606,7 @@ File: mp_kill.ks
 YA:
 ""
 #⑥
-[font color=0xab0009 bold=true][quake_text][delay speed=100]あの頃のキミを返してよ[resetdelay][free_quake_text][resetfont][p]
+[font color=0xab0009 bold=true][quake_text][delay speed=100]Верни мне ту, что была раньше.[resetdelay][free_quake_text][resetfont][p]
 
 ""
 Line: 473
@@ -54617,7 +54617,7 @@ File: mp_kill.ks
 YA:
 ""
 #⑥
-[font color=0xab0009 bold=true][quake_text][delay speed=300]・・・[resetdelay][free_quake_text][resetfont][p]
+[font color=0xab0009 bold=true][quake_text][delay speed=300]...[resetdelay][free_quake_text][resetfont][p]
 
 ""
 Line: 480
@@ -54628,7 +54628,7 @@ File: mp_kill.ks
 YA:
 ""
 #⑥
-[font color=0xab0009 bold=true][quake_text][delay speed=300]・・・そうか[resetdelay][free_quake_text][resetfont][p]
+[font color=0xab0009 bold=true][quake_text][delay speed=300]...Понимаю.[resetdelay][free_quake_text][resetfont][p]
 
 ""
 Line: 486
@@ -54639,7 +54639,7 @@ File: mp_kill.ks
 YA:
 ""
 #⑥
-[font color=0xab0009 bold=true][quake_text][delay speed=100]オマエは　こうしたらボクがどう反応するのか・・・[r]興味本位で動いてるのか[resetdelay][free_quake_text][resetfont][p]
+[font color=0xab0009 bold=true][quake_text][delay speed=100]Ты просто из любопытства проверяешь,[r]как я отреагирую, если ты так поступишь...[resetdelay][free_quake_text][resetfont][p]
 
 ""
 Line: 492
@@ -54650,7 +54650,7 @@ File: mp_kill.ks
 YA:
 ""
 #⑥
-[font color=0xab0009 bold=true][quake_text][delay speed=100]なら何も反応しなければ良いんだ[resetdelay][free_quake_text][resetfont][p]
+[font color=0xab0009 bold=true][quake_text][delay speed=100]Тогда мне просто не стоит реагировать.[resetdelay][free_quake_text][resetfont][p]
 
 ""
 Line: 499
@@ -54661,7 +54661,7 @@ File: mp_kill.ks
 YA:
 ""
 #⑥
-[font color=0xab0009 bold=true][quake_text][delay speed=300]・・・[resetdelay][free_quake_text][resetfont][p]
+[font color=0xab0009 bold=true][quake_text][delay speed=300]...[resetdelay][free_quake_text][resetfont][p]
 
 ""
 Line: 508
@@ -54672,7 +54672,7 @@ File: mp_kill.ks
 YA:
 ""
 #⑥
-[font color=0xab0009 bold=true][quake_text][delay speed=100]無駄な悪あがきに　あの時の自分の選択に・・・[r]空しさを憶えてきたよ[resetdelay][free_quake_text][resetfont][p]
+[font color=0xab0009 bold=true][quake_text][delay speed=100]Я стал чувствовать пустоту из-за твоих бесполезных попыток сопротивляться, из-за того, что я выбрал тогда...[r][resetdelay][free_quake_text][resetfont][p]
 
 ""
 Line: 514
@@ -54683,7 +54683,7 @@ File: mp_kill.ks
 YA:
 ""
 #⑥
-[font color=0xab0009 bold=true][quake_text][delay speed=100]憶えてろ[resetdelay][free_quake_text][resetfont][p]
+[font color=0xab0009 bold=true][quake_text][delay speed=100]Запомни это.[resetdelay][free_quake_text][resetfont][p]
 
 ""
 Line: 521
@@ -54694,7 +54694,7 @@ File: mp_kill.ks
 YA:
 ""
 #⑥
-[font color=0xab0009 bold=true][quake_text][delay speed=100]ボ[wait time=200]ク[wait time=200]は[wait time=200]決[wait time=200]し[wait time=200]て[wait time=200]オ[wait time=200]マ[wait time=200]エ[wait time=200]を[wait time=200]赦[wait time=200]さ[wait time=200]な[wait time=200]い[resetdelay][free_quake_text][resetfont]
+[font color=0xab0009 bold=true][quake_text]Я[wait time=200]ни[wait time=200]ко[wait time=200]гда[wait time=200]те[wait time=200]бя[wait time=200]не[wait time=200]про[wait time=200]щу[wait time=200].[resetdelay][free_quake_text][resetfont]
 
 ""
 Line: 531
@@ -54705,7 +54705,7 @@ File: mp_kill.ks
 YA:
 ""
 #⑥
-[font color=0xab0009 bold=true][quake_text][delay speed=100]これがオマエの見たかった結末？[resetdelay][free_quake_text][resetfont][p]
+[font color=0xab0009 bold=true][quake_text][delay speed=100]Это тот конец, который ты хотел увидеть?[resetdelay][free_quake_text][resetfont][p]
 
 ""
 Line: 542
@@ -54716,7 +54716,7 @@ File: mp_kill.ks
 YA:
 ""
 #⑥
-[font color=0xab0009 bold=true][quake_text][delay speed=100]なら　良かったね[resetdelay][free_quake_text][resetfont][p]
+[font color=0xab0009 bold=true][quake_text][delay speed=100]Тогда... Рад за тебя.[resetdelay][free_quake_text][resetfont][p]
 
 ""
 Line: 548
@@ -54727,7 +54727,7 @@ File: mp_kill.ks
 YA:
 ""
 #⑥
-[font color=0xab0009 bold=true][quake_text][delay speed=100]ずーっと助けたかったあの子を[resetdelay][free_quake_text][resetfont][p]
+[font color=0xab0009 bold=true][quake_text][delay speed=100]Ту девочку, которую я всегда хотел спасти,[resetdelay][free_quake_text][resetfont][p]
 
 ""
 Line: 555
@@ -54738,7 +54738,7 @@ File: mp_kill.ks
 YA:
 ""
 #⑥
-[font color=0xab0009 bold=true][quake_text][delay speed=100][if exp="dc.aibou()"]自分の手で壊すのはさぞかし気持ちよかったろうね[else]自分の手で壊すのは気持ちよかったかい？[endif][resetdelay][free_quake_text][resetfont][p]
+[font color=0xab0009 bold=true][quake_text][delay speed=100][if exp="dc.aibou()"]Должно быть, было очень приятно уничтожить ее своими собственными руками.[else]Было ли тебе приятно уничтожить ее своими собственными руками?[endif][resetdelay][free_quake_text][resetfont][p]
 
 ""
 Line: 562
@@ -54749,7 +54749,7 @@ File: mp_kill.ks
 YA:
 ""
 #⑥
-[font color=0xab0009 bold=true][quake_text][delay speed=100]・・・[resetdelay][free_quake_text][resetfont][p]
+[font color=0xab0009 bold=true][quake_text][delay speed=100]...[resetdelay][free_quake_text][resetfont][p]
 
 ""
 Line: 569
@@ -54760,7 +54760,7 @@ File: mp_kill.ks
 YA:
 ""
 #⑥
-[font color=0xab0009 bold=true][quake_text][delay speed=100]オマエは誰だ[resetdelay][free_quake_text][resetfont][p]
+[font color=0xab0009 bold=true][quake_text][delay speed=100]Кто ты такой?[resetdelay][free_quake_text][resetfont][p]
 
 ""
 Line: 576
@@ -54771,7 +54771,7 @@ File: mp_kill.ks
 YA:
 ""
 #⑥
-[font color=0xab0009 bold=true][quake_text][delay speed=100]なぜこんなことをする[resetdelay][free_quake_text][resetfont][p]
+[font color=0xab0009 bold=true][quake_text][delay speed=100]Зачем ты это делаешь?[resetdelay][free_quake_text][resetfont][p]
 
 ""
 Line: 582
@@ -54782,7 +54782,7 @@ File: mp_kill.ks
 YA:
 ""
 #⑥
-[font color=0xab0009 bold=true][quake_text][delay speed=100]あの頃のキミを返してよ[resetdelay][free_quake_text][resetfont][p]
+[font color=0xab0009 bold=true][quake_text][delay speed=100]Верни мне ту, что была раньше.[resetdelay][free_quake_text][resetfont][p]
 
 ""
 Line: 587
@@ -54793,7 +54793,7 @@ File: mp_kill.ks
 YA:
 ""
 #⑥
-[font color=0xab0009 bold=true][quake_text][delay speed=300]・・・[resetdelay][free_quake_text][resetfont][p]
+[font color=0xab0009 bold=true][quake_text][delay speed=300]...[resetdelay][free_quake_text][resetfont][p]
 
 ""
 Line: 594
@@ -54804,7 +54804,7 @@ File: mp_kill.ks
 YA:
 ""
 #⑥
-[font color=0xab0009 bold=true][quake_text][delay speed=300]・・・[resetdelay]気付いたんだ[free_quake_text][resetfont][p]
+[font color=0xab0009 bold=true][quake_text][delay speed=300]...[resetdelay]Я понял.[free_quake_text][resetfont][p]
 
 ""
 Line: 600
@@ -54815,7 +54815,7 @@ File: mp_kill.ks
 YA:
 ""
 #⑥
-[font color=0xab0009 bold=true][quake_text][delay speed=100]オマエはただひたすら　興味本位で動いてる[resetdelay][free_quake_text][resetfont][p]
+[font color=0xab0009 bold=true][quake_text][delay speed=100]Ты просто из любопытства.[resetdelay][free_quake_text][resetfont][p]
 
 ""
 Line: 606
@@ -54826,7 +54826,7 @@ File: mp_kill.ks
 YA:
 ""
 #⑥
-[font color=0xab0009 bold=true][quake_text][delay speed=100]だからもう何も反応しなければ良いんだ[resetdelay][free_quake_text][resetfont][p]
+[font color=0xab0009 bold=true][quake_text][delay speed=100]Тогда мне просто не стоит реагировать.[resetdelay][free_quake_text][resetfont][p]
 
 ""
 Line: 613
@@ -54837,7 +54837,7 @@ File: mp_kill.ks
 YA:
 ""
 #⑥
-[font color=0xab0009 bold=true][quake_text][delay speed=300]・・・[resetdelay][free_quake_text][resetfont][p]
+[font color=0xab0009 bold=true][quake_text][delay speed=300]...[resetdelay][free_quake_text][resetfont][p]
 
 ""
 Line: 623
@@ -54848,7 +54848,7 @@ File: mp_kill.ks
 YA:
 ""
 #⑥
-[font color=0xab0009 bold=true][quake_text][delay speed=100]無駄な悪あがきに　あの時の自分の選択に・・・[r]空しさを憶えてきたよ[resetdelay][free_quake_text][resetfont][p]
+[font color=0xab0009 bold=true][quake_text][delay speed=100]Я стал чувствовать пустоту из-за твоих бесполезных попыток сопротивляться, из-за того, что я выбрал тогда...[r][resetdelay][free_quake_text][resetfont][p]
 
 ""
 Line: 629
@@ -54859,7 +54859,7 @@ File: mp_kill.ks
 YA:
 ""
 #⑥
-[font color=0xab0009 bold=true][quake_text][delay speed=100]憶えてろ[resetdelay][free_quake_text][resetfont][p]
+[font color=0xab0009 bold=true][quake_text][delay speed=100]Запомни это.[resetdelay][free_quake_text][resetfont][p]
 
 ""
 Line: 636
@@ -56909,7 +56909,7 @@ File: omake_geki.ks
 YA:
 ""
 #Купядоэру
-[if exp="!f.name"]召喚士[else][emb exp="f.name"][endif]さんの脱ぎたてほやほやローブを[r]こっそり着ているでびくんですぅ[p]
+Я — Дэбиру́н, тайком надевающий свежеснятый халат [if exp="!f.name"]-сан[else][emb exp="f.name"][endif][p]
 
 ""
 Line: 223
@@ -56920,7 +56920,7 @@ File: omake_geki.ks
 YA:
 ""
 #Купядоэру
-[if exp="!f.name"]召喚士[else][emb exp="f.name"][endif]さんの匂いは[r]落ち着きますもんねぇ…大好きなんですねぇー♪[p]
+Запах [if exp="!f.name"]-сан[else][emb exp="f.name"][endif]… такой успокаивающий… Обожаю его♪[p]
 
 
 ""
@@ -56932,7 +56932,7 @@ File: omake_geki.ks
 YA:
 ""
 #Девилун
-劇場はこれにてお開きだ[r][font size=50]あばよ[resetfont][p]
+Театр на этом закрывается[r][font size=50]Прощайте![resetfont][p]
 
 ""
 Line: 254
@@ -56943,7 +56943,7 @@ File: omake_geki.ks
 YA:
 ""
 #Купядоэру
-くぴゃーんそんなぁ！[p]
+Купя-а-ан, ну что же такое![p]
 
 ""
 Line: 260
@@ -56954,7 +56954,7 @@ File: omake_geki.ks
 YA:
 ""
 #Купядоэру
-[delay speed=300]・・・[resetdelay]ふふ[p]
+[delay speed=300]...[resetdelay]Хе-хе[p]
 
 ""
 Line: 266
@@ -56965,7 +56965,7 @@ File: omake_geki.ks
 YA:
 ""
 #Купядоэру
-また色々な囁きをお届けできる日を[r]楽しみにしておりますぅ！[p]
+Я буду с нетерпением ждать того дня, когда смогу доставить вам еще много шепотов![p]
 
 
 ""
@@ -56977,7 +56977,7 @@ File: omake_geki.ks
 YA:
 ""
 #Купядоэру
-[if exp="!f.name"]召喚士[else][emb exp="f.name"][endif]さんっ[p]
+[if exp="!f.name"]Призыватель[else][emb exp="f.name"][endif]![p]
 
 ""
 Line: 279
@@ -56988,7 +56988,7 @@ File: omake_geki.ks
 YA:
 ""
 #Купядоэру
-ここまで本当にありがとうございましたぁ！[p]
+Большое спасибо вам за все это время![p]
 
 ""
 Line: 294
@@ -56999,7 +56999,7 @@ File: omake_geki.ks
 YA:
 ""
 #Девилун
-そ、そう言われるとなんだか…[r]もの寂しくなってきたぞ[p]
+Ну, если ты так говоришь, то почему-то...[r]Мне становится немного одиноко[p]
 
 ""
 Line: 300
@@ -57010,7 +57010,7 @@ File: omake_geki.ks
 YA:
 ""
 #Купядоэру
-あらあら、じゃあ延長戦行きますぅ？[p]
+Ой-ой, тогда мы пойдем на дополнительный тайм?[p]
 
 ""
 Line: 315
@@ -57021,7 +57021,7 @@ File: omake_geki.ks
 YA:
 ""
 #Купядоэру
-まだ出し惜しみしている[r]写真がこぉーんなにも…[p]
+У меня еще так много фотографий,[r]которые я жадничаю показывать...[p]
 
 ""
 Line: 330
@@ -57032,7 +57032,7 @@ File: omake_geki.ks
 YA:
 ""
 #Девилун
-[font size=50]やめんか！！！[resetfont][p]
+[font size=50]Хватит!!![resetfont][p]
 
 ""
 Line: 338
@@ -57053,7 +57053,7 @@ File: omake_Hardester.ks
 YA:
 ""
 #Хардэстар
-あぁ[delay speed=100]・・・[resetdelay]王よ[p]
+А-а[delay speed=100]...[resetdelay]О, Король[p]
 
 ""
 Line: 47
@@ -57064,7 +57064,7 @@ File: omake_Hardester.ks
 YA:
 ""
 #Хардэстар
-王にお会いしたい気持ちが先行して[r]参上してしまいました[p]
+Я был так воодушевлен желанием встретиться с Королем,[r]что явился сюда[p]
 
 ""
 Line: 52
@@ -57075,7 +57075,7 @@ File: omake_Hardester.ks
 YA:
 ""
 #Хардэстар
-[delay speed=300]・・・[resetdelay][p]
+[delay speed=300]...[resetdelay][p]
 
 ""
 Line: 58
@@ -57086,7 +57086,7 @@ File: omake_Hardester.ks
 YA:
 ""
 #Хардэстар
-しかし、少々気が早すぎましたね[p]
+Однако, я немного поторопился[p]
 
 ""
 Line: 64
@@ -57097,7 +57097,7 @@ File: omake_Hardester.ks
 YA:
 ""
 #Хардэстар
-これからベルフェゴールと巡り会い、魔力を集め[r]コネクトリンクを育む伝説がはじまるというのに[p]
+Хотя легенда о том, как я встречусь с Бельфегором, соберу магию[r]и взращу Связующее Звено, только начинается[p]
 
 ""
 Line: 70
@@ -57108,7 +57108,7 @@ File: omake_Hardester.ks
 YA:
 ""
 #Хардэстар
-[delay speed=300]・・・[resetdelay]こほん[p]
+[delay speed=300]...[resetdelay]Кхм[p]
 
 ""
 Line: 76
@@ -57119,7 +57119,7 @@ File: omake_Hardester.ks
 YA:
 ""
 #Хардэстар
-出直してきます[p]
+Я вернусь позже[p]
 
 ""
 Line: 93
@@ -57140,7 +57140,7 @@ File: omake_koumori.ks
 YA:
 ""
 #ЗакоумориA
-ベルフェゴール様ァ！さっきは美味しいものを[r]たくさん教えて下さりありがとうですぎゃあ[p]
+Господин Бельфегор! Спасибо вам за то, что показали мне столько вкусных вещей![p]
 
 ""
 Line: 57
@@ -57151,7 +57151,7 @@ File: omake_koumori.ks
 YA:
 ""
 #Девилун
-ふふーん礼には及ばん。[r]それと、これからはでびるん様と呼べよな[p]
+Фу-фу, не стоит благодарности.[r]И, кстати, отныне зови меня Господин Девилун[p]
 
 ""
 Line: 62
@@ -57162,7 +57162,7 @@ File: omake_koumori.ks
 YA:
 ""
 #ЗакоумориA
-でびるん様！そういえば魔界は[r][ruby text="⠀"]でびるん様の[ruby text="うわさ"]噂で持ちきりですぎゃ！[p]
+Господин Девилун! Кстати говоря, в мире демонов только и говорят,[r][ruby text="⠀"]о Господине Девилуне![p]
 
 ""
 Line: 68
@@ -57173,7 +57173,7 @@ File: omake_koumori.ks
 YA:
 ""
 #ЗакоумориA
-何やらここ地上ででびるん様が中心となって[r][ruby text="ジェネ"]七[ruby text="ラル"]大[ruby text="セブ"]悪[ruby text="ン"]魔の皆様を招集し会議を開いたとかなんとか…[p]
+Кажется, что здесь, на земле, Господин Девилун стал центром,[r][ruby text="ジェネ"]Семь[ruby text="ラル"]Великих[ruby text="セブ"]Злых[ruby text="ン"]Демонов, и созвал их на конференцию, или что-то в этом роде...[p]
 
 ""
 Line: 73
@@ -57184,7 +57184,7 @@ File: omake_koumori.ks
 YA:
 ""
 #Девилун
-まぁなー[p]
+Ну да[p]
 
 ""
 Line: 79
@@ -57195,7 +57195,7 @@ File: omake_koumori.ks
 YA:
 ""
 #ЗакоумориA
-やっぱり[ruby text="うわさ"]噂通りのお方だったんですぎゃ[p]
+Как я и думал, вы такой же, как и говорят![p]
 
 ""
 Line: 86
@@ -57206,7 +57206,7 @@ File: omake_koumori.ks
 YA:
 ""
 #Девилун
-[ruby text="⠀"]あまり周りの[ruby text="うわさ"]噂には惑わされんなよー？[p]
+[ruby text="⠀"]Не позволяй слухам вокруг тебя сбить тебя с толку, хорошо?[p]
 
 ""
 Line: 92
@@ -57217,7 +57217,7 @@ File: omake_koumori.ks
 YA:
 ""
 #ЗакоумориA
-褒められているのにダメなのですきゃ？[p]
+Разве плохо, что меня хвалят?[p]
 
 ""
 Line: 98
@@ -57228,7 +57228,7 @@ File: omake_koumori.ks
 YA:
 ""
 #Девилун
-[ruby text="⠀"]周りの[ruby text="うわさ"]噂なんかに流されず、おみゃー自身が[r]自分の目で見てどう思ったかが大事だってんだ[p]
+[ruby text="⠀"]Не поддавайся слухам вокруг тебя, важно то,[r]что ты сам увидел своими глазами и что ты думаешь[p]
 
 ""
 Line: 103
@@ -57239,7 +57239,7 @@ File: omake_koumori.ks
 YA:
 ""
 #ЗакоумориA
-そうですぎゃねぇ…正直な所、でびるん様が[r]そこまで大層なことしたのかは疑わしいですぎゃ[p]
+Я так и думал... Честно говоря, я сомневаюсь, что Господин Девилун[r]сделал что-то настолько важное[p]
 
 ""
 Line: 109
@@ -57250,7 +57250,7 @@ File: omake_koumori.ks
 YA:
 ""
 #Девилун
-[font size=50]正直すぎんだろ！[resetfont][p]
+[font size=50]Ты слишком честен![resetfont][p]
 
 ""
 Line: 117
@@ -57261,7 +57261,7 @@ File: omake_koumori.ks
 YA:
 ""
 #ЗакоумориB
-んみゃっ…んみゃ…[p]
+Мням... мням...[p]
 
 
 ""
@@ -57273,7 +57273,7 @@ File: omake_koumori.ks
 YA:
 ""
 #Девилун
-っておみゃーはなぁにもぐもぐしてんだぁ？[p]
+Эй, что ты там жуешь?[p]
 
 ""
 Line: 130
@@ -57284,7 +57284,7 @@ File: omake_koumori.ks
 YA:
 ""
 #ЗакоумориB
-さっき教えてくれたラズベリーパイとやらが[r]あまりにもうみゃくてうみゃくて…[p]
+Малиновый пирог, который ты мне показал,[r]настолько вкусный, что...[p]
 
 ""
 Line: 136
@@ -57295,7 +57295,7 @@ File: omake_koumori.ks
 YA:
 ""
 #ЗакоумориB
-もぐもぐして思い出してるんっすー[r][font size=25]普段食べている木の実より甘くてサックサクでうみゃかったっすぅ…[resetfont][p]
+Я жую и вспоминаю...[r][font size=25]Он слаще и хрустящее, чем орехи, которые я обычно ем...[resetfont][p]
 
 
 ""
@@ -57307,7 +57307,7 @@ File: omake_koumori.ks
 YA:
 ""
 #Девилун
-ザコ形態は沢山食うと重くなって飛べなくなるから[r]あまり食わせてやれなかったがうみゃかったろー[p]
+В мелкой форме, если съесть слишком много, тебе будет тяжело летать,[r]поэтому я не мог позволить тебе съесть слишком много, но он был вкусный, да?[p]
 
 ""
 Line: 148
@@ -64631,7 +64631,7 @@ File: scenario_chieshika.ks
 YA:
 ""
 #Чешика
-[if exp="f.Alice_nabe >= 1]薬の材料を取り忘れたから悪魔の身体の一部を[r]ひっぺがえして来い[else]覗きの犯人を確認するついでに悪魔の身体の一部を[r]薬の材料にするから取って来い[endif]って言われて来たんだ[p]
+[if exp="f.Alice_nabe >= 1]Сказали: «Забыл ингредиенты для зелья, так что сдирай какую-нибудь часть тела демона и принеси».[else]Сказали: «Проверишь, кто был виновником подглядывания, и заодно возьми часть тела демона для ингредиентов зелья».[endif]Вот так меня послали.[p]
 
 
 
@@ -64771,7 +64771,7 @@ File: scenario_chieshika.ks
 YA:
 ""
 #Чешика
-[if exp="f.Alice_nabe >= 1]薬の材料を取り忘れたから悪魔の身体の一部を[r]ひっぺがえして来い[else]覗きの犯人を確認するついでに悪魔の身体の一部は[r]薬の材料にするから取って来い[endif]って言われて来たんだ[p]
+[if exp="f.Alice_nabe >= 1]Мне сказали: «Забыл ингредиенты для зелья — так что сдирай часть тела демона и принеси».[else]Мне сказали: «Заодно проверь, кто был подглядывающим, а часть тела демона используй для ингредиентов зелья — принеси её».[endif]Вот так меня послали.[p]
 
 
 ""
@@ -81303,7 +81303,7 @@ File: scenario_marusu.ks
 YA:
 ""
 #Марс
-[emb exp="f.name"][if exp="f.seibetu == 1]くん[else]さん[endif]は[r]こんなに冷たい方じゃないって知ってます[p]
+[emb exp="f.name"][if exp="f.seibetu == 1]кун[else]сан[endif][r]я знаю, что вы не такой холодный человек[p]
 
 ""
 Line: 940
@@ -81314,7 +81314,7 @@ File: scenario_marusu.ks
 YA:
 ""
 #Марс
-そう、これはすべて幻聴…幻影…[r][font size=50]幻覚なのです！[resetfont][p]
+Да, это все галлюцинации... иллюзии... [r][font size=50]Это галлюцинации![resetfont][p]
 
 ""
 Line: 945
@@ -81325,7 +81325,7 @@ File: scenario_marusu.ks
 YA:
 ""
 #Марс
-こうなったらもう…やけ酒再開ですッ[r]幻覚すら僕を見捨てるなんてえぇえぇえ！[p]
+Раз такое дело... пора возобновить пьянство! [r]Даже галлюцинации меня бросили, эээээ![p]
 
 ""
 Line: 957
@@ -81336,7 +81336,7 @@ File: scenario_marusu.ks
 YA:
 ""
 #Девилун
-うるせぇなぁこやつ…ったく[r]学校行ってやっから少しは黙らんか[p]
+Да заткнись ты уже... блин.[r]Пойдешь в школу, так хоть немного помолчишь?[p]
 
 ""
 Line: 963
@@ -81347,7 +81347,7 @@ File: scenario_marusu.ks
 YA:
 ""
 #Марс
-えぇっ！？今のって本当ですか！？[r]本当の本当に！？[p]
+Эээ!? Это правда!? [r]Правда-правда!?[p]
 
 ""
 Line: 970
@@ -81358,7 +81358,7 @@ File: scenario_marusu.ks
 YA:
 ""
 #Девилун
-やぁーっと静まったか…[p]
+Наконец-то затих...[p]
 
 ""
 Line: 976
@@ -81369,8 +81369,8 @@ File: scenario_marusu.ks
 YA:
 ""
 #Девилун
-んま、何を言おうとこんな泥酔してりゃ[r]明日になったら忘れてんだろ[p]
-気づかれる前にさっさと魔力回収しようぜ！[p]
+Ну, что бы ты ни говорил, с таким опьянением[r]завтра забудешь, наверное.[p]
+Нужно по-быстрому собрать магию, пока не заметили![p]
 
 ""
 Line: 982
@@ -81392,7 +81392,7 @@ File: scenario_marusu.ks
 YA:
 ""
 #Марс
-本当に本当ですよね！？[r]約束ですからねっ！！[p]
+Правда-правда, да!? [r]Это же обещание!![p]
 
 ""
 Line: 1003
@@ -81413,7 +81413,7 @@ File: scenario_marusu.ks
 YA:
 ""
 #Девилун
-ふわぁー学校なんてよぉー[r]ほんとめんどくせーよなぁ[p]
+Фу-у, школа это прям… [r]Как же это хлопотно.[p]
 
 ""
 Line: 1034
@@ -81424,7 +81424,7 @@ File: scenario_marusu.ks
 YA:
 ""
 #Девилун
-おさぼりマンのおみゃーの気持ちは[r]よぉーくわかるぜ！[p]
+Как лентяй, я тебя очень даже[r]понимаю![p]
 
 ""
 Line: 1040
@@ -81435,7 +81435,7 @@ File: scenario_marusu.ks
 YA:
 ""
 #Девилун
-そんなトコ行かなくていいからぁ[r]一生オレサマの魔力回収代行としてぇ…[p]
+Не нужно тебе туда ходить,[r]будь всегда моим заместителем по сбору магии…[p]
 
 ""
 Line: 1046
@@ -81446,7 +81446,7 @@ File: scenario_marusu.ks
 YA:
 ""
 #Девилун
-えーといや。あ、相棒ッ[r]相棒としてここにいてくれよなッ！[p]
+А, нет. Э, партнёр![r]Останься здесь моим партнёром![p]
 
 ""
 Line: 1054
@@ -81467,7 +81467,7 @@ File: scenario_meteor.ks
 YA:
 ""
 #Мития
-[font size=50][emb exp="f.name"]サン！[resetfont][r]やっぱり！夢と同じデース！[p]
+[font size=50][emb exp="f.name"]-сан![resetfont][r]Как и в мечте, дэ~с![p]
 
 ""
 Line: 27
@@ -81488,7 +81488,7 @@ File: scenario_meteor.ks
 YA:
 ""
 #Девилун
-なんだぁ？知り合いか？[p]
+Что такое? Знакомый?[p]
 
 ""
 Line: 55
@@ -81499,7 +81499,7 @@ File: scenario_meteor.ks
 YA:
 ""
 #Мития
-ミーはミーティアデース！覚えてマスか？[r]ほら！魔法学校でクラスが同じ！[p]
+Ми – Мития дес! Помните мас? [r]Ну же! Мы были в одном классе в магической школе![p]
 
 
 ""
@@ -81511,7 +81511,7 @@ File: scenario_meteor.ks
 YA:
 ""
 #Девилун
-[delay speed=300]・・・[resetdelay]どうやらその顔は[r]憶えてねーっつー顔だな[emb exp="f.name"][p]
+[delay speed=300]...[resetdelay]Судя по выражению лица, [r]не помнишь ты меня[emb exp="f.name"][p]
 
 
 
@@ -81524,7 +81524,7 @@ File: scenario_meteor.ks
 YA:
 ""
 #Мития
-この召喚魔法は[emb exp="f.name"]サンが[r]やったのですか？やっぱりすごいデース！[p]
+Это [emb exp="f.name"]-cан[r] призвал меня этой магией призыва? Как и ожидалось, это потрясающе, дэ~с![p]
 
 
 
@@ -81537,7 +81537,7 @@ File: scenario_meteor.ks
 YA:
 ""
 #Мития
-魔法薬学の授業でも新しいお薬を[r]調合して大騒ぎになってましたよネ？[p]
+Вы даже на уроках магической фармакологии [r]готовили новое лекарство и подняли переполох, не?[p]
 
 
 ""
@@ -81549,7 +81549,7 @@ File: scenario_meteor.ks
 YA:
 ""
 #Мития
-先生や上級生のみなさんが一斉に調合室に[r]集まってきて…あれはすごかったデース！[p]
+Учителя и старшеклассники все сразу собрались в [r]комнате для приготовления... Это было потрясающе, дэ~с![p]
 
 ""
 Line: 91
@@ -81560,7 +81560,7 @@ File: scenario_meteor.ks
 YA:
 ""
 #Девилун
-ふーん在学中は無双してたんだなおみゃー[r][font size=25]ま、オレサマが認めるだけある[resetfont][p]
+Хм, во время учебы ты была непобедима,[r][font size=25]ну, как и ожидалось от того, кого я признаю[resetfont][p]
 
 
 ""
@@ -81572,7 +81572,7 @@ File: scenario_meteor.ks
 YA:
 ""
 #Мития
-たしかあれは飲むとネコになれるお薬デスよね。[r]調合したお薬の名前は何にしたんデース？
+Кажется, это было лекарство, которое превращало в кошку, дес.[r]Как вы назвали приготовленное лекарство?
 
 
 ""
@@ -81594,7 +81594,7 @@ File: scenario_meteor.ks
 YA:
 ""
 #Мития
-[emb exp="f.name"]サンの作ったお薬を飲んでネコに[r]なったみなさんのお姿が忘れられないデース[p]
+Я не могу забыть вид всех тех людей, кто [r]превратился в кошек, выпив лекарство, которое сделал [emb exp="f.name"]-cан, дэ~с[p]
 
 ""
 Line: 137
@@ -81605,7 +81605,7 @@ File: scenario_meteor.ks
 YA:
 ""
 #Мития
-あれは今まで受けてきた授業の中で[r]トップクラスに面白かったデース[p]
+Это было одним из самых [r]интересных занятий, что у меня были дэ~с[p]
 
 ""
 Line: 142
@@ -81616,7 +81616,7 @@ File: scenario_meteor.ks
 YA:
 ""
 #Мития
-お薬の命名権があると先生が言ってマシタが…[r]きっとどんなお名前でもサイコーデース！[p]
+Учитель сказал, что у вас есть право дать название лекарству...[r]Уверена, любое имя будет лучшим дэ~с![p]
 
 ""
 Line: 147
@@ -81627,7 +81627,7 @@ File: scenario_meteor.ks
 YA:
 ""
 #Мития
-ミーと同じネコちゃんになれるお薬の[r]お名前、あれからどうなったんデスか！
+Что стало с названием лекарства, которое [r]превращает в такую же кошечку, как и Ми, дэ~с!
 
 
 ""
@@ -81639,7 +81639,7 @@ File: scenario_meteor.ks
 YA:
 ""
 #Мития
-ねこになるん[delay speed=100]・・・・・・[resetdelay][p]
+Нэко ни нарун (Стану кошкой-н)[delay speed=100]・・・・・・[resetdelay][p]
 
 ""
 Line: 179
@@ -81650,7 +81650,7 @@ File: scenario_meteor.ks
 YA:
 ""
 #Мития
-イケてるネーミングセンスッ[r]言葉遊びはなまる満点デース！[p]
+Стильное имя в названиях! [r]Игра слов – на отлично, дэ~с![p]
 
 
 
@@ -81664,7 +81664,7 @@ File: scenario_meteor.ks
 YA:
 ""
 #Девилун
-いやネーミングセンス最悪だろ…[r]なんで全ての言葉の後ろに"ん"を付けるんだおみゃーは[p]
+Да у тебя отвратительный вкус в названиях...[r]Почему ты добавляешь "н" после каждого слова?[p]
 
 
 
@@ -81678,7 +81678,7 @@ File: scenario_meteor.ks
 YA:
 ""
 #Мития
-おにゃんこぽーショん[delay speed=100]・・・・・・[resetdelay][p]
+Онянко-пощён (Котик-зелье)[delay speed=100]・・・・・・[resetdelay][p]
 
 ""
 Line: 230
@@ -81689,7 +81689,7 @@ File: scenario_meteor.ks
 YA:
 ""
 #Мития
-カワイイネーミングセンス！[r]言葉遊びはなまる満点デース！[p]
+Очаровательное имя в названиях! [r]Игра слов – на отлично, дэ~с![p]
 
 
 
@@ -81703,7 +81703,7 @@ File: scenario_meteor.ks
 YA:
 ""
 #Девилун
-いやネーミングセンス最悪だろ[r]なんか[if exp="f.hutanari == 1"]古くせぇな[else][if exp="f.seibetu == 1]ジジくせぇな[else]ババくせぇな[endif][endif][p]
+Да у тебя отвратительный вкус в названиях[r]Какая-то [if exp="f.hutanari == 1"]старуха[else][if exp="f.seibetu == 1"]дед[else]бабка[endif][endif][p]
 
 
 ""
@@ -87818,7 +87818,7 @@ File: scenario_panpu.ks
 YA:
 ""
 #Девилун
-[font face="YOWAKU"]ぁぎゃあ[delay speed=100]・・・[resetdelay][r][emb exp="f.name"]～[resetfont][p]
+[font face="YOWAKU"]Агааа…[delay speed=100]・・・[resetdelay][r][emb exp="f.name"]～[resetfont][p]
 
 ""
 Line: 875
@@ -87829,7 +87829,7 @@ File: scenario_panpu.ks
 YA:
 ""
 #Девилун
-[font face="YOWAKU"]す、[wait time=200]す、[wait time=200]す[wait time=200][delay speed=200]・・・[resetdelay][resetfont][p]
+[font face="YOWAKU"]С, [wait time=200]с, [wait time=200]с[wait time=200][delay speed=200]・・・[resetdelay][resetfont][p]
 
 
 ""
@@ -87841,7 +87841,7 @@ File: scenario_panpu.ks
 YA:
 ""
 #Девилун
-[font face="YOWAKU"][delay speed=200]す、、、[font face="DZUYOKU"]ぎ[resetdelay]、ぎぃぃ[p]
+[font face="YOWAKU"][delay speed=200]С,,, [font face="DZUYOKU"]гии[resetdelay], гиии[p]
 
 
 ""
@@ -87853,7 +87853,7 @@ File: scenario_panpu.ks
 YA:
 ""
 #Девилун
-[font face="DZUYOKU"]ぎひぃ…ひぃ…[r][font size=50]んなこと言うわけぇ…ねぇだろぉ！[resetfont][p]
+[font face="DZUYOKU"]Гихии… хии…[r][font size=50]Да разве я такое скажу…![resetfont][p]
 
 
 ""
@@ -87865,7 +87865,7 @@ File: scenario_panpu.ks
 YA:
 ""
 #Пампти
-もぉ～う、ちゃんと言ってあげてよぉ～[p]
+Ну чего ты так, скажи ему нормально.[p]
 
 
 ""
@@ -87877,7 +87877,7 @@ File: scenario_panpu.ks
 YA:
 ""
 #Девилун
-[font face="YOWAKU"]すぅ[delay speed=200]・・・[resetdelay][resetfont][p]
+[font face="YOWAKU"]Суу[delay speed=200]・・・[resetdelay][resetfont][p]
 
 
 ""
@@ -87889,7 +87889,7 @@ File: scenario_panpu.ks
 YA:
 ""
 #Девилун
-[font face="YOWAKU"][font size=25]すきぃ[delay speed=200]・・・[resetdelay]♥[resetfont][p]
+[font face="YOWAKU"][font size=25]Скии[delay speed=200]・・・[resetdelay]♥[resetfont][p]
 
 
 
@@ -87902,7 +87902,7 @@ File: scenario_panpu.ks
 YA:
 ""
 #Пампти
-んわーい[r]ほんとになかよしなんだねぇー♪[p]
+Ура-а![r]Вы и правда такие дружные![p]
 
 ""
 Line: 964
@@ -87913,7 +87913,7 @@ File: scenario_panpu.ks
 YA:
 ""
 #Девилун
-[font size=50]だぎゃ！？[r]なんでオレサマこんな事をッ[resetfont][p]
+[font size=50]Дагья!? [r]С чего это я вдруг такое говорю?![resetfont][p]
 
 
 ""
@@ -87925,7 +87925,7 @@ File: scenario_panpu.ks
 YA:
 ""
 #Пампти
-[emb exp="f.name"]に[r]ぎゅー[delay speed=200]・・・[resetdelay]しようね[if exp="f.HANYOU == 1]ベル[else]悪魔[endif]くん♥[p]
+[emb exp="f.name"]и[r]обниму[delay speed=200]・・・[resetdelay]тебя[if exp="f.HANYOU == 1]Бел[else]Демон[endif]~![p]
 
 
 
@@ -87949,7 +87949,7 @@ File: scenario_panpu.ks
 YA:
 ""
 #Девилун
-[font face="YOWAKU"]ぁぎゃあ[delay speed=100]・・・[resetdelay][r][emb exp="f.name"]～[resetfont][p]
+[font face="YOWAKU"]Агяа[delay speed=100]・・・[resetdelay][r][emb exp="f.name"]～[resetfont][p]
 
 ""
 Line: 1030
@@ -87960,7 +87960,7 @@ File: scenario_panpu.ks
 YA:
 ""
 #Девилун
-[font face="YOWAKU"]ベッドシーツのにおいと同じで…[r]落ち着くな……[resetfont][p]
+[font face="YOWAKU"]Пахнет простынями…[r]Успокаивает…[resetfont][p]
 
 
 ""
@@ -87972,7 +87972,7 @@ File: scenario_panpu.ks
 YA:
 ""
 #Девилун
-[font face="YOWAKU"]んぎゃ[delay speed=200]・・・[resetdelay]むにゃむにゃ[delay speed=200]・・・[resetdelay][resetfont][p]
+[font face="YOWAKU"]Нгя[delay speed=200]・・・[resetdelay]Мням-мням[delay speed=200]・・・[resetdelay][resetfont][p]
 
 ""
 Line: 1043
@@ -87983,7 +87983,7 @@ File: scenario_panpu.ks
 YA:
 ""
 #Пампти
-んわーい[r]なかよしなかよしぃー♪[p]
+Ура-а![r]Дружные, дружные![p]
 
 ""
 Line: 1051
@@ -87994,7 +87994,7 @@ File: scenario_panpu.ks
 YA:
 ""
 #Девилун
-[font size=50][font face="DZUYOKU"]んぎゃっ！？[r]なっ…[resetfont][p]
+[font size=50][font face="DZUYOKU"]Нгя!? [r]Что…![resetfont][p]
 
 ""
 Line: 1062
@@ -88005,7 +88005,7 @@ File: scenario_panpu.ks
 YA:
 ""
 #Девилун
-[font size=50]何やってんだおみゃ！？[r]離せッ！[resetfont][p]
+[font size=50]Что ты творишь, мерзавка!? [r]Отпусти![resetfont][p]
 
 
 ""
@@ -88017,7 +88017,7 @@ File: scenario_panpu.ks
 YA:
 ""
 #Пампти
-それにしても[if exp="f.HANYOU == 1]ベル[else]悪魔[endif]くん[delay speed=200]・・・[resetdelay][r]すごい催眠にかかりやすいねー[p]
+Кстати говоря, [if exp="f.HANYOU == 1]Бел[else]Демон[endif]~[delay speed=200]・・・[resetdelay][r]ты так легко поддаешься гипнозу.[p]
 
 
 
@@ -88032,7 +88032,7 @@ File: scenario_panpu.ks
 YA:
 ""
 #Девилун
-[font size=50]うるせぇ！[resetfont]それはおみゃあが…[p]
+[font size=50]Заткнись![resetfont]Это всё потому что ты…[p]
 
 
 ""
@@ -88044,7 +88044,7 @@ File: scenario_panpu.ks
 YA:
 ""
 #Пампти
-今までぱんぷの催眠[r]誰ひとりかかった事ないのに[p]
+До сих пор ни на кого мой гипноз не действовал.[p]
 
 
 
@@ -88060,7 +88060,7 @@ File: scenario_panpu.ks
 YA:
 ""
 #Девилун
-[font size=50]ムキーッ！オレサマで弄びやがって！[r]ふたりまとめてぶちのめしてやる！[resetfont][p]
+[font size=50]Муки-и-и!! Ты забавляешься со мной, да?! [r]Я вас обоих отмутужу![resetfont][p]
 
 
 ""
@@ -88072,7 +88072,7 @@ File: scenario_panpu.ks
 YA:
 ""
 #Пампти
-やぁーんこわいよ[if exp="f.hutanari == 1]オネークゥン[else][if exp="f.seibetu == 1]オニーサァン[else]オネーサァン[endif][endif]ー[r]ぶちのめされる前に[if exp="f.HANYOU == 1]ベル[else]悪魔[endif]くんをギャフンと言わせてー[p]
+А-а-а, страшно![if exp="f.hutanari == 1]Онеекун[else][if exp="f.seibetu == 1]Ониисан[else]Онеэсан[endif][endif]![r]Прежде чем тебя отмутузят, заставь [if exp="f.HANYOU == 1]Бела[else]Демона[endif] сказать "кря".[p]
 
 
 
@@ -88089,7 +88089,7 @@ File: scenario_panpu.ks
 YA:
 ""
 #Пампти
-動けないようにまたへにょへにょ催眠、かけておくからさ。[p]
+Я его снова усыплю, чтобы он не мог двигаться.[p]
 
 
 
@@ -88102,7 +88102,7 @@ File: scenario_panpu.ks
 YA:
 ""
 #Девилун
-[font size=50]てみゃぁ！[r]いい加減それを…[resetfont][p]
+[font size=50]Ты, мерзавка![r]Хватит уже с этим…![resetfont][p]
 
 ""
 Line: 1195
@@ -88113,7 +88113,7 @@ File: scenario_panpu.ks
 YA:
 ""
 #Девилун
-[font size=50]だぎゃっ！？[resetfont][p]
+[font size=50]Дагья!? [resetfont][p]
 
 
 ""
@@ -88135,7 +88135,7 @@ File: scenario_panpu.ks
 YA:
 ""
 #Девилун
-へ？[p]
+Э?[p]
 
 ""
 Line: 1226
@@ -88146,7 +88146,7 @@ File: scenario_panpu.ks
 YA:
 ""
 #Девилун
-ちょっ…[if exp="f.kansou2 == 1]またこれかよッ…[else]近ッ…[endif][r]支えんでいい！離せッ[p]
+Ч-чорт…[if exp="f.kansou2 == 1]Опять что ли…[else]Близко…[endif][r]Не нужно поддерживать! Отпусти![p]
 
 ""
 Line: 1235
@@ -88157,7 +88157,7 @@ File: scenario_panpu.ks
 YA:
 ""
 #Девилун
-ふぎゃあぁあぁあぁ[r]どぉこ触ってんだァてみゃー！！[p]
+Фугяаааааа![r]Куда ты трогаешь, мерзавка![p]
 
 
 ""
@@ -88169,7 +88169,7 @@ File: scenario_panpu.ks
 YA:
 ""
 #Девилун
-やっいやだ…[r]やめっ！ぁぎゃああぁ…[p]
+Не… не хочу…[r]Хватит! Агяааа![p]
 
 
 
@@ -88182,7 +88182,7 @@ File: scenario_panpu.ks
 YA:
 ""
 #Пампти
-わー[if exp="f.HANYOU == 1]ベル[else]悪魔[endif]くんはツノが弱点なんだねぇ[r]ぎゃふんぎゃふん！へへ～[p]
+Вау![if exp="f.HANYOU == 1]У Бела[else]У Демона[endif] рога - слабое место![r]Кря-кря! Хи-хи![p]
 
 ""
 Line: 1267
@@ -88193,7 +88193,7 @@ File: scenario_panpu.ks
 YA:
 ""
 #Пампти
-もっと感度を上げちゃう催眠術とかぁ[r]掛けてみようかなぁ[p]
+Может, использовать гипноз, чтобы повысить чувствительность?[p]
 
 
 ""
@@ -88205,7 +88205,7 @@ File: scenario_panpu.ks
 YA:
 ""
 #Девилун
-[font size=50]これ以上好きにさせて[r]たまるかァァァアア！！[resetfont][p]
+[font size=50]Я больше не позволю[r]делать со мной что вздумается![resetfont][p]
 
 
 ""
@@ -88217,7 +88217,7 @@ File: scenario_panpu.ks
 YA:
 ""
 #Девилун
-はぁ…はぁ…それにしても[r]散々な目にあった…[p]
+Ха… ха… И всё же,[r]досталось же мне…[p]
 
 ""
 Line: 1306
@@ -96353,8 +96353,8 @@ File: scenario_ting.ks
 
 YA:
 ""
-#ДевиName
-[font size=50]恐怖だ！恐怖で制圧するのだ！[r]おみゃーならできる！[resetfont][p]
+#Девилун
+[font size=50]Ужас! Подчини их ужасом![r]Ты справишься！[resetfont][p]
 
 ""
 Line: 980
