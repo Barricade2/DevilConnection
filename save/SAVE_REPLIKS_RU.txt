@@ -22748,7 +22748,7 @@ File: end.ks
 YA:
 ""
 #&f.debiName
-[delay speed=300]・・・[resetdelay]А нужен ли этот уголок в этом финале?[p]
+[delay speed=300]...[resetdelay]А нужен ли этот уголок в этом финале?[p]
 
 
 
@@ -22815,7 +22815,7 @@ File: gekizyou_END1.ks
 YA:
 ""
 #&f.debiName
-Да кто ты вообще такой?[r]Если ты призыватель, заключи контракт, если поклонник демонов, поклоняйся![p]
+Да кто ты вообще такой? Если призыватель — заключи контракт,[r] если демонопоклонник — поклоняйся![p]
 
 
 
@@ -22828,7 +22828,7 @@ File: gekizyou_END1.ks
 YA:
 ""
 #&f.debiName
-[font face="KaiseiDecol-Bold"]Е[resetfont]сли ты экзорцист, то [font face="KaiseiDecol-Bold"]изгоняй[resetfont].[r]Будь серьезнее![p]
+[font face="KaiseiDecol-Bold"]Е[resetfont]сли экзорцист — [font face="KaiseiDecol-Bold"]изгоняй[resetfont].[r]Будь серьезнее![p]
 
 
 
@@ -26005,7 +26005,7 @@ File: gekizyou_END3.ks
 
 YA:
 ""
-#Бельфегору
+#Бельфегор
 [font size=50]Ты кто такой, ублюдок?[resetfont][p]
 
 ""
@@ -26016,19 +26016,19 @@ File: gekizyou_END31.ks
 
 YA:
 ""
-#Бельфегору
-Что это было только что!? Вызвали меня, зная мое истинное имя!?[r][p]
+#Бельфегор
+Что это было только что!? Призвать меня, [r]зная мое истинное имя!?[p]
 
 ""
 Line: 47
 RU:
 NULL
 File: gekizyou_END31.ks
-
+Бель
 YA:
 ""
 #Бельфегор
-С чего вдруг экзорцист должен вызывать демона?![r][ruby text="⠀"][font face="KaiseiDecol-Bold"]Что[resetfont] это… вызвал и [font face="KaiseiDecol-Bold"]изгоняешь[resetfont], [ruby text="новая"]новая[ruby text=""] разводка для лохов что ли?[p]
+С чего вдруг экзорцист решил призвать демона?![font face="KaiseiDecol-Bold"] Ну и бред…[resetfont][r] Призвать и [font face="KaiseiDecol-Bold"]изгнать[resetfont], это какой-то[ruby text="странный"] развод что ли?[p]
 
 ""
 Line: 53
@@ -26061,7 +26061,7 @@ File: gekizyou_END31.ks
 YA:
 ""
 #Бельфегор
-[delay speed=100]・・・[resetdelay][p]
+[delay speed=100]...[resetdelay][p]
 
 ""
 Line: 70
@@ -26094,7 +26094,7 @@ File: gekizyou_END31.ks
 YA:
 ""
 #Бельфегор
-[delay speed=100]・・・[resetdelay][p]
+[delay speed=100]...[resetdelay][p]
 
 ""
 Line: 91
@@ -26105,7 +26105,7 @@ File: gekizyou_END31.ks
 YA:
 ""
 #Бельфегор
-Может, ты у нас [delay speed=100]・・・[resetdelay][r][ruby text="новая"]новый[ruby text=""] вид терапевта?[p]
+Может, ты у нас [delay speed=100]...[resetdelay][r][ruby text="новая"]новый[ruby text=""] вид терапевта?[p]
 
 ""
 Line: 96
