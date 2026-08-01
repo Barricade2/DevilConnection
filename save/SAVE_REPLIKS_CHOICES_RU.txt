@@ -1,185 +1,185 @@
-[choice2 text1="Потому что хотел друга" target1="*a" text2="Потому что было одиноко" target2="*a" y="500"], Line: 256, File: Chapter1.ks
-[choice2 text1="Сладко-кислый малиновый пирог" target1="*pie" text2="Рамен с двойной порцией чеснока" target2="*ramen" y="500"], Line: 437, File: Chapter2.ks
-[choice2 text1="Сладко-кислый малиновый пирог" target1="*pie" text2="Рамен с двойной порцией чеснока" target2="*ramen" y="500"], Line: 464, File: Chapter2.ks
+[choice2 text1="Потому что хотел друга" target1="*a" text2="Потому что было одиноко" target2="*a" y="500"], Line: 256, File: Chapter1.ks
+[choice2 text1="Сладко-кислый малиновый пирог" target1="*pie" text2="Рамен с двойной порцией чеснока" target2="*ramen" y="500"], Line: 437, File: Chapter2.ks
+[choice2 text1="Сладко-кислый малиновый пирог" target1="*pie" text2="Рамен с двойной порцией чеснока" target2="*ramen" y="500"], Line: 464, File: Chapter2.ks
 [choice2 text1="Кивнуть" target1="*su" text2="…" target2="*shi" y="500"], Line: 205, File: Chapter3.ks
-[choice2 text1="Назвать истинное имя" target1="*name" text2="Остановить" target2="*check"], Line: 85, File: Chapter4.ks
-[choice2 text1="Станем друзьями" target1="*partner" text2="Давай поженимся" target2="*wedding"], Line: 395, File: Chapter4.ks
-[choice2 text1="Магия поглаживания рогов" target1="tuno" text2="Магия щелбана" target2="*deko"], Line: 95, File: Chapter4_2kuitomeru.ks
-[choice2 text1="Магия щекотки" target1="kusu" text2="Магия поглаживания" target2="*nade"], Line: 496, File: Chapter4_2kuitomeru.ks
-[choice2 text1="Малиновый пирог" target1="pie" text2="Рамен с двойной порцией чеснока" target2="*ra"], Line: 945, File: Chapter4_2kuitomeru.ks
-[choice2 text1="Выйти к двери" target1="*deru" text2="Не выходить к двери" target2="*denai" ], Line: 593, File: Chapter4_BBB.ks
-[choice2 text1="Поднять" target1="*suku" text2="Оставить как есть" target2="*so" ], Line: 89, File: Chapter4_koukai.ks
+[choice2 text1="Назвать истинное имя" target1="*name" text2="Остановить" target2="*check"], Line: 85, File: Chapter4.ks
+[choice2 text1="Станем друзьями" target1="*partner" text2="Давай поженимся" target2="*wedding"], Line: 395, File: Chapter4.ks
+[choice2 text1="Магия поглаживания рогов" target1="tuno" text2="Магия щелбана" target2="*deko"], Line: 95, File: Chapter4_2kuitomeru.ks
+[choice2 text1="Магия щекотки" target1="kusu" text2="Магия поглаживания" target2="*nade"], Line: 496, File: Chapter4_2kuitomeru.ks
+[choice2 text1="Малиновый пирог" target1="pie" text2="Рамен с двойной порцией чеснока" target2="*ra"], Line: 945, File: Chapter4_2kuitomeru.ks
+[choice2 text1="Выйти к двери" target1="*deru" text2="Не выходить к двери" target2="*denai" ], Line: 593, File: Chapter4_BBB.ks
+[choice2 text1="Поднять" target1="*suku" text2="Оставить как есть" target2="*so" ], Line: 89, File: Chapter4_koukai.ks
 [choice2 text1="Остановить" target1="*tome" text2="Наблюдать" target2="*mima"], Line: 338, File: Devil_amoamo.ks
-[choice2 text1="Остатки в холодильнике" target1="*noko" text2="Фиш-энд-чипс" target2="*take"], Line: 397, File: Devil_BBB.ks
-[choice2 text1="Дай лапу" target1="*wan" text2="Домик" target2="*ha"], Line: 164, File: Devil_debirun.ks
-[choice2 text1="Магия щекотки" target1="*ku" text2="Магия поглаживания рогов" target2="*tu"], Line: 355, File: Devil_debirun.ks
-[choice2 text1="Магия щелбана" target1="*deko" text2="Магия поглаживания" target2="*nade"], Line: 999, File: Devil_debirun.ks
-[choice2 text1="Алкогольная магия" target1="*aru" text2="Магия массажа" target2="*ma"], Line: 520, File: Devil_DRED.ks
-[choice2 text1="Зажигательная магия" target1="*si" text2="Секси магия" target2="*bu"], Line: 526, File: Devil_Hardester.ks
+[choice2 text1="Остатки в холодильнике" target1="*noko" text2="Фиш-энд-чипс" target2="*take"], Line: 397, File: Devil_BBB.ks
+[choice2 text1="Дай лапу" target1="*wan" text2="Домик" target2="*ha"], Line: 164, File: Devil_debirun.ks
+[choice2 text1="Магия щекотки" target1="*ku" text2="Магия поглаживания рогов" target2="*tu"], Line: 355, File: Devil_debirun.ks
+[choice2 text1="Магия щелбана" target1="*deko" text2="Магия поглаживания" target2="*nade"], Line: 999, File: Devil_debirun.ks
+[choice2 text1="Алкогольная магия" target1="*aru" text2="Магия массажа" target2="*ma"], Line: 520, File: Devil_DRED.ks
+[choice2 text1="Зажигательная магия" target1="*si" text2="Секси магия" target2="*bu"], Line: 526, File: Devil_Hardester.ks
 [choice2 text1="/Сюда!\" target1="*ue" text2="\\Сюда!/" target2="*shita"], Line: 95, File: Devil_maneko.ks
-[choice2 text1="Хвалить" target1="*home" text2="Магия поглаживания" target2="*hure"], Line: 473, File: Devil_maneko.ks
-[choice2 text1="Магия оберегающей ленты" target1="*oma" text2="Направить зеркало" target2="*kaga"], Line: 182, File: Devil_nazar.ks
-[choice2 text1="Магия оберегающей ленты" target1="*oma" text2="???" graphic2="disabled" disabled2="true"], Line: 186, File: Devil_nazar.ks
-[choice2 text1="Сотрудничать" color1="0x989898" graphic1="disabled" disabled1="true" text2="Не сотрудничать" target2="*no"], Line: 155, File: kill_Alice.ks
-[choice2 text1="Синее лекарство" target1="*ao" text2="Красное лекарство" target2="*aka" y="500"], Line: 226, File: kill_Alice.ks
-[choice2 text1="Огромный суппозиторий" target1="*deka" text2="Бугристый суппозиторий" target2="*ibo" y=500], Line: 580, File: kill_Alice.ks
-[choice2 text1="Магия окаменения" target1="*seki" text2="Магия плюшевой игрушки" target2="*nui"], Line: 891, File: kill_Alice.ks
-[choice2 text1="Отдать как есть"  graphic1="disabled" color1="0x989898" disabled1="true"  text2="Вернуть" target2="*kaesu" y="500"], Line: 1063, File: kill_Alice.ks
-[choice2 text1="Магия угроз" target1="pu" text2="Магия похлопываний" graphic2="disabled" color2="0x989898" disabled2="true" ], Line: 407, File: kill_amoamo.ks
-[choice2 text1="Отдать рис с кетчупом" target1="*kecya" text2="Отдать рис с уксусом" target2="*sume"], Line: 130, File: kill_emeroad.ks
-[choice2 text1="Отдать яйцо" target1="*tama" text2="Отдать нори" target2="*nori" y=500], Line: 300, File: kill_emeroad.ks
-[choice2 text1="Магия фокусов" target1="*te" text2="Магия горничной" target2="*me"], Line: 734, File: kill_emeroad.ks
-[choice2 text1="Трогать хвост" target1="*o" text2="Погладить по голове" target2="*atama"], Line: 172, File: kill_kohaku.ks
-[choice2 text1="Овощная магия" target1="*yasai" text2="Магия сахарной ваты" target2="*wata"], Line: 544, File: kill_kohaku.ks
-[choice2 text1="Простой лист" target1="*si" text2="Необычный лист" target2="*ki"], Line: 854, File: kill_kohaku.ks
-[choice2 text1="Потому что уроки скучные" target1="*tuma" text2="Потому что не с кем поговорить" target2="*inai"], Line: 121, File: kill_marusu.ks
-[choice2 text1="Водяная магия" target1="*mizu" text2="Магия щекотки" target2="*kusu"], Line: 462, File: kill_marusu.ks
+[choice2 text1="Хвалить" target1="*home" text2="Магия поглаживания" target2="*hure"], Line: 473, File: Devil_maneko.ks
+[choice2 text1="Магия оберегающей ленты" target1="*oma" text2="Направить зеркало" target2="*kaga"], Line: 182, File: Devil_nazar.ks
+[choice2 text1="Магия оберегающей ленты" target1="*oma" text2="???" graphic2="disabled" disabled2="true"], Line: 186, File: Devil_nazar.ks
+[choice2 text1="Сотрудничать" color1="0x989898" graphic1="disabled" disabled1="true" text2="Не сотрудничать" target2="*no"], Line: 155, File: kill_Alice.ks
+[choice2 text1="Синее лекарство" target1="*ao" text2="Красное лекарство" target2="*aka" y="500"], Line: 226, File: kill_Alice.ks
+[choice2 text1="Огромный суппозиторий" target1="*deka" text2="Бугристый суппозиторий" target2="*ibo" y=500], Line: 580, File: kill_Alice.ks
+[choice2 text1="Магия окаменения" target1="*seki" text2="Магия плюшевой игрушки" target2="*nui"], Line: 891, File: kill_Alice.ks
+[choice2 text1="Отдать как есть"  graphic1="disabled" color1="0x989898" disabled1="true"  text2="Вернуть" target2="*kaesu" y="500"], Line: 1063, File: kill_Alice.ks
+[choice2 text1="Магия угроз" target1="pu" text2="Магия похлопываний" graphic2="disabled" color2="0x989898" disabled2="true" ], Line: 407, File: kill_amoamo.ks
+[choice2 text1="Отдать рис с кетчупом" target1="*kecya" text2="Отдать рис с уксусом" target2="*sume"], Line: 130, File: kill_emeroad.ks
+[choice2 text1="Отдать яйцо" target1="*tama" text2="Отдать нори" target2="*nori" y=500], Line: 300, File: kill_emeroad.ks
+[choice2 text1="Магия фокусов" target1="*te" text2="Магия горничной" target2="*me"], Line: 734, File: kill_emeroad.ks
+[choice2 text1="Трогать хвост" target1="*o" text2="Погладить по голове" target2="*atama"], Line: 172, File: kill_kohaku.ks
+[choice2 text1="Овощная магия" target1="*yasai" text2="Магия сахарной ваты" target2="*wata"], Line: 544, File: kill_kohaku.ks
+[choice2 text1="Простой лист" target1="*si" text2="Необычный лист" target2="*ki"], Line: 854, File: kill_kohaku.ks
+[choice2 text1="Потому что уроки скучные" target1="*tuma" text2="Потому что не с кем поговорить" target2="*inai"], Line: 121, File: kill_marusu.ks
+[choice2 text1="Водяная магия" target1="*mizu" text2="Магия щекотки" target2="*kusu"], Line: 462, File: kill_marusu.ks
 [choice2 text1="Кивнуть"  graphic1="disabled" color1="0x989898" disabled1="true"   text2="Отказать" target2="*no" y="500"], Line: 770, File: kill_marusu.ks
-[choice2 text1="Стать кошкой" target1="*ne" text2="Микстура Онъянко" target2="*o" y=500], Line: 117, File: kill_meteor.ks
+[choice2 text1="Стать кошкой" target1="*ne" text2="Микстура Онъянко" target2="*o" y=500], Line: 117, File: kill_meteor.ks
 [choice2 text1="Кивнуть" graphic1="disabled" color1="0x989898" disabled1="true"  text2="…" target2="*no" y=500], Line: 419, File: kill_meteor.ks
-[choice2 text1="Магия копирования" target1="*de" text2="Огромная магия" target2="*de"], Line: 718, File: kill_meteor.ks
-[choice2 text1="Показать магический глаз" target1="zya" text2="Магия разрезания" target2="*kiri"], Line: 299, File: kill_muumuu.ks
-[choice2 text1="Магия драгоценностей" target1="*hou" text2="Похвалить шарф" target2="*mahu"], Line: 496, File: kill_muumuu.ks
+[choice2 text1="Магия копирования" target1="*de" text2="Огромная магия" target2="*de"], Line: 718, File: kill_meteor.ks
+[choice2 text1="Показать магический глаз" target1="zya" text2="Магия разрезания" target2="*kiri"], Line: 299, File: kill_muumuu.ks
+[choice2 text1="Магия драгоценностей" target1="*hou" text2="Похвалить шарф" target2="*mahu"], Line: 496, File: kill_muumuu.ks
 [choice2 text1="Купить" target1="*kau" text2="Сопротивляться" target2="*sibu"], Line: 782, File: kill_muumuu.ks
-[choice2 text1="Убежать назад" target1="*ushi" text2="Поставить барьер" target2="*bari"], Line: 108, File: kill_nezeru.ks
-[choice2 text1="О магическом глазе" target1="*ma" text2="О демоне" target2="*na"], Line: 509, File: kill_nezeru.ks
+[choice2 text1="Убежать назад" target1="*ushi" text2="Поставить барьер" target2="*bari"], Line: 108, File: kill_nezeru.ks
+[choice2 text1="О магическом глазе" target1="*ma" text2="О демоне" target2="*na"], Line: 509, File: kill_nezeru.ks
 [choice2 text1="Кивнуть" target1="*yes" text2="…"  graphic2="disabled" color2="0x989898" disabled2="true"  y=500], Line: 651, File: kill_nezeru.ks
-[choice2 text1="Настоящее имя" graphic1="disabled" color1="0x989898" disabled1="true"  text2="Настоящее чувство" target2="*ki"], Line: 471, File: kill_panpu.ks
-[choice2 text1="Люблю-люблю гипноз" target1="*suki" text2="Обнимаю-обнимаю гипноз" target2="*gyu"], Line: 657, File: kill_panpu.ks
-[choice2 text1="Погладить рога" target1="*tuno" text2="Ущипнуть за уши" target2="*mimi"], Line: 1012, File: kill_panpu.ks
+[choice2 text1="Настоящее имя" graphic1="disabled" color1="0x989898" disabled1="true"  text2="Настоящее чувство" target2="*ki"], Line: 471, File: kill_panpu.ks
+[choice2 text1="Люблю-люблю гипноз" target1="*suki" text2="Обнимаю-обнимаю гипноз" target2="*gyu"], Line: 657, File: kill_panpu.ks
+[choice2 text1="Погладить рога" target1="*tuno" text2="Ущипнуть за уши" target2="*mimi"], Line: 1012, File: kill_panpu.ks
 [choice2 text1="Кивнуть" target1="*yes" text2="…"  graphic2="disabled" color2="0x989898" disabled2="true"  y=500], Line: 496, File: kill_Peter.ks
 [choice2 text1="Кивнуть" graphic1="disabled" color1="0x989898" disabled1="true"  text2="…" target2="*yes" y=500], Line: 565, File: kill_Peter.ks
-[choice2 text1="Бельфегор" graphic1="disabled" color1="0x989898" disabled1="true" text2="Запретная магия" target2="*kinki" color2="0xff0000" graphic2="black"], Line: 666, File: kill_Peter.ks
-[choice2 text1="Назвать истинное имя" graphic1="disabled" disabled1="true" text2="&tf.text2" target2="*kinki2" graphic2="kinki" color2="red" color_hover2="black"], Line: 771, File: kill_Peter.ks
-[choice2 text1="Выпросить автограф" target1="*sa" text2="Магия горячего ветра" target2="*ne"], Line: 297, File: kill_saphir.ks
-[choice2 text1="Восхвалить красоту" target1="*utu" text2="Забросать вещами" target2="*mono"], Line: 687, File: kill_saphir.ks
+[choice2 text1="Бельфегор" graphic1="disabled" color1="0x989898" disabled1="true" text2="Запретная магия" target2="*kinki" color2="0xff0000" graphic2="black"], Line: 666, File: kill_Peter.ks
+[choice2 text1="Назвать истинное имя" graphic1="disabled" disabled1="true" text2="&tf.text2" target2="*kinki2" graphic2="kinki" color2="red" color_hover2="black"], Line: 771, File: kill_Peter.ks
+[choice2 text1="Выпросить автограф" target1="*sa" text2="Магия горячего ветра" target2="*ne"], Line: 297, File: kill_saphir.ks
+[choice2 text1="Восхвалить красоту" target1="*utu" text2="Забросать вещами" target2="*mono"], Line: 687, File: kill_saphir.ks
 [choice2 text1="Зааа~ко♥" target1="*za" text2="Нарцисс♥" target2="*na"], Line: 934, File: kill_saphir.ks
 [choice2 text1="Кивнуть" target1="yes" text2="…" graphic2="disabled" color2="0x989898" disabled2="true"  y="500"], Line: 1393, File: kill_saphir.ks
-[choice2 text1="Применить магию паралича" target1="*mahi" text2="Применить огненную магию" target2="*honoo"], Line: 112, File: kill_ting.ks
-[choice2 text1="О классном руководителе магической школы" target1="*mahou" text2="О демоне" target2="*akuma"], Line: 421, File: kill_ting.ks
-[choice2 text1="Показать табель успеваемости" target1="*seiseki" text2="Поговорить об изученной фитотерапии" target2="*yakusou"], Line: 612, File: kill_ting.ks
+[choice2 text1="Применить магию паралича" target1="*mahi" text2="Применить огненную магию" target2="*honoo"], Line: 112, File: kill_ting.ks
+[choice2 text1="О классном руководителе магической школы" target1="*mahou" text2="О демоне" target2="*akuma"], Line: 421, File: kill_ting.ks
+[choice2 text1="Показать табель успеваемости" target1="*seiseki" text2="Поговорить об изученной фитотерапии" target2="*yakusou"], Line: 612, File: kill_ting.ks
 [choice2 text1="Кивнуть" target1="yes" text2="…" target2="*no" y="500"], Line: 880, File: kill_ting.ks
-[choice2 text1="Поговорить" target1="*oha" text2="Получить совет" target2="*zyo" y="500"], Line: 57, File: kupya.ks
+[choice2 text1="Поговорить" target1="*oha" text2="Получить совет" target2="*zyo" y="500"], Line: 57, File: kupya.ks
 [choice2 text1="Поговорить" target1="*oha" text2="???" disabled2="true" graphic2="disabled" y="500"], Line: 61, File: kupya.ks
 [choice2 text1="Кивнуть" target1="*1" text2="…" target2="*2" y="500"], Line: 199, File: kupya.ks
 [choice2 text1="Кивнуть" target1="*yes" text2="…" target2="*no" y="500"], Line: 127, File: loop_Chapter1.ks
-[choice2 text1="Сотрудничать" target1="*suru" text2="Не сотрудничать" target2="*shinai" y="500"], Line: 192, File: loop_Chapter1.ks
+[choice2 text1="Сотрудничать" target1="*suru" text2="Не сотрудничать" target2="*shinai" y="500"], Line: 192, File: loop_Chapter1.ks
 [choice2 text1="Кивнуть" target1="*suru_loop" text2="…" target2="*shinai_loop" y="500"], Line: 1162, File: loop_Chapter1.ks
 [choice2 text1="Кивнуть" target1="*tugi" text2="…" target2="*shinai_loop" y="500"], Line: 1279, File: loop_Chapter1.ks
-[choice2 text1="Говорить" target1="*hanasu" text2="Не говорить" target2="*hanasa" y="500"], Line: 1610, File: loop_Chapter1.ks
-[choice2 text1="Хочу друга" target1="*a" text2="Одиноко" target2="*a" y="500"], Line: 1822, File: loop_Chapter1.ks
+[choice2 text1="Говорить" target1="*hanasu" text2="Не говорить" target2="*hanasa" y="500"], Line: 1610, File: loop_Chapter1.ks
+[choice2 text1="Хочу друга" target1="*a" text2="Одиноко" target2="*a" y="500"], Line: 1822, File: loop_Chapter1.ks
 [choice2 text1="Помочь" target1="*oko" text2="Поднять" target2="*oko" ], Line: 141, File: loop_Chapter3.ks
 [choice2 text1="Помочь" target1="*oko2" text2="Поднять" target2="*oko2" ], Line: 656, File: loop_Chapter3.ks
-[choice2 text1="Сделать партнером" target1="*to" text2="Сделать другом" target2="*to" y="500"], Line: 1202, File: loop_Chapter3.ks
-[choice2 text1="Протянуть руку" target1="*te" text2="Погладить по голове" target2="*na" ], Line: 656, File: loop_Chapter4.ks
+[choice2 text1="Сделать партнером" target1="*to" text2="Сделать другом" target2="*to" y="500"], Line: 1202, File: loop_Chapter3.ks
+[choice2 text1="Протянуть руку" target1="*te" text2="Погладить по голове" target2="*na" ], Line: 656, File: loop_Chapter4.ks
 [choice2 text1="Кивнуть" target1="*u" text2="…" graphic2="disabled" color2="0x989898" disabled2="true"  y="500"], Line: 49, File: mp_kill.ks
 [choice2 text1="Прыжок" target1="**jump" text2="Присесть" graphic2="disabled" disabled2="true"], Line: 13, File: omake_gauru.ks
 [choice2 text1="Кивнуть" target1="*yes" text2="…" target2="*no"], Line: 86, File: omake_yume_kupya.ks
 [choice2 text1="Кивнуть" target1="*yes" text2="…" target2="*no" y=500], Line: 16, File: pain_skip.ks
-[choice2 text1="Магия копирования" target1="*hukusei" text2="Магия гигантизма" target2="*kyodai"], Line: 20, File: PV.ks
-[choice2 text1="Магия дробления" target1="*hunsai" text2="Огненная магия" target2="*honoo"], Line: 127, File: PV.ks
-[choice2 text1="Прикрепить ангельские крылья" target1="*tenshi" text2="Прикрепить дьявольские крылья" target2="*akuma"], Line: 372, File: PV.ks
+[choice2 text1="Магия копирования" target1="*hukusei" text2="Магия гигантизма" target2="*kyodai"], Line: 20, File: PV.ks
+[choice2 text1="Магия дробления" target1="*hunsai" text2="Огненная магия" target2="*honoo"], Line: 127, File: PV.ks
+[choice2 text1="Прикрепить ангельские крылья" target1="*tenshi" text2="Прикрепить дьявольские крылья" target2="*akuma"], Line: 372, File: PV.ks
 [choice2 text1="Кивнуть" target1="*yes" text2="…" target2="*no" y="500"], Line: 603, File: PV.ks
-[choice2 text1="Сотрудничать" target1="*yes" text2="Не сотрудничать" target2="*no"], Line: 164, File: scenario_Alice.ks
-[choice2 text1="Синее лекарство" target1="*ao" text2="Красное лекарство" target2="*aka" y="500"], Line: 298, File: scenario_Alice.ks
-[choice2 text1="Огромный суппозиторий" target1="*deka" text2="Бугристый суппозиторий" target2="*ibo" y=500], Line: 652, File: scenario_Alice.ks
-[choice2 text1="Магия окаменения" target1="*seki" text2="Магия плюшевой игрушки" target2="*nui"], Line: 963, File: scenario_Alice.ks
-[choice2 text1="Вернуть" target1="*kaesu" text2="Отдать как есть" target2="*watasu" y="500"], Line: 1137, File: scenario_Alice.ks
-[choice2 text1="Магия барьера" target1="ba" text2="Магия затычек для ушей" target2="*mi"], Line: 200, File: scenario_Almaz.ks
-[choice2 text1="Магия тряски" target1="*hu" text2="Передать эротическую книгу" target2="*ero"], Line: 664, File: scenario_Almaz.ks
-[choice2 text1="Магия популярности" target1="*mote" text2="Магия моти" target2="*mochi"], Line: 1014, File: scenario_Almaz.ks
-[choice2 text1="Делать пуни-пуни" target1="pu" text2="Хлопать" target2="*pe"], Line: 452, File: scenario_amoamo.ks
-[choice2 text1="Протянуть руку" target1="te" text2="Отказаться" target2="*kyo"], Line: 1002, File: scenario_amoamo.ks
+[choice2 text1="Сотрудничать" target1="*yes" text2="Не сотрудничать" target2="*no"], Line: 164, File: scenario_Alice.ks
+[choice2 text1="Синее лекарство" target1="*ao" text2="Красное лекарство" target2="*aka" y="500"], Line: 298, File: scenario_Alice.ks
+[choice2 text1="Огромный суппозиторий" target1="*deka" text2="Бугристый суппозиторий" target2="*ibo" y=500], Line: 652, File: scenario_Alice.ks
+[choice2 text1="Магия окаменения" target1="*seki" text2="Магия плюшевой игрушки" target2="*nui"], Line: 963, File: scenario_Alice.ks
+[choice2 text1="Вернуть" target1="*kaesu" text2="Отдать как есть" target2="*watasu" y="500"], Line: 1137, File: scenario_Alice.ks
+[choice2 text1="Магия барьера" target1="ba" text2="Магия затычек для ушей" target2="*mi"], Line: 200, File: scenario_Almaz.ks
+[choice2 text1="Магия тряски" target1="*hu" text2="Передать эротическую книгу" target2="*ero"], Line: 664, File: scenario_Almaz.ks
+[choice2 text1="Магия популярности" target1="*mote" text2="Магия моти" target2="*mochi"], Line: 1014, File: scenario_Almaz.ks
+[choice2 text1="Делать пуни-пуни" target1="pu" text2="Хлопать" target2="*pe"], Line: 452, File: scenario_amoamo.ks
+[choice2 text1="Протянуть руку" target1="te" text2="Отказаться" target2="*kyo"], Line: 1002, File: scenario_amoamo.ks
 [choice2 text1="Кивнуть" target1="aru" text2="…" target2="*nai" y=500], Line: 1204, File: scenario_amoamo.ks
-[choice2 text1="Магия тряски" target1="*meido" text2="Секси магия" target2="*usa"], Line: 112, File: scenario_aren.ks
-[choice2 text1="Магия поглаживания" target1="*nade" text2="Хвалить" target2="*home"], Line: 437, File: scenario_aren.ks
-[choice2 text1="Магия цветов" target1="*hana" text2="Магия прозрачности" target2="*huku"], Line: 716, File: scenario_aren.ks
-[choice2 text1="Магия харисена" target1="*ha" text2="Магия признания" target2="*ho"], Line: 146, File: scenario_chieshika.ks
-[choice2 text1="Магия вытягивания" target1="*hi" text2="Магия копирования" target2="*co"], Line: 801, File: scenario_chieshika.ks
-[choice2 text1="Волосы на лобке" target1="*oma" text2="Волосы на хвосте" target2="*shi"], Line: 1012, File: scenario_chieshika.ks
-[choice2 text1="Магия слайма" target1="*sura" text2="Магия прозрачности" target2="*fuku"], Line: 463, File: scenario_cony.ks
-[choice2 text1="Магия падения" target1="*ten" text2="Магия связывания" target2="*kou"], Line: 738, File: scenario_cony.ks
-[choice2 text1="Помочь" target1="te" text2="Забрать камеру" target2="*kame"], Line: 1020, File: scenario_cony.ks
-[choice2 text1="Отдать рис с кетчупом" target1="*kecya" text2="Отдать рис с уксусом" target2="*sume"], Line: 146, File: scenario_emeroad.ks
-[choice2 text1="Отдать яйцо" target1="*tama" text2="Отдать нори" target2="*nori" y=500], Line: 323, File: scenario_emeroad.ks
-[choice2 text1="Магия фокусов" target1="*te" text2="Магия горничной" target2="*me"], Line: 938, File: scenario_emeroad.ks
-[choice2 text1="Магия лианы" target1="*syo" text2="Магия моку-моку" target2="*kemu"], Line: 154, File: scenario_fuga.ks
-[choice2 text1="Магия онигири" target1="*oni" text2="Магия купальника" target2="*mizu"], Line: 427, File: scenario_fuga.ks
-[choice2 text1="Увернуться вправо" target1="*ransuu" text2="Увернуться влево" target2="*ransuu"], Line: 739, File: scenario_fuga.ks
-[choice2 text1="Нажать на кнопку на шее" target1="*kubi" text2="Дать магическую силу" target2="*mp_" cm2="false" graphic2="mp"], Line: 92, File: scenario_Gaku.ks
-[choice2 text1="Правая рука #Гаку" target1="*right" text2="Левая рука #Гаку" target2="*left"], Line: 594, File: scenario_Gaku.ks
+[choice2 text1="Магия тряски" target1="*meido" text2="Секси магия" target2="*usa"], Line: 112, File: scenario_aren.ks
+[choice2 text1="Магия поглаживания" target1="*nade" text2="Хвалить" target2="*home"], Line: 437, File: scenario_aren.ks
+[choice2 text1="Магия цветов" target1="*hana" text2="Магия прозрачности" target2="*huku"], Line: 716, File: scenario_aren.ks
+[choice2 text1="Магия харисена" target1="*ha" text2="Магия признания" target2="*ho"], Line: 146, File: scenario_chieshika.ks
+[choice2 text1="Магия вытягивания" target1="*hi" text2="Магия копирования" target2="*co"], Line: 801, File: scenario_chieshika.ks
+[choice2 text1="Волосы на лобке" target1="*oma" text2="Волосы на хвосте" target2="*shi"], Line: 1012, File: scenario_chieshika.ks
+[choice2 text1="Магия слайма" target1="*sura" text2="Магия прозрачности" target2="*fuku"], Line: 463, File: scenario_cony.ks
+[choice2 text1="Магия падения" target1="*ten" text2="Магия связывания" target2="*kou"], Line: 738, File: scenario_cony.ks
+[choice2 text1="Помочь" target1="te" text2="Забрать камеру" target2="*kame"], Line: 1020, File: scenario_cony.ks
+[choice2 text1="Отдать рис с кетчупом" target1="*kecya" text2="Отдать рис с уксусом" target2="*sume"], Line: 146, File: scenario_emeroad.ks
+[choice2 text1="Отдать яйцо" target1="*tama" text2="Отдать нори" target2="*nori" y=500], Line: 323, File: scenario_emeroad.ks
+[choice2 text1="Магия фокусов" target1="*te" text2="Магия горничной" target2="*me"], Line: 938, File: scenario_emeroad.ks
+[choice2 text1="Магия лианы" target1="*syo" text2="Магия моку-моку" target2="*kemu"], Line: 154, File: scenario_fuga.ks
+[choice2 text1="Магия онигири" target1="*oni" text2="Магия купальника" target2="*mizu"], Line: 427, File: scenario_fuga.ks
+[choice2 text1="Увернуться вправо" target1="*ransuu" text2="Увернуться влево" target2="*ransuu"], Line: 739, File: scenario_fuga.ks
+[choice2 text1="Нажать на кнопку на шее" target1="*kubi" text2="Дать магическую силу" target2="*mp_" cm2="false" graphic2="mp"], Line: 92, File: scenario_Gaku.ks
+[choice2 text1="Правая рука #Гаку" target1="*right" text2="Левая рука #Гаку" target2="*left"], Line: 594, File: scenario_Gaku.ks
 [choice2 text1="[Перегрев]" target1="*Overheat" text2="[Сон]" target2="*Sleep" face="HeadUpDaisy"], Line: 1051, File: scenario_Gaku.ks
-[choice2 text1="Угостить соком" target1="*ju" text2="Магия барьера" target2="*bari"], Line: 1314, File: scenario_Gaku.ks
+[choice2 text1="Угостить соком" target1="*ju" text2="Магия барьера" target2="*bari"], Line: 1314, File: scenario_Gaku.ks
 [choice2 text1="Кивнуть" target1="*yes" text2="…" target2="*no" y=500], Line: 379, File: scenario_gauru.ks
 [choice2 text1="Прыжок" target1="*jump" text2="Присесть" target2="*sya"], Line: 823, File: scenario_gauru.ks
-[choice2 text1="Магия связывания" target1="*ko" text2="Магия травмы" graphic2="black" target2="*to"], Line: 1650, File: scenario_gauru.ks
-[choice2 text1="Магия связывания" target1="*ko" text2="???" graphic2="black" disabled2="true"], Line: 1654, File: scenario_gauru.ks
-[choice2 text1="Сорвать одежду" target1="*fuku" text2="Магия горячего ветра" target2="*ne"], Line: 103, File: scenario_ject.ks
-[choice2 text1="Спасти" target1="*ru" text2="Не спасать" target2="*nai"], Line: 453, File: scenario_ject.ks
-[choice2 text1="Связать" target1="kousoku" text2="Магия щекотки" target2="*kusu"], Line: 694, File: scenario_ject.ks
-[choice2 text1="Магия барьера" target1="*ga" text2="Использовать автограф как щит" target2="*sa"], Line: 189, File: scenario_jewelrypink.ks
-[choice2 text1="Магия барьера" target1="*ga" text2="???" graphic2="disabled" disabled2="true"], Line: 193, File: scenario_jewelrypink.ks
-[choice2 text1="Секси магия" target1="*bani" text2="Магия тряски" target2="*mei"], Line: 508, File: scenario_jewelrypink.ks
+[choice2 text1="Магия связывания" target1="*ko" text2="Магия травмы" graphic2="black" target2="*to"], Line: 1650, File: scenario_gauru.ks
+[choice2 text1="Магия связывания" target1="*ko" text2="???" graphic2="black" disabled2="true"], Line: 1654, File: scenario_gauru.ks
+[choice2 text1="Сорвать одежду" target1="*fuku" text2="Магия горячего ветра" target2="*ne"], Line: 103, File: scenario_ject.ks
+[choice2 text1="Спасти" target1="*ru" text2="Не спасать" target2="*nai"], Line: 453, File: scenario_ject.ks
+[choice2 text1="Связать" target1="kousoku" text2="Магия щекотки" target2="*kusu"], Line: 694, File: scenario_ject.ks
+[choice2 text1="Магия барьера" target1="*ga" text2="Использовать автограф как щит" target2="*sa"], Line: 189, File: scenario_jewelrypink.ks
+[choice2 text1="Магия барьера" target1="*ga" text2="???" graphic2="disabled" disabled2="true"], Line: 193, File: scenario_jewelrypink.ks
+[choice2 text1="Секси магия" target1="*bani" text2="Магия тряски" target2="*mei"], Line: 508, File: scenario_jewelrypink.ks
 [choice2 text1="Кивнуть" target1="*yes" text2="…" target2="*no" y=500], Line: 1003, File: scenario_jewelrypink.ks
 [choice2 text1="Кивнуть" target1="*yes2" text2="…" target2="*no2"], Line: 1564, File: scenario_jewelrypink.ks
-[choice2 text1="Трогать хвост" target1="*o" text2="Погладить по голове" target2="*atama"], Line: 172, File: scenario_kohaku.ks
-[choice2 text1="Овощная магия" target1="*yasai" text2="Магия сахарной ваты" target2="*wata"], Line: 544, File: scenario_kohaku.ks
-[choice2 text1="Простой лист" target1="*si" text2="Необычный лист" target2="*ki"], Line: 854, File: scenario_kohaku.ks
-[choice2 text1="Магия угроз" target1="*odo" text2="Магия плюшевой игрушки" target2="*nui"], Line: 103, File: scenario_Lai.ks
-[choice2 text1="Магия тряски" target1="*huri" text2="Магия увеличения силы" target2="*up" graphic2="mp" cm2=false], Line: 324, File: scenario_Lai.ks
-[choice2 text1="Магия хлыста" target1="mu" text2="Магия барьера" target2="*ba"], Line: 952, File: scenario_Lai.ks
-[choice2 text1="Стать фамильяром" target1="*yes" text2="Отказаться" target2="*no" y=500], Line: 343, File: scenario_Lamia.ks
-[choice2 text1="Магия поджога" target1="*bunki" text2="Магия травмы" target2="*bunki2" y=500], Line: 832, File: scenario_Lamia.ks
+[choice2 text1="Трогать хвост" target1="*o" text2="Погладить по голове" target2="*atama"], Line: 172, File: scenario_kohaku.ks
+[choice2 text1="Овощная магия" target1="*yasai" text2="Магия сахарной ваты" target2="*wata"], Line: 544, File: scenario_kohaku.ks
+[choice2 text1="Простой лист" target1="*si" text2="Необычный лист" target2="*ki"], Line: 854, File: scenario_kohaku.ks
+[choice2 text1="Магия угроз" target1="*odo" text2="Магия плюшевой игрушки" target2="*nui"], Line: 103, File: scenario_Lai.ks
+[choice2 text1="Магия тряски" target1="*huri" text2="Магия увеличения силы" target2="*up" graphic2="mp" cm2=false], Line: 324, File: scenario_Lai.ks
+[choice2 text1="Магия хлыста" target1="mu" text2="Магия барьера" target2="*ba"], Line: 952, File: scenario_Lai.ks
+[choice2 text1="Стать фамильяром" target1="*yes" text2="Отказаться" target2="*no" y=500], Line: 343, File: scenario_Lamia.ks
+[choice2 text1="Магия поджога" target1="*bunki" text2="Магия травмы" target2="*bunki2" y=500], Line: 832, File: scenario_Lamia.ks
 [choice2 text1="Передать" target1="wa" text2="Отказать" target2="*ko" y=500], Line: 151, File: scenario_lapis.ks
-[choice2 text1="Магия отталкивания" target1="hu" text2="Вести себя тихо" target2="*o"], Line: 387, File: scenario_lapis.ks
+[choice2 text1="Магия отталкивания" target1="hu" text2="Вести себя тихо" target2="*o"], Line: 387, File: scenario_lapis.ks
 [choice2 text1="Кивнуть" target1="una" text2="…" target2="*kubi" y=500], Line: 622, File: scenario_lapis.ks
-[choice2 text1="Демон" target1="*akuma" text2="Летучая мышь" target2="*kou"], Line: 580, File: scenario_Maki.ks
-[choice2 text1="О дальнейших действиях" target1="*ko" text2="О истинной цели" target2="*mo"], Line: 755, File: scenario_Maki.ks
-[choice2 text1="Потому что уроки скучные" target1="*tuma" text2="Потому что не с кем поговорить" target2="*inai"], Line: 124, File: scenario_marusu.ks
-[choice2 text1="Водяная магия" target1="*mizu" text2="Магия щекотки" target2="*kusu"], Line: 470, File: scenario_marusu.ks
+[choice2 text1="Демон" target1="*akuma" text2="Летучая мышь" target2="*kou"], Line: 580, File: scenario_Maki.ks
+[choice2 text1="О дальнейших действиях" target1="*ko" text2="О истинной цели" target2="*mo"], Line: 755, File: scenario_Maki.ks
+[choice2 text1="Потому что уроки скучные" target1="*tuma" text2="Потому что не с кем поговорить" target2="*inai"], Line: 124, File: scenario_marusu.ks
+[choice2 text1="Водяная магия" target1="*mizu" text2="Магия щекотки" target2="*kusu"], Line: 470, File: scenario_marusu.ks
 [choice2 text1="Кивнуть" target1="yes" text2="…" target2="*no" y="500"], Line: 808, File: scenario_marusu.ks
-[choice2 text1="Стать кошкой" target1="*ne" text2="Микстура Онъянко" target2="*o" y=500], Line: 117, File: scenario_meteor.ks
+[choice2 text1="Стать кошкой" target1="*ne" text2="Микстура Онъянко" target2="*o" y=500], Line: 117, File: scenario_meteor.ks
 [choice2 text1="Кивнуть" target1="*yes" text2="…" target2="*no" y=500], Line: 401, File: scenario_meteor.ks
-[choice2 text1="Магия копирования" target1="*co" text2="Огромная магия" target2="*de"], Line: 692, File: scenario_meteor.ks
+[choice2 text1="Магия копирования" target1="*co" text2="Огромная магия" target2="*de"], Line: 692, File: scenario_meteor.ks
 [choice2 text1="Люблю" target1="*suki" text2="Ненавижу" target2="*kirai" y=500], Line: 77, File: scenario_minty.ks
 [choice2 text1="Лизать" target1="*name" text2="Терпеть" target2="*kora"], Line: 591, File: scenario_minty.ks
-[choice2 text1="Ударить" target1="nagu" text2="Выпить антидот" target2="*doku"], Line: 739, File: scenario_minty.ks
-[choice2 text1="Показать злой глаз" target1="zya" text2="Магия разрезания" target2="*kiri"], Line: 334, File: scenario_muumuu.ks
-[choice2 text1="Магия драгоценностей" target1="*hou" text2="Похвалить шарф" target2="*mahu"], Line: 535, File: scenario_muumuu.ks
+[choice2 text1="Ударить" target1="nagu" text2="Выпить антидот" target2="*doku"], Line: 739, File: scenario_minty.ks
+[choice2 text1="Показать злой глаз" target1="zya" text2="Магия разрезания" target2="*kiri"], Line: 334, File: scenario_muumuu.ks
+[choice2 text1="Магия драгоценностей" target1="*hou" text2="Похвалить шарф" target2="*mahu"], Line: 535, File: scenario_muumuu.ks
 [choice2 text1="Купить" target1="*kau" text2="Сопротивляться" target2="*sibu"], Line: 816, File: scenario_muumuu.ks
 [choice2 text1="Кивнуть" target1="yes" text2="Взломать" target2="*ake" y=500], Line: 1336, File: scenario_muumuu.ks
-[choice2 text1="Убежать назад" target1="*ushi" text2="Поставить барьер" target2="*bari"], Line: 111, File: scenario_nezeru.ks
-[choice2 text1="О магическом глазе" target1="*ma" text2="Соблазнить" target2="*na"], Line: 641, File: scenario_nezeru.ks
+[choice2 text1="Убежать назад" target1="*ushi" text2="Поставить барьер" target2="*bari"], Line: 111, File: scenario_nezeru.ks
+[choice2 text1="О магическом глазе" target1="*ma" text2="Соблазнить" target2="*na"], Line: 641, File: scenario_nezeru.ks
 [choice2 text1="Кивнуть" target1="*yes" text2="…" target2="*no" y=500], Line: 973, File: scenario_nezeru.ks
-[choice2 text1="Магия копирования" target1="*hukusei" text2="Огромная магия" target2="*kyodai"], Line: 74, File: scenario_pain.ks
-[choice2 text1="Магия в пыль" target1="*hunsai" text2="Магия в угольки" target2="*honoo"], Line: 177, File: scenario_pain.ks
-[choice2 text1="Прикрепить ангельские крылья" target1="*tenshi" text2="Прикрепить дьявольские крылья" target2="*akuma"], Line: 452, File: scenario_pain.ks
+[choice2 text1="Магия копирования" target1="*hukusei" text2="Огромная магия" target2="*kyodai"], Line: 74, File: scenario_pain.ks
+[choice2 text1="Магия в пыль" target1="*hunsai" text2="Магия в угольки" target2="*honoo"], Line: 177, File: scenario_pain.ks
+[choice2 text1="Прикрепить ангельские крылья" target1="*tenshi" text2="Прикрепить дьявольские крылья" target2="*akuma"], Line: 452, File: scenario_pain.ks
 [choice2 text1="Кивнуть" target1="*yes" text2="…" target2="*no" y="500"], Line: 705, File: scenario_pain.ks
-[choice2 text1="Настоящее имя" target1="*na" text2="Настоящие чувства" target2="*ki"], Line: 473, File: scenario_panpu.ks
-[choice2 text1="Люблю, люблю гипноз" target1="*suki" text2="Обнимаю, обнимаю гипноз" target2="*gyu"], Line: 785, File: scenario_panpu.ks
-[choice2 text1="Погладить рога" target1="*tuno" text2="Ущипнуть за уши" target2="*mimi"], Line: 1241, File: scenario_panpu.ks
+[choice2 text1="Настоящее имя" target1="*na" text2="Настоящие чувства" target2="*ki"], Line: 473, File: scenario_panpu.ks
+[choice2 text1="Люблю, люблю гипноз" target1="*suki" text2="Обнимаю, обнимаю гипноз" target2="*gyu"], Line: 785, File: scenario_panpu.ks
+[choice2 text1="Погладить рога" target1="*tuno" text2="Ущипнуть за уши" target2="*mimi"], Line: 1241, File: scenario_panpu.ks
 [choice2 text1="Кивнуть" target1="*yes" text2="…" target2="*no" y=500], Line: 499, File: scenario_Peter.ks
-[choice2 text1="Магия фури-фури" target1="*1" text2="Магия заточения" target2="*2"], Line: 770, File: scenario_Peter.ks
-[choice2 text1="Вельфегор" target1="*shin" text2="Запретная магия" target2="*kinki" graphic2="black" y=500], Line: 942, File: scenario_Peter.ks
+[choice2 text1="Магия фури-фури" target1="*1" text2="Магия заточения" target2="*2"], Line: 770, File: scenario_Peter.ks
+[choice2 text1="Вельфегор" target1="*shin" text2="Запретная магия" target2="*kinki" graphic2="black" y=500], Line: 942, File: scenario_Peter.ks
 [choice2 text1="Вельфегор" target1="*shin" text2="???" graphic2="black" disabled2="true" y=500], Line: 946, File: scenario_Peter.ks
 [choice2 text1="???" graphic1="disabled" disabled1="true" text2="???" graphic2="black" disabled2="true" y=500], Line: 952, File: scenario_Peter.ks
-[choice2 text1="Назвать истинное имя" target1="*shin" text2="&tf.text2" target2="*kinki2" graphic2="kinki" color2="red" color_hover2="black"], Line: 1266, File: scenario_Peter.ks
+[choice2 text1="Назвать истинное имя" target1="*shin" text2="&tf.text2" target2="*kinki2" graphic2="kinki" color2="red" color_hover2="black"], Line: 1266, File: scenario_Peter.ks
 [choice2 text1="???" graphic1="disabled" disabled1="true" text2="&tf.text2" target2="*kinki2" graphic2="kinki" color2="red" color_hover2="black"], Line: 1270, File: scenario_Peter.ks
-[choice2 text1="Сладко-кислая магия" target1="ama" text2="Вонючая магия" target2="*kusa"], Line: 220, File: scenario_Ruby.ks
-[choice2 text1="Парить вверху" target1="ue" text2="Присесть на землю" target2="*sya"], Line: 658, File: scenario_Ruby.ks
-[choice2 text1="Магия летучей мыши" target1="kou" text2="Провокационная магия" target2="*tyo"], Line: 875, File: scenario_Ruby.ks
-[choice2 text1="Магия летучей мыши" target1="kou2" text2="Провокационная магия" target2="*ue2"], Line: 1595, File: scenario_Ruby.ks
-[choice2 text1="Морской гребешок" target1="*hota" text2="Ракушка Чими" target2="*chibi"], Line: 164, File: scenario_runa.ks
-[choice2 text1="Отдать Девилун" target1="*ok" text2="Отдать фрукты" target2="*ng"], Line: 383, File: scenario_runa.ks
-[choice2 text1="Магия фури-фури" target1="*hu" text2="Магия пичи-пичи" target2="*se"], Line: 627, File: scenario_runa.ks
-[choice2 text1="Выпросить автограф" target1="*sa" text2="Магия жаркого ветра" target2="*ne"], Line: 298, File: scenario_saphir.ks
-[choice2 text1="Восхвалять красоту" target1="*utu" text2="Забросать вещами" target2="*mono"], Line: 682, File: scenario_saphir.ks
+[choice2 text1="Сладко-кислая магия" target1="ama" text2="Вонючая магия" target2="*kusa"], Line: 220, File: scenario_Ruby.ks
+[choice2 text1="Парить вверху" target1="ue" text2="Присесть на землю" target2="*sya"], Line: 658, File: scenario_Ruby.ks
+[choice2 text1="Магия летучей мыши" target1="kou" text2="Провокационная магия" target2="*tyo"], Line: 875, File: scenario_Ruby.ks
+[choice2 text1="Магия летучей мыши" target1="kou2" text2="Провокационная магия" target2="*ue2"], Line: 1595, File: scenario_Ruby.ks
+[choice2 text1="Морской гребешок" target1="*hota" text2="Ракушка Чими" target2="*chibi"], Line: 164, File: scenario_runa.ks
+[choice2 text1="Отдать Девилун" target1="*ok" text2="Отдать фрукты" target2="*ng"], Line: 383, File: scenario_runa.ks
+[choice2 text1="Магия фури-фури" target1="*hu" text2="Магия пичи-пичи" target2="*se"], Line: 627, File: scenario_runa.ks
+[choice2 text1="Выпросить автограф" target1="*sa" text2="Магия жаркого ветра" target2="*ne"], Line: 298, File: scenario_saphir.ks
+[choice2 text1="Восхвалять красоту" target1="*utu" text2="Забросать вещами" target2="*mono"], Line: 682, File: scenario_saphir.ks
 [choice2 text1="Заара～ко♥" target1="*za" text2="Нарцисс～то♥" target2="*na"], Line: 956, File: scenario_saphir.ks
 [choice2 text1="Кивнуть" target1="yes" text2="…" target2="*no" y="500"], Line: 1418, File: scenario_saphir.ks
-[choice2 text1="Применить магию паралича" target1="*mahi" text2="Применить огненную магию" target2="*honoo"], Line: 113, File: scenario_ting.ks
-[choice2 text1="О классном руководителе магической школы" target1="*mahou" text2="О соседке" target2="*onee"], Line: 417, File: scenario_ting.ks
-[choice2 text1="Показать табель успеваемости" target1="*seiseki" text2="Рассказать об изученной фармакологии" target2="*yakusou"], Line: 616, File: scenario_ting.ks
+[choice2 text1="Применить магию паралича" target1="*mahi" text2="Применить огненную магию" target2="*honoo"], Line: 113, File: scenario_ting.ks
+[choice2 text1="О классном руководителе магической школы" target1="*mahou" text2="О соседке" target2="*onee"], Line: 417, File: scenario_ting.ks
+[choice2 text1="Показать табель успеваемости" target1="*seiseki" text2="Рассказать об изученной фармакологии" target2="*yakusou"], Line: 616, File: scenario_ting.ks
 [choice2 text1="Кивнуть" target1="yes" text2="…" target2="*no" y="500"], Line: 889, File: scenario_ting.ks
-[choice2 text1="Заключить контракт" target1="*yes" text2="Не заключать контракт" target2="*no" y=500], Line: 226, File: scene1.ks
-[choice2 text1="Заключить контракт" target1="*yes" text2="Не заключать контракт" target2="*no" graphic2="disabled" color2="0x989898" disabled2="true"  y=500], Line: 231, File: scene1.ks
-[choice2 text1="Станем друзьями" target1="*partner_" text2="Давай поженимся" target2="*wedding_"], Line: 1120, File: tenkai.ks
+[choice2 text1="Заключить контракт" target1="*yes" text2="Не заключать контракт" target2="*no" y=500], Line: 226, File: scene1.ks
+[choice2 text1="Заключить контракт" target1="*yes" text2="Не заключать контракт" target2="*no" graphic2="disabled" color2="0x989898" disabled2="true"  y=500], Line: 231, File: scene1.ks
+[choice2 text1="Станем друзьями" target1="*partner_" text2="Давай поженимся" target2="*wedding_"], Line: 1120, File: tenkai.ks
