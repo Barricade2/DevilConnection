@@ -96384,7 +96384,7 @@ File: scene1.ks
 YA:
 ""
 #&f.debiName
-[delay speed=300]・・・[resetdelay]Дааа![wait time=100]Что это вдруг?! [wait time=300][r]Что в мире демонов, что вне их, ничего хорошего не жди[p]
+[delay speed=300]...[resetdelay] Кьяяя![wait time=100] Что это еще за выходки?! [wait time=300][r]Что в Мире Демонов, что за его пределами — одни проблемы[p]
 
 ""
 Line: 138
@@ -96395,7 +96395,7 @@ File: scene1.ks
 YA:
 ""
 #&f.debiName
-[delay speed=300]・・・[resetdelay]А ну говори.[wait time=300][r]У тебя ко мне какое-то дело, раз уж вызвал?[p]
+[delay speed=300]...[resetdelay] А ну говори.[wait time=300][r]У тебя есть ко мне какое-то дело, раз уж призвал?[p]
 
 ""
 Line: 146
@@ -96406,7 +96406,7 @@ File: scene1.ks
 YA:
 ""
 #&f.debiName
-Вызвать меня, и без дела...[r]Неплохая смелость, однако.[p]
+Призвал меня, великого и ужасного, и без дела...[r]А ты смельчак.[p]
 
 ""
 Line: 152
@@ -96417,7 +96417,7 @@ File: scene1.ks
 YA:
 ""
 #&f.debiName
-[font size=43]Я сожгу эту комнату,[wait time=300][r]полную мусора![resetfont][p]
+[font size=43]Да я сейчас сожгу все в этом месте,[wait time=300][r]включая тебя![resetfont][p]
 
 ""
 Line: 175
@@ -96428,7 +96428,7 @@ File: scene1.ks
 YA:
 ""
 #&f.debiName
-[delay speed=200]・・・・・・[resetdelay][p]
+[delay speed=200]......[resetdelay][p]
 
 ""
 Line: 180
@@ -96439,7 +96439,7 @@ File: scene1.ks
 YA:
 ""
 #&f.debiName
-Ханя?[delay speed=200]・・・[resetdelay]Совсем не взволнован моим появлением.[wait time=300][r]Да ты крепкий орешек.[p]
+Хья?[delay speed=200]...[resetdelay] Совсем не испугался моего величия.[wait time=300][r]Да ты крепкий орешек.[p]
 
 ""
 Line: 197
@@ -96450,7 +96450,7 @@ File: scene1.ks
 YA:
 ""
 #&f.debiName
-Нет, все дело в моей жалкой внешности![wait time=300][r]Точно! [wait time=300]Черт... если бы только вернуть магию![p]
+Нет, все дело в моей дурацкой внешности![wait time=300][r]Точно, дело именно в этом! [wait time=300] Черт... если бы только вернуть магию![p]
 
 ""
 Line: 205
@@ -96461,7 +96461,7 @@ File: scene1.ks
 YA:
 ""
 #&f.debiName
-Да и этот магический круг вызова[delay speed=100]・・・[resetdelay][r]Похоже, ты не так прост.[p]
+Да и этот магический круг призыва[delay speed=100]...[resetdelay][r]Похоже, ты не так прост.[p]
 
 ""
 Line: 211
@@ -96472,7 +96472,7 @@ File: scene1.ks
 YA:
 ""
 #&f.debiName
-[font size=43]Точно![wait time=300]Придумал! [wait time=400][r]Заключи со мной контракт[wait time=100]и стань моим фамильяром![resetfont]
+[font size=43]Точно![wait time=300] Придумал! [wait time=400] Заключи со мной контракт[wait time=100][r] и стань моим фамильяром![resetfont]
 
 ""
 Line: 219
@@ -96483,7 +96483,7 @@ File: scene1.ks
 YA:
 ""
 #&f.debiName
-А, ну ладно.[l][r]Отказываешься от моего предложения? Да ты особа королевских кровей![p]
+А, ну ладно.[l] Отказываешься от моего предложения? [r] Да ты особа королевских кровей![p]
 
 
 ""
@@ -96495,7 +96495,7 @@ File: scene1.ks
 YA:
 ""
 #&f.debiName
-[font size=48]Тогда, в качестве платы за вызов, я заберу твою магию...[r]Хе-хе-хе...♥[resetfont][p]
+[font size=48]Тогда, в качестве платы за вызов, [r]я заберу твою магию... Хе-хе-хе...♥[resetfont][p]
 
 ""
 Line: 252
@@ -96506,7 +96506,7 @@ File: scene1.ks
 YA:
 ""
 #&f.debiName
-Кху-кху[delay speed=200]・・・[resetdelay]Как быстро все решается! [r][wait time=300]Ты послушный ребенок.[wait time=200]
+Кхе-хе-хе[delay speed=200]...[resetdelay] С тобой легко иметь дело! [r][wait time=300]Послушный малый. [wait time=200] 
 А теперь назови свое имя!
 
 ""
@@ -96521,7 +96521,7 @@ YA:
 [font size=50]Быстро называй своё имя![resetfont][wait time=400][r]Имя обязательно для заключения контракта со мной!
 
 ""
-Line: 315
+Line: 317
 RU:
 NULL
 File: scene1.ks
@@ -96532,7 +96532,7 @@ YA:
 [font size=50]Не заставляй меня называть тебя таким отвратительным именем![r][c]Умри[_c]!!!!!!!!!!!!![resetfont][wait time=200]
 
 ""
-Line: 326
+Line: 328
 RU:
 NULL
 File: scene1.ks
@@ -96540,10 +96540,10 @@ File: scene1.ks
 YA:
 ""
 #&f.debiName
-[font size=50]Слишком длинное.[wait time=300][resetfont]Я это запомню вообще? [wait time=400][r]Не больше 10 символов![wait time=200]
+[font size=50]Слишком длинное.[wait time=300][resetfont] Как я его по-твоему запомню? [wait time=400][r]Не больше 10 символов![wait time=200]
 
 ""
-Line: 337
+Line: 339
 RU:
 NULL
 File: scene1.ks
@@ -96551,10 +96551,10 @@ File: scene1.ks
 YA:
 ""
 #&f.debiName
-[if exp="sf.kill==0"]Это имя[delay speed=100]・・・[resetdelay]А, ничего.[r]Не, как-то сложно выговорить, придумай другое![else]Отаку демонов, блин[delay speed=100]・・・[resetdelay][r]Тяжело произносить, выбери другое![endif][p]
+[if exp="sf.kill==0"]Это имя[delay speed=100]...[resetdelay] А, ничего.[r]Не, как-то сложно выговорить, придумай другое![else] Отаку демонов, блин[delay speed=100]...[resetdelay][r]Тяжело произносить, выбери другое![endif][p]
 
 ""
-Line: 348
+Line: 350
 RU:
 NULL
 File: scene1.ks
@@ -96562,10 +96562,10 @@ File: scene1.ks
 YA:
 ""
 #&f.debiName
-[font size=50]Это имя точно не подойдет![resetfont][wait time=200][ruby text="むし"]Мурашки[ruby text="ず"] по коже.[wait time=200]
+[font size=50]Это имя точно не подойдет![resetfont][wait time=200][ruby text="むし"] Мурашки[ruby text="ず"] по коже.[wait time=200]
 
 ""
-Line: 359
+Line: 361
 RU:
 NULL
 File: scene1.ks
@@ -96575,7 +96575,7 @@ YA:
 [p]
 
 ""
-Line: 366
+Line: 368
 RU:
 NULL
 File: scene1.ks
@@ -96583,10 +96583,10 @@ File: scene1.ks
 YA:
 ""
 #&f.debiName
-…Кстати, когда тебя засасывало в магический круг, ты[r]плакал.[font size=25]Неужели тебе так не хотелось со мной расставаться?[resetfont][p]
+…Кстати, когда тебя засасывало в магический круг, ты[r]плакал.[font size=25]Неужели тебе так не хотелось со мной расставаться?[resetfont][p][p]
 
 ""
-Line: 371
+Line: 373
 RU:
 NULL
 File: scene1.ks
@@ -96597,7 +96597,7 @@ YA:
 А, неважно.[r]Это мои проблемы.
 
 ""
-Line: 377
+Line: 379
 RU:
 NULL
 File: scene1.ks
@@ -96607,7 +96607,7 @@ YA:
 [p]
 
 ""
-Line: 388
+Line: 390
 RU:
 NULL
 File: scene1.ks
@@ -96618,7 +96618,7 @@ YA:
 А, неважно.[r]Это мои проблемы.
 
 ""
-Line: 407
+Line: 409
 RU:
 NULL
 File: scene1.ks
@@ -96629,7 +96629,7 @@ YA:
 [font face="KaiseiDecol-Bold"]Н[resetfont]е изгоняй меня![wait time=200][if exp="sf.kill== 0]Идиот(ка)![else]И это все, на что способен фанатик?[endif]![wait time=200]
 
 ""
-Line: 418
+Line: 420
 RU:
 NULL
 File: scene1.ks
@@ -96637,10 +96637,10 @@ File: scene1.ks
 YA:
 ""
 #&f.debiName
-Пюгья! И чего ты ожидаешь? [r]Ниче[wait time=300]・го[wait time=300]・нет★[wait time=200]
+Пюгья! И чего ты ожидаешь? [r]Ниче[wait time=300].го[wait time=300].нет★[wait time=200]
 
 ""
-Line: 428
+Line: 430
 RU:
 NULL
 File: scene1.ks
@@ -96651,7 +96651,7 @@ YA:
 [font size=60]Это тебе надо исчезнуть![resetfont][wait time=200]
 
 ""
-Line: 440
+Line: 442
 RU:
 NULL
 File: scene1.ks
@@ -96662,7 +96662,7 @@ YA:
 Что ты задумал(а)?[wait time=200][r]Я же все про тебя знаю.[p]
 
 ""
-Line: 460
+Line: 462
 RU:
 NULL
 File: scene1.ks
@@ -96670,10 +96670,10 @@ File: scene1.ks
 YA:
 ""
 #&f.debiName
-[delay speed=300]・・・[resetdelay]
+[delay speed=300]...[resetdelay]
 
 ""
-Line: 508
+Line: 510
 RU:
 NULL
 File: scene1.ks
@@ -96684,7 +96684,7 @@ YA:
 Неужели тебе нравится моя реакция?[r][wait time=200]Я же все про тебя знаю.[p]
 
 ""
-Line: 526
+Line: 528
 RU:
 NULL
 File: scene1.ks
@@ -96692,10 +96692,10 @@ File: scene1.ks
 YA:
 ""
 #&f.debiName
-Ну и ладно[delay speed=200]・・・[resetdelay]
+Ну и ладно[delay speed=200]...[resetdelay]
 
 ""
-Line: 539
+Line: 541
 RU:
 NULL
 File: scene1.ks
@@ -96703,10 +96703,10 @@ File: scene1.ks
 YA:
 ""
 #&f.debiName
-Девилун...? Кто это вообще?[p]
+Дэбирун...? Кто это вообще?[p]
 
 ""
-Line: 549
+Line: 551
 RU:
 NULL
 File: scene1.ks
@@ -96717,7 +96717,7 @@ YA:
 Ну и ладно.[resetfont]
 
 ""
-Line: 554
+Line: 556
 RU:
 NULL
 File: scene1.ks
@@ -96729,7 +96729,7 @@ YA:
 
 
 ""
-Line: 564
+Line: 566
 RU:
 NULL
 File: scene1.ks
@@ -96740,7 +96740,7 @@ YA:
 Прятать истинное имя бесполезно, ведь это контракт души.★[r]
 
 ""
-Line: 571
+Line: 573
 RU:
 NULL
 File: scene1.ks
@@ -96751,7 +96751,7 @@ YA:
 ...Не ври, у набожных людей душа другого цвета.[r]Я это сразу вижу.[p]
 
 ""
-Line: 581
+Line: 583
 RU:
 NULL
 File: scene1.ks
@@ -96762,7 +96762,7 @@ YA:
 Если хочешь носить имя [emb exp="f.name"],[r]Тебе нужно больше [font face="KaiseiDecol-Bold"]осквернения[resetfont].
 
 ""
-Line: 587
+Line: 589
 RU:
 NULL
 File: scene1.ks
@@ -96770,10 +96770,10 @@ File: scene1.ks
 YA:
 ""
 #&f.debiName
-[emb exp="f.name"]・・・[r]Фу-хун, приятное звучание.[p]
+[emb exp="f.name"]...[r]Фу-хун, приятное звучание.[p]
 
 ""
-Line: 596
+Line: 598
 RU:
 NULL
 File: scene1.ks
@@ -96784,7 +96784,7 @@ YA:
 Дагья[p]
 
 ""
-Line: 624
+Line: 626
 RU:
 NULL
 File: scene1.ks
@@ -96792,10 +96792,10 @@ File: scene1.ks
 YA:
 ""
 #Бельфегор
-С момента призыва я чувствовал какое-то странное ощущение, но...[r]Как ты узнал это имя?[delay speed=100]...[resetdelay]! [p]
+С момента призыва я чувствовал какое-то странное ощущение, но...[r] Как ты узнал это имя?[delay speed=100]...[resetdelay]! [p]
 
 ""
-Line: 633
+Line: 635
 RU:
 NULL
 File: scene1.ks
@@ -96806,7 +96806,7 @@ YA:
 Почему я перешел в режим подчинения, хотя мы еще не заключили контракт?! [r]Мою магию украли, и я превратился в форму Зако.[p]
 
 ""
-Line: 638
+Line: 640
 RU:
 NULL
 File: scene1.ks
@@ -96817,7 +96817,7 @@ YA:
 Дагьягья[delay speed=100]...[resetdelay][r]Кто ты такой?! [wait time=1500][p]
 
 ""
-Line: 645
+Line: 647
 RU:
 NULL
 File: scene1.ks
@@ -96825,10 +96825,10 @@ File: scene1.ks
 YA:
 ""
 #Бельфегор
-Не подходи ближе! [wait time=400]Прекрати[delay speed=100]...[resetdelay][wait time=400][r][font size=63]Прекратитоооооооооооо!?!![resetfont][p]
+Не подходи ближе! [wait time=400]Не делай этого[delay speed=100]...[resetdelay][wait time=400][r][font size=63]Останови-и-и-и-ись!?!![resetfont][p]
 
 ""
-Line: 653
+Line: 655
 RU:
 NULL
 File: scene1.ks
@@ -96839,7 +96839,7 @@ YA:
 Ка-ак, почему это имя?[delay speed=100]...[resetdelay]!? [p]
 
 ""
-Line: 666
+Line: 668
 RU:
 NULL
 File: scene1.ks
@@ -96847,10 +96847,10 @@ File: scene1.ks
 YA:
 ""
 #Бельфегор
-Эт[delay speed=100]...[resetdelay]Эта синяя одежда?[delay speed=100]...[resetdelay][p]
+Эт[delay speed=100]...[resetdelay] Эта синяя одежда?[delay speed=100]...[resetdelay][p]
 
 ""
-Line: 681
+Line: 683
 RU:
 NULL
 File: scene1.ks
@@ -96861,7 +96861,7 @@ YA:
 [font size=50]Ты что, экзорцист?[resetfont][p]
 
 ""
-Line: 689
+Line: 691
 RU:
 NULL
 File: scene1.ks
@@ -96872,7 +96872,7 @@ YA:
 Дагьягья[delay speed=100]...[resetdelay][r]Ч-что ты собираешься делать? [wait time=1500][p]
 
 ""
-Line: 696
+Line: 698
 RU:
 NULL
 File: scene1.ks
@@ -96880,10 +96880,10 @@ File: scene1.ks
 YA:
 ""
 #Бельфегор
-Не подходи ближе! [wait time=400]Прекрати[delay speed=100]...[resetdelay][wait time=400][r][font size=63]Прекратитоооооооооооо!?!![resetfont][p]
+Не подходи ближе! [wait time=400]Не делай этого[delay speed=100]...[resetdelay][wait time=400][r][font size=63]Останови-и-и-и-сь!?!![resetfont][p]
 
 ""
-Line: 704
+Line: 706
 RU:
 NULL
 File: scene1.ks
@@ -96894,7 +96894,7 @@ YA:
 Кекек, ты тоже из демонического мира?[p]
 
 ""
-Line: 738
+Line: 740
 RU:
 NULL
 File: scene1.ks
@@ -96902,10 +96902,10 @@ File: scene1.ks
 YA:
 ""
 #&f.debiName
-[font size=45]И, [wait time=200]какой пол?[resetfont]
+[font size=45] И, [wait time=200]какой пол?[resetfont]
 
 ""
-Line: 747
+Line: 749
 RU:
 NULL
 File: scene1.ks
@@ -96916,7 +96916,7 @@ YA:
 Гьяха! [wait time=200]Действительно, ты...[r][playse  volume="100"  time="0"  buf="3"  storage="bane.ogg"  ][font size=45]За[wait time=400][playse  volume="100"  time="0"  buf="3"  storage="bane.ogg"  ]ко[wait time=400][resetfont]да[wait time=400]w[p]
 
 ""
-Line: 769
+Line: 771
 RU:
 NULL
 File: scene1.ks
@@ -96924,10 +96924,10 @@ File: scene1.ks
 YA:
 ""
 #&f.debiName
-[delay speed=100]...[resetdelay]Черт, ты должен уметь сразу отвечать, какой у тебя пол.[p]
+[delay speed=100]...[resetdelay] Черт, ты должен уметь сразу отвечать, какой у тебя пол.[p]
 
 ""
-Line: 781
+Line: 783
 RU:
 NULL
 File: scene1.ks
@@ -96935,10 +96935,10 @@ File: scene1.ks
 YA:
 ""
 #&f.debiName
-[if exp="f.HANYOU == 1]Как я и думал[else]Может быть[endif]Ни то, ни другое?
+[if exp="f.HANYOU == 1]Как я и думал,[else]Может быть[endif] ни то, ни другое?
 
 ""
-Line: 789
+Line: 791
 RU:
 NULL
 File: scene1.ks
@@ -96946,10 +96946,10 @@ File: scene1.ks
 YA:
 ""
 #&f.debiName
-Э, это была полушутка, но неужели это правда?[p]
+Я это для шутки сказал, но неужели это правда?[p]
 
 ""
-Line: 808
+Line: 810
 RU:
 NULL
 File: scene1.ks
@@ -96960,7 +96960,7 @@ YA:
 Ну, ладно.
 
 ""
-Line: 813
+Line: 815
 RU:
 NULL
 File: scene1.ks
@@ -96968,10 +96968,10 @@ File: scene1.ks
 YA:
 ""
 #&f.debiName
-Хм, [font color=0x6DB7AB bold=true]мужской?[resetfont][wait time=200][r]Ну, [wait time=200]мне все равно.[p]
+Хм, [font color=0x6DB7AB bold=true]мужской?[resetfont][wait time=200][r]Ну, [wait time=200] мне все равно.[p]
 
 ""
-Line: 823
+Line: 825
 RU:
 NULL
 File: scene1.ks
@@ -96979,10 +96979,10 @@ File: scene1.ks
 YA:
 ""
 #&f.debiName
-Хм, [font color=0xEC6FC5 bold=true]женский?[resetfont][wait time=200][r]Ну, [wait time=200]мне все равно.[p]
+Хм, [font color=0xEC6FC5 bold=true]женский?[resetfont][wait time=200][r]Ну, [wait time=200] мне все равно.[p]
 
 ""
-Line: 833
+Line: 835
 RU:
 NULL
 File: scene1.ks
@@ -96990,10 +96990,10 @@ File: scene1.ks
 YA:
 ""
 #&f.debiName
-Имя [emb exp="f.name"][delay speed=200]...[resetdelay][wait time=400][r]Ты уверен, что это правильно?
+Тебя зовут [emb exp="f.name"][delay speed=200]...[resetdelay][wait time=400][r]Ты уверен, что это правильно?
 
 ""
-Line: 841
+Line: 843
 RU:
 NULL
 File: scene1.ks
@@ -97004,7 +97004,7 @@ YA:
 [font size=63]Ну же, говори давай![resetfont]
 
 ""
-Line: 857
+Line: 859
 RU:
 NULL
 File: scene1.ks
@@ -97015,7 +97015,7 @@ YA:
 [font size=63]Тогда отвечай быстрее![resetfont]
 
 ""
-Line: 868
+Line: 870
 RU:
 NULL
 File: scene1.ks
@@ -97023,10 +97023,10 @@ File: scene1.ks
 YA:
 ""
 #&f.debiName
-[emb exp="f.name"]. Хм, глупое имя.[r][wait time=300]Твое имя. Я крепко его запомню.[p]
+[emb exp="f.name"]. Такая глупость.[r][wait time=300]Я про твое имя. Теперь оно принадлежит мне.[p]
 
 ""
-Line: 883
+Line: 886
 RU:
 NULL
 File: scene1.ks
@@ -97034,10 +97034,10 @@ File: scene1.ks
 YA:
 ""
 #&f.debiName
-[emb exp="f.name"]. Удивительно подходящее имя...[r][wait time=300]Твое имя. Я крепко его запомню.[p]
+[emb exp="f.name"]. На удивление хорошо подходит...[r][wait time=300]Я про твое имя. Теперь оно принадлежит мне.[p]
 
 ""
-Line: 892
+Line: 895
 RU:
 NULL
 File: scene1.ks
@@ -97045,10 +97045,10 @@ File: scene1.ks
 YA:
 ""
 #&f.debiName
-Э, [wait time=200]мое имя?[wait time=200]Не собираюсь тебе его говорить[delay speed=300]...[resetdelay][r][wait time=300]Д-да, [wait time=100]все равно![wait time=300]Зови меня как хочешь.
+Э, [wait time=200]мое имя?[wait time=200] Не буду я тебе его говорить[delay speed=300]...[resetdelay][r][wait time=300]Ну, [wait time=100]мне все равно![wait time=300] Зови меня как хочешь.
 
 ""
-Line: 902
+Line: 905
 RU:
 NULL
 File: scene1.ks
@@ -97056,167 +97056,167 @@ File: scene1.ks
 YA:
 ""
 #&f.debiName
-Э, [wait time=200]мое имя? [wait time=200][if exp="f.bel_call == 0]У меня не было временного имени...[r]Ну, зови меня как хочешь[else]Меня не могут звать настоящим именем...[r]Ну, зови меня как хочешь[endif]
+Э, [wait time=200]мое имя? [wait time=200][if exp="f.bel_call == 0] Я не думал над своим временным именем...[r] Ну, зови меня как хочешь.[else] Меня не могут звать настоящим именем...[r]Зови меня как хочешь.[endif]
 
 ""
-Line: 921
+Line: 924
 RU:
 NULL
 File: scene1.ks
 
 YA:
 ""
-#Девилун
-[font size=43]И, [wait time=200]Девилун!?[wait time=200][font size=28][if exp="f.debirun2 == 1"][r]Это было временное имя, которое я предлагал раньше? Какое убожество...[else]Какой убогий, этот тупица! [wait time=300][r]Ну, это не важно. [wait time=200][font size=20]Черт[delay speed=200]...[resetdelay]Но все равно, какой отстойный вкус![endif][resetfont][p]
+#Дэбирун
+[font size=43]Дэ-[wait time=200]Дэбирун!?[wait time=200][font size=28][if exp="f.debirun2 == 1"][r]Это было мое временное имя раньше раньше? Какое убожество...[else] Какой же убогий, этот тупица! [wait time=300][r]Ну, это не важно. [wait time=200][font size=20]Черт[delay speed=200]...[resetdelay] Но все равно, какой отстойный вкус![endif][resetfont][p]
 
 ""
-Line: 950
+Line: 953
 RU:
 NULL
 File: scene1.ks
 
 YA:
 ""
-#Девилун
+#Дэбирун
 К делу. [wait time=200]Есть причина, по которой я заключил с тобой контракт.[p]
 
 ""
-Line: 960
+Line: 963
 RU:
 NULL
 File: scene1.ks
 
 YA:
 ""
-#Девилун
+#Дэбирун
 
 
 ""
-Line: 965
+Line: 968
 RU:
 NULL
 File: scene1.ks
 
 YA:
 ""
-#Девилун
+#Дэбирун
 [font size=50]Соберем вместе магическую силу и [r]вернем мою истинную форму![resetfont][p]
 
 ""
-Line: 971
+Line: 974
 RU:
 NULL
 File: scene1.ks
 
 YA:
 ""
-#Девилун
+#Дэбирун
 [if exp="sf.kill== 0]Сейчас у меня просто недостаточно магии, и я в таком жалком виде, [r]но на самом деле я намного более страшный великий демон![else]Поклонник демонов должен это понимать? Изначально я[r]намного более страшный великий демон![endif][wait time=200]Хочешь увидеть эту форму?[p]
 
 ""
-Line: 980
+Line: 983
 RU:
 NULL
 File: scene1.ks
 
 YA:
 ""
-#Девилун
+#Дэбирун
 У меня есть способность преобразовывать энергию, возникающую, когда эмоции противника возбуждены, в магическую силу [r]и поглощать ее.[p]
 Если объединить это с твоей магией призыва,[wait time=200]мы сможем незаметно [r]для окружающих заполучить магическую силу от разных ребят![p]
 
 ""
-Line: 987
+Line: 990
 RU:
 NULL
 File: scene1.ks
 
 YA:
 ""
-#Девилун
+#Дэбирун
 Хм, ну что? [wait time=200]Хороший план, не так ли?[p]
 
 ""
-Line: 994
+Line: 997
 RU:
 NULL
 File: scene1.ks
 
 YA:
 ""
-#Девилун
+#Дэбирун
 [ruby text="⠀"]В прошлый раз не сработало...? [r][ruby text="⠀"]Э, э, это потому что ты [ruby text="どん"]тупой[ruby text="くさ"]![p]
 
 ""
-Line: 1002
+Line: 1005
 RU:
 NULL
 File: scene1.ks
 
 YA:
 ""
-#Девилун
+#Дэбирун
 [ruby text="⠀"]Тебе повезло. Если бы сработало, то сейчас твою магию высосали бы,[r]и ты бы [ruby text="けん"]томился[ruby text="たい"]от усталости,[ruby text="かん"]превратившись в живой [ruby text="しかばね"]труп.[p]
 
 
 ""
-Line: 1007
+Line: 1010
 RU:
 NULL
 File: scene1.ks
 
 YA:
 ""
-#Девилун
+#Дэбирун
 Я сделал так, чтобы ты мог [r]видеть количество моей магии.[p]
 Если после призыва 3-х существ ты достигнешь 100% MP, это будет хорошо. [r][delay speed=100]...[resetdelay]Ну, я бы хотел призвать около 12.[p]
 
 ""
-Line: 1017
+Line: 1020
 RU:
 NULL
 File: scene1.ks
 
 YA:
 ""
-#Девилун
+#Дэбирун
 Что будет, если будет меньше? Кихихи[delay speed=100]...[resetdelay][r][font size=48]Пора начинать коннект![resetfont][p]
 
 ""
-Line: 1040
+Line: 1043
 RU:
 NULL
 File: scene1.ks
 
 YA:
 ""
-#Девилун
+#Дэбирун
 Ну, раз ты верующий,[r]то и говорить не надо, да?[p]
 
 ""
-Line: 1060
+Line: 1063
 RU:
 NULL
 File: scene1.ks
 
 YA:
 ""
-#Девилун
+#Дэбирун
 [font size=45]Собери для меня магическую силу![resetfont][p]
 
 ""
-Line: 1068
+Line: 1071
 RU:
 NULL
 File: scene1.ks
 
 YA:
 ""
-#Девилун
+#Дэбирун
 Если понял, быстро готовься и[r][font size=48]начинаем коннект![resetfont][p]
 
 ""
-Line: 1090
+Line: 1093
 RU:
 NULL
 File: scene1.ks
