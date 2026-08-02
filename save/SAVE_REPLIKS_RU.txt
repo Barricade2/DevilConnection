@@ -65684,7 +65684,7 @@ YA:
 Line: 1491
 RU:
 NULL
-File: scenario_cony.ks
+File: scenario_chieshika.ks
 
 YA:
 ""
