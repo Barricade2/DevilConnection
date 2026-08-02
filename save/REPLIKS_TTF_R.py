@@ -12,11 +12,8 @@ REPLACEMENT_FONT = "NotoSansSC-Regular.ttf"
 # === Список имён для замены (без учёта регистра) ===
 TARGET_NAMES = {
     "craftmincho.ttf",
-    "dzuyoku.ttf",
     "funwari-round.ttf",
-    "headupdaisy.ttf",
     "kaiseidecol-bold.ttf",
-    "kowai.ttf",
     "memoir.ttf",
     "puikko.ttf",
     "yawamin.ttf",
