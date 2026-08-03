@@ -1,13 +1,13 @@
 [choice2 text1="トモダチが欲しかったから" target1="*a" text2="寂しかったから" target2="*a" y="500"], Line: 256, File: Chapter1.ks
-[choice2 text1="甘酸っぱいラズベリーパイ" target1="*pie" text2="ニンニクマシマシラーメン" target2="*ramen" y="500"], Line: 437, File: Chapter2.ks
-[choice2 text1="甘酸っぱいラズベリーパイ" target1="*pie" text2="ニンニクマシマシラーメン" target2="*ramen" y="500"], Line: 464, File: Chapter2.ks
+[choice2 text1="甘酸っぱいラズベリーパイ" target1="*pie" text2="ニンニクマシマシラーメン" target2="*ramen" y="500"], Line: 458, File: Chapter2.ks
+[choice2 text1="甘酸っぱいラズベリーパイ" target1="*pie" text2="ニンニクマシマシラーメン" target2="*ramen" y="500"], Line: 485, File: Chapter2.ks
 [choice2 text1="うなずく" target1="*su" text2="・・・" target2="*shi" y="500"], Line: 205, File: Chapter3.ks
 [choice2 text1="真の名を呼ぶ" target1="*name" text2="食い止める" target2="*check"], Line: 85, File: Chapter4.ks
 [choice2 text1="トモダチになろう" target1="*partner" text2="結婚しよう" target2="*wedding"], Line: 395, File: Chapter4.ks
-[choice2 text1="ツノなで魔法" target1="tuno" text2="デコピン魔法" target2="*deko"], Line: 95, File: Chapter4_2kuitomeru.ks
-[choice2 text1="くすぐり魔法" target1="kusu" text2="なでなで魔法" target2="*nade"], Line: 496, File: Chapter4_2kuitomeru.ks
-[choice2 text1="ラズベリーパイ" target1="pie" text2="ニンニクマシマシラーメン" target2="*ra"], Line: 945, File: Chapter4_2kuitomeru.ks
-[choice2 text1="玄関に出る" target1="*deru" text2="玄関に出ない" target2="*denai" ], Line: 593, File: Chapter4_BBB.ks
+[choice2 text1="ツノなで魔法" target1="tuno" text2="デコピン魔法" target2="*deko"], Line: 99, File: Chapter4_2kuitomeru.ks
+[choice2 text1="くすぐり魔法" target1="kusu" text2="なでなで魔法" target2="*nade"], Line: 500, File: Chapter4_2kuitomeru.ks
+[choice2 text1="ラズベリーパイ" target1="pie" text2="ニンニクマシマシラーメン" target2="*ra"], Line: 949, File: Chapter4_2kuitomeru.ks
+[choice2 text1="玄関に出る" target1="*deru" text2="玄関に出ない" target2="*denai" ], Line: 595, File: Chapter4_BBB.ks
 [choice2 text1="すくい上げる" target1="*suku" text2="そのままにする" target2="*so" ], Line: 89, File: Chapter4_koukai.ks
 [choice2 text1="止める" target1="*tome" text2="見守る" target2="*mima"], Line: 338, File: Devil_amoamo.ks
 [choice2 text1="冷蔵庫の残り物" target1="*noko" text2="フィッシュアンドチップス" target2="*take"], Line: 397, File: Devil_BBB.ks
@@ -15,7 +15,7 @@
 [choice2 text1="くすぐり魔法" target1="*ku" text2="ツノなで魔法" target2="*tu"], Line: 355, File: Devil_debirun.ks
 [choice2 text1="でこぴん魔法" target1="*deko" text2="なでなで魔法" target2="*nade"], Line: 999, File: Devil_debirun.ks
 [choice2 text1="アルコール魔法" target1="*aru" text2="マッサージ魔法" target2="*ma"], Line: 520, File: Devil_DRED.ks
-[choice2 text1="イケイケ魔法" target1="*si" text2="せくしぃ魔法" target2="*bu"], Line: 520, File: Devil_Hardester.ks
+[choice2 text1="イケイケ魔法" target1="*si" text2="せくしぃ魔法" target2="*bu"], Line: 521, File: Devil_Hardester.ks
 [choice2 text1="/こっち！\" target1="*ue" text2="\こっち！/" target2="*shita"], Line: 95, File: Devil_maneko.ks
 [choice2 text1="褒める" target1="*home" text2="なでなで魔法" target2="*hure"], Line: 473, File: Devil_maneko.ks
 [choice2 text1="おまじないリボン魔法" target1="*oma" text2="鏡を向ける" target2="*kaga"], Line: 182, File: Devil_nazar.ks
@@ -57,17 +57,17 @@
 [choice2 text1="うなずく" target1="yes" text2="・・・" graphic2="disabled" color2="0x989898" disabled2="true"  y="500"], Line: 1393, File: kill_saphir.ks
 [choice2 text1="まひ魔法を繰り出す" target1="*mahi" text2="炎魔法を繰り出す" target2="*honoo"], Line: 112, File: kill_ting.ks
 [choice2 text1="魔法学校の担任について" target1="*mahou" text2="悪魔について" target2="*akuma"], Line: 421, File: kill_ting.ks
-[choice2 text1="成績表を見せる" target1="*seiseki" text2="習った薬草学の話をする" target2="*yakusou"], Line: 612, File: kill_ting.ks
-[choice2 text1="うなずく" target1="yes" text2="・・・" target2="*no" y="500"], Line: 880, File: kill_ting.ks
+[choice2 text1="成績表を見せる" target1="*seiseki" text2="習った薬草学の話をする" target2="*yakusou"], Line: 611, File: kill_ting.ks
+[choice2 text1="うなずく" target1="yes" text2="・・・" target2="*no" y="500"], Line: 879, File: kill_ting.ks
 [choice2 text1="お話する" target1="*oha" text2="助言をもらう" target2="*zyo" y="500"], Line: 57, File: kupya.ks
 [choice2 text1="お話する" target1="*oha" text2="？？？" disabled2="true" graphic2="disabled" y="500"], Line: 61, File: kupya.ks
 [choice2 text1="うなずく" target1="*1" text2="・・・" target2="*2" y="500"], Line: 199, File: kupya.ks
 [choice2 text1="うなずく" target1="*yes" text2="・・・" target2="*no" y="500"], Line: 127, File: loop_Chapter1.ks
 [choice2 text1="協力する" target1="*suru" text2="協力しない" target2="*shinai" y="500"], Line: 192, File: loop_Chapter1.ks
-[choice2 text1="うなずく" target1="*suru_loop" text2="・・・" target2="*shinai_loop" y="500"], Line: 1162, File: loop_Chapter1.ks
-[choice2 text1="うなずく" target1="*tugi" text2="・・・" target2="*shinai_loop" y="500"], Line: 1279, File: loop_Chapter1.ks
-[choice2 text1="話す" target1="*hanasu" text2="話さない" target2="*hanasa" y="500"], Line: 1610, File: loop_Chapter1.ks
-[choice2 text1="トモダチが欲しい" target1="*a" text2="寂しい" target2="*a" y="500"], Line: 1822, File: loop_Chapter1.ks
+[choice2 text1="うなずく" target1="*suru_loop" text2="・・・" target2="*shinai_loop" y="500"], Line: 1163, File: loop_Chapter1.ks
+[choice2 text1="うなずく" target1="*tugi" text2="・・・" target2="*shinai_loop" y="500"], Line: 1280, File: loop_Chapter1.ks
+[choice2 text1="話す" target1="*hanasu" text2="話さない" target2="*hanasa" y="500"], Line: 1611, File: loop_Chapter1.ks
+[choice2 text1="トモダチが欲しい" target1="*a" text2="寂しい" target2="*a" y="500"], Line: 1824, File: loop_Chapter1.ks
 [choice2 text1="手を貸す" target1="*oko" text2="起こしてあげる" target2="*oko" ], Line: 141, File: loop_Chapter3.ks
 [choice2 text1="手を貸す" target1="*oko2" text2="起こしてあげる" target2="*oko2" ], Line: 656, File: loop_Chapter3.ks
 [choice2 text1="パートナーにする" target1="*to" text2="トモダチにする" target2="*to" y="500"], Line: 1202, File: loop_Chapter3.ks
@@ -110,10 +110,10 @@
 [choice2 text1="ガクの右手" target1="*right" text2="ガクの左手" target2="*left"], Line: 594, File: scenario_Gaku.ks
 [choice2 text1="［Overheat］" target1="*Overheat" text2="［Sleep］" target2="*Sleep" face="HeadUpDaisy"], Line: 1051, File: scenario_Gaku.ks
 [choice2 text1="ジュースをおごる" target1="*ju" text2="バリア魔法" target2="*bari"], Line: 1314, File: scenario_Gaku.ks
-[choice2 text1="うなずく" target1="*yes" text2="・・・" target2="*no" y=500], Line: 379, File: scenario_gauru.ks
-[choice2 text1="ジャンプ" target1="*jump" text2="しゃがむ" target2="*sya"], Line: 818, File: scenario_gauru.ks
-[choice2 text1="拘束魔法" target1="*ko" text2="トラウマ魔法" graphic2="black" target2="*to"], Line: 1645, File: scenario_gauru.ks
-[choice2 text1="拘束魔法" target1="*ko" text2="？？？" graphic2="black" disabled2="true"], Line: 1649, File: scenario_gauru.ks
+[choice2 text1="うなずく" target1="*yes" text2="・・・" target2="*no" y=500], Line: 380, File: scenario_gauru.ks
+[choice2 text1="ジャンプ" target1="*jump" text2="しゃがむ" target2="*sya"], Line: 819, File: scenario_gauru.ks
+[choice2 text1="拘束魔法" target1="*ko" text2="トラウマ魔法" graphic2="black" target2="*to"], Line: 1650, File: scenario_gauru.ks
+[choice2 text1="拘束魔法" target1="*ko" text2="？？？" graphic2="black" disabled2="true"], Line: 1654, File: scenario_gauru.ks
 [choice2 text1="服をひっぺがえす" target1="*fuku" text2="熱風魔法" target2="*ne"], Line: 103, File: scenario_ject.ks
 [choice2 text1="助ける" target1="*ru" text2="助けない" target2="*nai"], Line: 453, File: scenario_ject.ks
 [choice2 text1="拘束する" target1="kousoku" text2="くすぐり魔法" target2="*kusu"], Line: 694, File: scenario_ject.ks
@@ -165,10 +165,10 @@
 [choice2 text1="？？？" graphic1="disabled" disabled1="true" text2="？？？" graphic2="black" disabled2="true" y=500], Line: 953, File: scenario_Peter.ks
 [choice2 text1="真の名を呼ぶ" target1="*shin" text2="&tf.text2" target2="*kinki2" graphic2="kinki" color2="red" color_hover2="black"], Line: 1267, File: scenario_Peter.ks
 [choice2 text1="？？？" graphic1="disabled" disabled1="true" text2="&tf.text2" target2="*kinki2" graphic2="kinki" color2="red" color_hover2="black"], Line: 1271, File: scenario_Peter.ks
-[choice2 text1="甘酸っぱ魔法" target1="ama" text2="くさくさ魔法" target2="*kusa"], Line: 220, File: scenario_Ruby.ks
-[choice2 text1="上に浮遊する" target1="ue" text2="地面にしゃがむ" target2="*sya"], Line: 658, File: scenario_Ruby.ks
-[choice2 text1="コウモリ魔法" target1="kou" text2="挑発魔法" target2="*tyo"], Line: 875, File: scenario_Ruby.ks
-[choice2 text1="コウモリ魔法" target1="kou2" text2="挑発魔法" target2="*ue2"], Line: 1595, File: scenario_Ruby.ks
+[choice2 text1="甘酸っぱ魔法" target1="ama" text2="くさくさ魔法" target2="*kusa"], Line: 221, File: scenario_Ruby.ks
+[choice2 text1="上に浮遊する" target1="ue" text2="地面にしゃがむ" target2="*sya"], Line: 659, File: scenario_Ruby.ks
+[choice2 text1="コウモリ魔法" target1="kou" text2="挑発魔法" target2="*tyo"], Line: 876, File: scenario_Ruby.ks
+[choice2 text1="コウモリ魔法" target1="kou2" text2="挑発魔法" target2="*ue2"], Line: 1596, File: scenario_Ruby.ks
 [choice2 text1="ホタモチ貝" target1="*hota" text2="チミ貝" target2="*chibi"], Line: 164, File: scenario_runa.ks
 [choice2 text1="でびるんを渡す" target1="*ok" text2="フルーツを渡す" target2="*ng"], Line: 383, File: scenario_runa.ks
 [choice2 text1="ふりふり魔法" target1="*hu" text2="ぴちぴち魔法" target2="*se"], Line: 627, File: scenario_runa.ks
@@ -182,6 +182,6 @@
 [choice2 text1="うなずく" target1="yes" text2="・・・" target2="*no" y="500"], Line: 889, File: scenario_ting.ks
 [choice2 text1="契約する" target1="*yes" text2="契約しない" target2="*no" y=500], Line: 226, File: scene1.ks
 [choice2 text1="契約する" target1="*yes" text2="契約しない" target2="*no" graphic2="disabled" color2="0x989898" disabled2="true"  y=500], Line: 231, File: scene1.ks
-[choice2 text1="トモダチになろう" target1="*partner_" text2="結婚しよう" target2="*wedding_"], Line: 1120, File: tenkai.ks
+[choice2 text1="トモダチになろう" target1="*partner_" text2="結婚しよう" target2="*wedding_"], Line: 1116, File: tenkai.ks
 [choice2 text1="契約する" target1="*yes" text2="契約しない" target2="*no" y=500], Line: 228, File: _preview.ks
 [choice2 text1="契約する" target1="*yes" text2="契約しない" target2="*no" graphic2="disabled" color2="0x989898" disabled2="true"  y=500], Line: 233, File: _preview.ks

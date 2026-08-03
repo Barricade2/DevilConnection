@@ -33,7 +33,7 @@ tf.tipsList = sf.kill == 0 ? [
 f.kill_muumuu == 1 ? 'Я украду магическую силу в следующий раз...<br>У меня достаточно магической силы,<br>Но я не могу опуститься <span style="font-family:KaiseiDecol-Bold">до своего уровня</span>!' : 'У меня достаточно магической силы,<br>Чем больше, тем лучше...<br>Итак, кто следующая жертва?',
 f.kill_muumuu == 1 ? 'Опять неудача...<br>Черт, я раздражен...<br>На этот раз ты должен это сделать?' : 'Я украду магическую силу в следующий раз...<br>Я не могу опуститься <span style="font-family:KaiseiDecol-Bold">до своего уровня</span><br>Черт, я раздражен...',
 ]
-Line: 58, File: syoukan_init.ks
+Line: 60, File: syoukan_init.ks
 f.phrase = 'Этот существо мне больше не нужен!';
 Line: 76, File: syoukan.ks
 f.phrase = 'Как-то всё расплывчато…<br>Плохо видно…';
@@ -219,7 +219,7 @@ Line: 97, File: Devil_Chapter4.ks
 [tb_ptext_show  x="170"  y="255"  size="33"  color="0xffffff"  time="500"  anim="false"  face="craftmincho"  text="&tf.endData.phrase"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
 Line: 61, File: end.ks
 [tb_ptext_show  x="505"  y="414"  size="34"  color="0x5da3ad"  time="500"  text="С&nbsp;тобой&nbsp;одни&nbsp;хлопоты"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="false"  in_effect="fadeInDown"  out_effect="flipOutX"  ]
-Line: 1755, File: loop_Chapter4.ks
+Line: 1756, File: loop_Chapter4.ks
 [tb_ptext_show  x="464"  y="95"  size="34"  color="0x5da3ad"  time="500"  text="Я&nbsp;хочу,&nbsp;чтобы&nbsp;ты&nbsp;обнял&nbsp;меня..."  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
 Line: 1068, File: mp_kill.ks
 [tb_ptext_show  x="300"  y="95"  size="34"  color="0x5da3ad"  time="500"  text="Того&nbsp;тебя,&nbsp;которого&nbsp;я&nbsp;не&nbsp;мог&nbsp;спасти,&nbsp;всегда&nbsp;заботили&nbsp;только&nbsp;демоны"  anim="true"  face="Yawamin"  edge="0xffffff"  shadow="undefined"  fadeout="false"  wait="true"  in_effect="fadeInDown"  out_effect="fadeOutDown"  ]
@@ -273,9 +273,9 @@ Line: 576, File: syoukan.ks
 [tb_ptext_show  x="85"  y="114"  size="33"  color="0xffffff"  time="50"  anim="false"  face="craftmincho"  text="С&nbsp;этим&nbsp;типом&nbsp;коннект...<br>сделаем~?"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
 Line: 596, File: syoukan.ks
 [tb_ptext_show  x="89"  y="95"  size="33"  color="0xffffff"  time="0"  anim="false"  face="craftmincho"  text="Какой&nbsp;приятный&nbsp;звук~<br>Мое&nbsp;MP&nbsp;немного&nbsp;увеличилось!<br>Только&nbsp;из-за&nbsp;"увеличилось"... вот так!"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
-Line: 775, File: syoukan.ks
+Line: 776, File: syoukan.ks
 [tb_ptext_show  x="85"  y="129"  size="33"  color="0xffffff"  time="0"  anim="false"  face="craftmincho"  text="Даже&nbsp;если&nbsp;ты&nbsp;будешь&nbsp;играть&nbsp;снова&nbsp;и&nbsp;снова,&nbsp;это&nbsp;не&nbsp;сработает.<br>Сделай&nbsp;это&nbsp;позже."  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
-Line: 783, File: syoukan.ks
+Line: 784, File: syoukan.ks
 [tb_ptext_show  x="92"  y="96"  size="33"  color="0xffffff"  time="100"  anim="false"  face="craftmincho"  text="Вы&nbsp;закончили&nbsp;с&nbsp;покупками?<br>Когда&nbsp;призовёте&nbsp;3&nbsp;питомца,<br>Давайте&nbsp;съедим&nbsp;вкусняшку!"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
 Line: 23, File: syoukan_bell.ks
 [tb_ptext_show  x="92"  y="96"  size="33"  color="0xffffff"  time="100"  anim="false"  face="craftmincho"  text="Хаа&nbsp;хаа...&nbsp;Еще&nbsp;больше&nbsp;с<br>этими&nbsp;ребятами&nbsp;коннект&nbsp;<br>и&nbsp;отнимем&nbsp;магию...!&nbsp;"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
@@ -297,7 +297,7 @@ Line: 179, File: syoukan_Devil.ks
 [tb_ptext_show  x="85"  y="114"  size="33"  color="0xffffff"  time="50"  anim="false"  face="KaiseiDecol-Bold"  text="Итак!&nbsp;Коннект...&nbsp;<br>сделаем~?"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
 Line: 199, File: syoukan_Devil.ks
 [tb_ptext_show  x="85"  y="129"  size="33"  color="0xffffff"  time="50"  anim="false"  face="KaiseiDecol-Bold"  text="&tf.tapPhrase[f.syoukanDevilTap]"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
-Line: 403, File: syoukan_Devil.ks
+Line: 406, File: syoukan_Devil.ks
 [tb_ptext_show  name="syoukan_devi_phrase"  x="92"  y="96"  size="33"  color="0xffffff"  time="100"  anim="false"  face="craftmincho"  text="&tf.tipsList[f.tips++%tf.tipsList.length]"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
 Line: 21, File: syoukan_k.ks
 [tb_ptext_show  name="syoukan_devi_phrase"  x="85"  y="114"  size="33"  color="0xffffff"  time="100"  anim="false"  face="craftmincho"  text="・・・"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
@@ -311,31 +311,31 @@ Line: 116, File: syoukan_k.ks
 [tb_ptext_show  x="85"  y="129"  size="33"  color="0xffffff"  time="0"  anim="false"  face="craftmincho"  text="&tf.crownPhases[f.crown].phrase"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
 Line: 229, File: syoukan_k.ks
 [tb_ptext_show  x="85"  y="129"  size="33"  color="0xffffff"  time="0"  anim="false"  face="craftmincho"  text="&tf.sawaruPhases[f.sawaru].phrase"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
-Line: 288, File: syoukan_k.ks
+Line: 289, File: syoukan_k.ks
 [tb_ptext_show  x="85"  y="129"  size="33"  color="0xffffff"  time="0"  anim="false"  face="craftmincho"  text="&tf.mimiPhases[f.mimi].phrase"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
-Line: 351, File: syoukan_k.ks
+Line: 352, File: syoukan_k.ks
 [tb_ptext_show  x="85"  y="129"  size="33"  color="0xffffff"  time="0"  anim="false"  face="craftmincho"  text="&tf.tunoPhases[f.tuno].phrase"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
-Line: 448, File: syoukan_k.ks
+Line: 449, File: syoukan_k.ks
 [tb_ptext_show  x="85"  y="129"  size="33"  color="0xffffff"  time="0"  anim="false"  face="craftmincho"  text="&tf.tunoPhases[f.tuno].phrase"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
-Line: 481, File: syoukan_k.ks
+Line: 482, File: syoukan_k.ks
 [tb_ptext_show  x="85"  y="114"  size="33"  color="0xffffff"  time="0"  anim="false"  face="craftmincho"  text="&tf.atamaPhases[f.atama].phrase"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
-Line: 538, File: syoukan_k.ks
+Line: 539, File: syoukan_k.ks
 [tb_ptext_show  x="85"  y="129"  size="33"  color="0xffffff"  time="0"  anim="false"  face="craftmincho"  text="Не&nbsp;трогай."  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
-Line: 565, File: syoukan_k.ks
+Line: 566, File: syoukan_k.ks
 [tb_ptext_show  x="85"  y="129"  size="33"  color="0xffffff"  time="0"  anim="false"  face="craftmincho"  text="Ха…&nbsp;Я&nbsp;не&nbsp;сплю!"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
-Line: 591, File: syoukan_k.ks
+Line: 592, File: syoukan_k.ks
 [tb_ptext_show  x="84"  y="119"  size="33"  color="0xffffff"  time="50"  anim="false"  face="craftmincho"  text="Разве&nbsp;не&nbsp;понятно,&nbsp;что&nbsp;это&nbsp;невозможно?<br>Возьми&nbsp;что-нибудь&nbsp;другое."  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
-Line: 655, File: syoukan_k.ks
+Line: 656, File: syoukan_k.ks
 [tb_ptext_show  x="85"  y="129"  size="33"  color="0xffffff"  time="50"  anim="false"  face="craftmincho"  text="Разве&nbsp;все&nbsp;уже&nbsp;не&nbsp;закончилось?"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
-Line: 671, File: syoukan_k.ks
+Line: 672, File: syoukan_k.ks
 [tb_ptext_show  x="85"  y="114"  size="33"  color="0xffffff"  time="50"  anim="false"  face="craftmincho"  text="Может,&nbsp;выкачаем&nbsp;магию&nbsp;из&nbsp;этого…<br>Силой?"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
-Line: 691, File: syoukan_k.ks
+Line: 692, File: syoukan_k.ks
 [tb_ptext_show  x="84"  y="115"  size="33"  color="0xffffff"  time="0"  anim="false"  face="craftmincho"  text="Тихий,&nbsp;еле&nbsp;слышный&nbsp;звук…<br>Мое&nbsp;MP&nbsp;немного&nbsp;увеличилось."  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
-Line: 864, File: syoukan_k.ks
+Line: 865, File: syoukan_k.ks
 [tb_ptext_show  x="83"  y="118"  size="33"  color="0xffffff"  time="0"  anim="false"  face="craftmincho"  text="Даже&nbsp;если&nbsp;ты&nbsp;подуешь&nbsp;много&nbsp;раз,&nbsp;эффекта&nbsp;не&nbsp;будет.<br>Попробуй&nbsp;позже,&nbsp;когда&nbsp;пройдет&nbsp;время."  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
-Line: 872, File: syoukan_k.ks
+Line: 873, File: syoukan_k.ks
 [tb_ptext_show  x="89"  y="118"  size="33"  color="0xffffff"  time="0"  anim="false"  face="craftmincho"  text="Мой&nbsp;злой&nbsp;глаз&nbsp;сияет!<br>Давай&nbsp;сделаем&nbsp;это!"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
-Line: 913, File: syoukan_k.ks
+Line: 914, File: syoukan_k.ks
 [tb_ptext_show  x="91"  y="139"  size="33"  color="0xffffff"  time="100"  anim="false"  face="craftmincho"  text="Что&nbsp;такое&nbsp;в&nbsp;такое&nbsp;время…"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]
 Line: 5, File: syoukan_nezeru.ks
 [tb_ptext_show  x="100"  y="106"  size="36"  color="0xffffff"  time="100"  anim="false"  face="craftmincho"  text="Эй…!?&nbsp;<br>Не&nbsp;влез&nbsp;ли&nbsp;ты&nbsp;сюда&nbsp;самовольно,&nbsp;а?!"  edge="undefined"  shadow="undefined"  fadeout="true"  wait="false"  in_effect="fadeInDown"  out_effect="fadeOutUp"  ]

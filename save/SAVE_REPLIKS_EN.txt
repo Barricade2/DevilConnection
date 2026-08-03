@@ -732,16 +732,79 @@ YA:
 ""
 #①
 ▶魔界の七大悪魔◀[p]
-魔界軍を総べる憤怒の大将　サタン[p]
-[font face="KaiseiDecol-Bold"]傲[resetfont]慢の悪魔　ルシファー[p]
-暴食の蝿　ベルゼブブ[p]
-嫉妬に燃える蒼き炎　レヴィアタン[p]
-[ruby text="わざわい"]禍の招き猫　強欲のマモン[p]
-魔界の天使　色欲のアスモデウス[p]
-冬眠せし怠惰の　ベルフェゴール[p]
 
 ""
 Line: 147
+RU:
+NULL
+File: Chapter2.ks
+
+YA:
+""
+魔界軍を総べる憤怒の大将　サタン[p]
+
+""
+Line: 153
+RU:
+NULL
+File: Chapter2.ks
+
+YA:
+""
+[font face="KaiseiDecol-Bold"]傲[resetfont]慢の悪魔　ルシファー[p]
+
+""
+Line: 156
+RU:
+NULL
+File: Chapter2.ks
+
+YA:
+""
+暴食の蝿　ベルゼブブ[p]
+
+""
+Line: 160
+RU:
+NULL
+File: Chapter2.ks
+
+YA:
+""
+嫉妬に燃える蒼き炎　レヴィアタン[p]
+
+""
+Line: 164
+RU:
+NULL
+File: Chapter2.ks
+
+YA:
+""
+[ruby text="わざわい"]禍の招き猫　強欲のマモン[p]
+
+""
+Line: 168
+RU:
+NULL
+File: Chapter2.ks
+
+YA:
+""
+魔界の天使　色欲のアスモデウス[p]
+
+""
+Line: 172
+RU:
+NULL
+File: Chapter2.ks
+
+YA:
+""
+冬眠せし怠惰の　ベルフェゴール[p]
+
+""
+Line: 176
 RU:
 NULL
 File: Chapter2.ks
@@ -754,7 +817,7 @@ YA:
 下級悪魔はニンニクが苦手とするが、[r]高等な大悪魔にはそれは効かない。[p]
 
 ""
-Line: 164
+Line: 185
 RU:
 NULL
 File: Chapter2.ks
@@ -765,7 +828,7 @@ YA:
 ネゼルの本　▶悪魔の力[font size=28]～名前と魂の深い結びつき～[resetfont]◀[r]
 
 ""
-Line: 175
+Line: 196
 RU:
 NULL
 File: Chapter2.ks
@@ -780,7 +843,7 @@ YA:
 悪魔として転生させられるなどといった[r]大きな代償を背負うことになる[p]
 
 ""
-Line: 207
+Line: 228
 RU:
 NULL
 File: Chapter2.ks
@@ -794,7 +857,7 @@ YA:
 名前を当てられた悪魔は契約者に[r]絶対服従しなければならない。そして…[p]
 
 ""
-Line: 221
+Line: 242
 RU:
 NULL
 File: Chapter2.ks
@@ -805,7 +868,7 @@ YA:
 [font size=50]おい！[resetfont][p]
 
 ""
-Line: 237
+Line: 258
 RU:
 NULL
 File: Chapter2.ks
@@ -816,7 +879,7 @@ YA:
 [if exp="f.ne == 1]オレサマの言った通り、大人しく本読んでんのな[else]ずいぶん集中して読んでるじゃん[r]優等生アピールか？[endif][p]
 
 ""
-Line: 265
+Line: 286
 RU:
 NULL
 File: Chapter2.ks
@@ -827,7 +890,7 @@ YA:
 [if exp="f.end_complete == 1"]そんなことより[else]それより[endif]みろよこれ。玄関に笛が落ちてたぞ。[r][ruby text="ま"]魔[ruby text="てき"]笛だよ！ま・て・き！[p]
 
 ""
-Line: 284
+Line: 305
 RU:
 NULL
 File: Chapter2.ks
@@ -838,7 +901,7 @@ YA:
 何かわからんのかぁ？[r]吹けば魔力が回復するっつー珍しい代物だよ[p]
 
 ""
-Line: 289
+Line: 310
 RU:
 NULL
 File: Chapter2.ks
@@ -849,7 +912,7 @@ YA:
 だがもう使い捨てられて[ruby text="ま"]魔[ruby text="てき"]笛というよりただの笛だな…[r]"[font color=0xEC6FC5 bold=true]フェ[resetfont]"ってへんな音鳴るし。[p]
 
 ""
-Line: 294
+Line: 315
 RU:
 NULL
 File: Chapter2.ks
@@ -861,7 +924,7 @@ YA:
 
 
 ""
-Line: 301
+Line: 322
 RU:
 NULL
 File: Chapter2.ks
@@ -872,7 +935,7 @@ YA:
 ところでよ[delay speed=100]・・・[resetdelay][p]
 
 ""
-Line: 311
+Line: 332
 RU:
 NULL
 File: Chapter2.ks
@@ -884,7 +947,7 @@ YA:
 
 
 ""
-Line: 324
+Line: 345
 RU:
 NULL
 File: Chapter2.ks
@@ -896,7 +959,7 @@ YA:
 
 
 ""
-Line: 332
+Line: 353
 RU:
 NULL
 File: Chapter2.ks
@@ -908,7 +971,7 @@ YA:
 そやつは飯食ってるだけで魔力が[r]回収できて羨ましいんだよなぁ…[p]
 
 ""
-Line: 339
+Line: 360
 RU:
 NULL
 File: Chapter2.ks
@@ -920,7 +983,7 @@ YA:
 
 
 ""
-Line: 346
+Line: 367
 RU:
 NULL
 File: Chapter2.ks
@@ -932,7 +995,7 @@ YA:
 そんなこんなで何だかんだ[r]おみゃーに助けられてるからぁ…[p]
 
 ""
-Line: 353
+Line: 374
 RU:
 NULL
 File: Chapter2.ks
@@ -943,7 +1006,7 @@ YA:
 今夜は特別に、ご所望の食いモンを出してやるよ！[r]ほれ…[wait time=100]何が食いたいか言ってみろ[p]
 
 ""
-Line: 361
+Line: 382
 RU:
 NULL
 File: Chapter2.ks
@@ -955,7 +1018,7 @@ YA:
 
 
 ""
-Line: 370
+Line: 391
 RU:
 NULL
 File: Chapter2.ks
@@ -966,7 +1029,7 @@ YA:
 くっくっく[delay speed=100]・・・[resetdelay]さてはおみゃー[r]ワルいことしたことないなァ？[p]
 
 ""
-Line: 379
+Line: 400
 RU:
 NULL
 File: Chapter2.ks
@@ -977,7 +1040,7 @@ YA:
 オレサマが特別に伝授してやるよッ！[p]
 
 ""
-Line: 387
+Line: 408
 RU:
 NULL
 File: Chapter2.ks
@@ -988,7 +1051,7 @@ YA:
 [ruby text="⠀"]深夜にうみゃーもんを食べる[ruby text="はい"]背[ruby text="とく"]徳[ruby text="かん"]感たるやぁッ！[p]
 
 ""
-Line: 398
+Line: 419
 RU:
 NULL
 File: Chapter2.ks
@@ -1000,7 +1063,7 @@ YA:
 
 
 ""
-Line: 409
+Line: 430
 RU:
 NULL
 File: Chapter2.ks
@@ -1012,7 +1075,7 @@ YA:
 
 
 ""
-Line: 421
+Line: 442
 RU:
 NULL
 File: Chapter2.ks
@@ -1024,7 +1087,7 @@ YA:
 
 
 ""
-Line: 431
+Line: 452
 RU:
 NULL
 File: Chapter2.ks
@@ -1035,7 +1098,7 @@ YA:
 んえ？　甘酸っぱいラズベリーパイに[r]ニンニクマシマシラーメン・・・？[p]
 
 ""
-Line: 445
+Line: 466
 RU:
 NULL
 File: Chapter2.ks
@@ -1046,7 +1109,7 @@ YA:
 [font size=50]おみゃー！わかってんなー！[resetfont][r]まさかオレサマと好みが一緒とは[p]
 
 ""
-Line: 453
+Line: 474
 RU:
 NULL
 File: Chapter2.ks
@@ -1057,7 +1120,7 @@ YA:
 ただしあまり調子に乗るな？[r][font size=50]ひとつに絞るがよい！[resetfont][wait time=500]
 
 ""
-Line: 459
+Line: 480
 RU:
 NULL
 File: Chapter2.ks
@@ -1068,7 +1131,7 @@ YA:
 ほーれ！[wait time=100]早速盗んできてやったぜー[r][font size=45][ruby text="⠀"]深夜の[ruby text="はい"]背[ruby text="とく"]徳ニンニクマシマシラーメン！[resetfont][p]
 
 ""
-Line: 517
+Line: 538
 RU:
 NULL
 File: Chapter2.ks
@@ -1080,7 +1143,7 @@ YA:
 
 
 ""
-Line: 522
+Line: 543
 RU:
 NULL
 File: Chapter2.ks
@@ -1094,7 +1157,7 @@ YA:
 
 
 ""
-Line: 528
+Line: 549
 RU:
 NULL
 File: Chapter2.ks
@@ -1106,7 +1169,7 @@ YA:
 
 
 ""
-Line: 538
+Line: 559
 RU:
 NULL
 File: Chapter2.ks
@@ -1117,7 +1180,7 @@ YA:
 [delay speed=200]・・・・・・[resetdelay][p]
 
 ""
-Line: 544
+Line: 565
 RU:
 NULL
 File: Chapter2.ks
@@ -1131,7 +1194,7 @@ YA:
 
 
 ""
-Line: 553
+Line: 574
 RU:
 NULL
 File: Chapter2.ks
@@ -1143,7 +1206,7 @@ YA:
 
 
 ""
-Line: 561
+Line: 582
 RU:
 NULL
 File: Chapter2.ks
@@ -1156,7 +1219,7 @@ YA:
 
 
 ""
-Line: 575
+Line: 596
 RU:
 NULL
 File: Chapter2.ks
@@ -1169,7 +1232,7 @@ YA:
 
 
 ""
-Line: 584
+Line: 605
 RU:
 NULL
 File: Chapter2.ks
@@ -1182,7 +1245,7 @@ YA:
 
 
 ""
-Line: 598
+Line: 619
 RU:
 NULL
 File: Chapter2.ks
@@ -1195,7 +1258,7 @@ YA:
 
 
 ""
-Line: 605
+Line: 626
 RU:
 NULL
 File: Chapter2.ks
@@ -1208,7 +1271,7 @@ YA:
 
 
 ""
-Line: 614
+Line: 635
 RU:
 NULL
 File: Chapter2.ks
@@ -1219,7 +1282,7 @@ YA:
 なんだぁ？この話[p]
 
 ""
-Line: 631
+Line: 652
 RU:
 NULL
 File: Chapter2.ks
@@ -1231,7 +1294,7 @@ YA:
 
 
 ""
-Line: 657
+Line: 678
 RU:
 NULL
 File: Chapter2.ks
@@ -1242,7 +1305,7 @@ YA:
 …この“泣いた赤鬼”っつー絵本[p]
 
 ""
-Line: 664
+Line: 685
 RU:
 NULL
 File: Chapter2.ks
@@ -1253,7 +1316,7 @@ YA:
 村人と仲良くなりたい赤鬼の為に[r]そのダチの青鬼が悪役を演じることに徹する…[p]
 
 ""
-Line: 669
+Line: 690
 RU:
 NULL
 File: Chapter2.ks
@@ -1264,7 +1327,7 @@ YA:
 結果その策は成功したが、悪役のレッテルを貼られた青鬼は[r]その村にいられず赤鬼の元から姿を消したんだとよ…[p]
 
 ""
-Line: 674
+Line: 695
 RU:
 NULL
 File: Chapter2.ks
@@ -1275,7 +1338,7 @@ YA:
 …何で青鬼は赤鬼のために[r]そんなことができたんだろうな [p]
 
 ""
-Line: 679
+Line: 700
 RU:
 NULL
 File: Chapter2.ks
@@ -1286,7 +1349,7 @@ YA:
 どうせ赤鬼の日々の態度にウンザリしてて[r]離れられて清々したんじゃねーの？[p]
 
 ""
-Line: 685
+Line: 706
 RU:
 NULL
 File: Chapter2.ks
@@ -1298,7 +1361,7 @@ YA:
 
 
 ""
-Line: 690
+Line: 711
 RU:
 NULL
 File: Chapter2.ks
@@ -2764,7 +2827,7 @@ YA:
 #ネオでびるん
 
 ""
-Line: 51
+Line: 55
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -2776,7 +2839,7 @@ YA:
 
 
 ""
-Line: 56
+Line: 60
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -2787,7 +2850,7 @@ YA:
 でびくんに話を聞いてもらうのです！そして[r]触れて、嗅いで、味わって。五感で思い出して欲しいのです[p]
 
 ""
-Line: 63
+Line: 67
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -2799,7 +2862,7 @@ YA:
 
 
 ""
-Line: 69
+Line: 73
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -2810,7 +2873,7 @@ YA:
 [quake_text]たかが3日程度を共にしただけだろ。[r]ケッ、笑わせてくれる…見せてもらおうではないか[free_quake_text][p]
 
 ""
-Line: 76
+Line: 80
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -2822,7 +2885,7 @@ YA:
 
 
 ""
-Line: 82
+Line: 86
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -2832,7 +2895,7 @@ YA:
 #ネオでびるん
 
 ""
-Line: 103
+Line: 107
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -2843,7 +2906,7 @@ YA:
 [quake_text]ふん、こやつらが何がしたいのかさっぱりだぜ[free_quake_text][p]
 
 ""
-Line: 115
+Line: 119
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -2854,7 +2917,7 @@ YA:
 [quake_text]・・・さてはオレサマのことおちょくってんのか？[free_quake_text][p]
 
 ""
-Line: 121
+Line: 125
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -2865,7 +2928,7 @@ YA:
 [quake_text]ちょ、おい！オレサマの心ん中[r]勝手に覗いてんじゃねーよ！[free_quake_text][p]
 
 ""
-Line: 130
+Line: 134
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -2875,7 +2938,7 @@ YA:
 #ネオでびるん
 
 ""
-Line: 142
+Line: 146
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -2886,7 +2949,7 @@ YA:
 [quake_text]相変わらず何考えてるのか[r]わからんマヌケ面しやがって[free_quake_text][p]
 
 ""
-Line: 154
+Line: 158
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -2897,7 +2960,7 @@ YA:
 [quake_text]どうせ変なコト考えてんだろ！[r]おみゃーの薄汚れた本心暴いてやる！[free_quake_text][p]
 
 ""
-Line: 160
+Line: 164
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -2908,7 +2971,7 @@ YA:
 [quake_text]・・・[free_quake_text][p]
 
 ""
-Line: 166
+Line: 170
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -2919,7 +2982,7 @@ YA:
 [quake_text]・・・・・・[free_quake_text][p]
 
 ""
-Line: 172
+Line: 176
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -2930,7 +2993,7 @@ YA:
 [quake_text]お、オレサマを助けたいだと！？[free_quake_text][p]
 
 ""
-Line: 185
+Line: 189
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -2941,7 +3004,7 @@ YA:
 [quake_text]・・・た[free_quake_text][p]
 
 ""
-Line: 191
+Line: 195
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -2952,7 +3015,7 @@ YA:
 [quake_text]助けたいのなら[r]オレサマの事なんかほっとけよ[free_quake_text][p]
 
 ""
-Line: 197
+Line: 201
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -2962,7 +3025,7 @@ YA:
 #ネオでびるん
 
 ""
-Line: 209
+Line: 213
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -2973,7 +3036,7 @@ YA:
 [ruby text="⠀"][quake_text]オレサマの威厳を[ruby text="こ"]誇[ruby text="じ"]示できる[r]またとないチャンスなんだよ[free_quake_text][p]
 
 ""
-Line: 221
+Line: 225
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -2984,7 +3047,7 @@ YA:
 [quake_text]なのに、ここまで来たのに・・・[r]邪魔しやがってェ・・・[free_quake_text][p]
 
 ""
-Line: 226
+Line: 230
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -2995,7 +3058,7 @@ YA:
 [quake_text][font size=50]い、今に見てろ！[resetfont][r]オレサマの新の力、見せつけてやるからな[free_quake_text][p]
 
 ""
-Line: 232
+Line: 236
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3006,7 +3069,7 @@ YA:
 [quake_text][font size=50]だぎゃあぁあぁ！[r]どこ触ってんだてみゃー！[resetfont][free_quake_text][p]
 
 ""
-Line: 272
+Line: 276
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3016,7 +3079,7 @@ YA:
 #クピャドエル
 
 ""
-Line: 277
+Line: 281
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3028,7 +3091,7 @@ YA:
 
 
 ""
-Line: 300
+Line: 304
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3039,7 +3102,7 @@ YA:
 [quake_text][delay speed=100][font size=50]オレサマのこと[r]コケにしやがってェ・・・[resetdelay][resetfont][free_quake_text][p]
 
 ""
-Line: 309
+Line: 313
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3051,7 +3114,7 @@ YA:
 
 
 ""
-Line: 315
+Line: 319
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3062,7 +3125,7 @@ YA:
 [quake_text][font size=75]ふぎゃあぁあぁあっ！[resetfont][free_quake_text][p]
 
 ""
-Line: 336
+Line: 340
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3072,7 +3135,7 @@ YA:
 #クピャドエル
 
 ""
-Line: 343
+Line: 347
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3084,7 +3147,7 @@ YA:
 
 
 ""
-Line: 367
+Line: 371
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3096,7 +3159,7 @@ YA:
 
 
 ""
-Line: 374
+Line: 378
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3107,7 +3170,7 @@ YA:
 それにしてもきれいな感情オーラですねぇ～[r]やっぱツノをいじめられるのが好きなんですね[p]
 
 ""
-Line: 381
+Line: 385
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3118,7 +3181,7 @@ YA:
 [quake_text][font size=75]たわけ！[resetfont][free_quake_text][p]
 
 ""
-Line: 389
+Line: 393
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3129,7 +3192,7 @@ YA:
 [quake_text][font size=50]いでえええええ！てみゃー！[r]頭に穴空くくらいの勢いだぞ！[resetfont][free_quake_text][p]
 
 ""
-Line: 415
+Line: 419
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3140,7 +3203,7 @@ YA:
 [quake_text][font size=50]いでえええええ！てみゃー！[r]そこは反則だろボケナスァ！[resetfont][free_quake_text][p]
 
 ""
-Line: 437
+Line: 441
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3150,7 +3213,7 @@ YA:
 #クピャドエル
 
 ""
-Line: 444
+Line: 448
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3162,7 +3225,7 @@ YA:
 
 
 ""
-Line: 467
+Line: 471
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3173,7 +3236,7 @@ YA:
 [quake_text][delay speed=100][font size=50]オレサマのこと[r]コケにしやがってェ・・・[resetdelay][resetfont][free_quake_text][p]
 
 ""
-Line: 476
+Line: 480
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3185,7 +3248,7 @@ YA:
 
 
 ""
-Line: 482
+Line: 486
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3195,7 +3258,7 @@ YA:
 #ネオでびるん
 
 ""
-Line: 504
+Line: 508
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3206,7 +3269,7 @@ YA:
 [quake_text]常時邪眼を開眼するのは[r]やはり疲れるな…[free_quake_text][p]
 
 ""
-Line: 515
+Line: 519
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3217,7 +3280,7 @@ YA:
 [quake_text]さっきまで感覚が薄れていたのに…[r]あやつらのせいで今は全ての刺激に敏感だ、くそっ…[free_quake_text][p]
 
 ""
-Line: 520
+Line: 524
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3229,7 +3292,7 @@ YA:
 
 
 ""
-Line: 528
+Line: 532
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3239,7 +3302,7 @@ YA:
 #ネオでびるん
 
 ""
-Line: 541
+Line: 545
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3250,7 +3313,7 @@ YA:
 [quake_text]そういえばさっき邪眼を開眼するのは[r]疲れると言ったが・・・[free_quake_text][p]
 
 ""
-Line: 553
+Line: 557
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3261,7 +3324,7 @@ YA:
 [quake_text]今まで面倒くさがって邪眼サーチの時にしか[r]開けてなかっただけで特に深い意味は無いからな！[free_quake_text][p]
 
 ""
-Line: 559
+Line: 563
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3272,7 +3335,7 @@ YA:
 [quake_text]なんせ下等生物の心象なんて…[r]見るに値しない…からな……[free_quake_text][p]
 
 ""
-Line: 564
+Line: 568
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3282,7 +3345,7 @@ YA:
 #ネオでびるん
 
 ""
-Line: 576
+Line: 580
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3293,7 +3356,7 @@ YA:
 [quake_text]あやつは裏切った、ずっとそばに[r]居たのに、オレサマのことを嫌っていた[free_quake_text][p]
 
 ""
-Line: 588
+Line: 592
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3304,7 +3367,7 @@ YA:
 [quake_text]…だからオレサマに心を読まれることを[r]極端に拒んでいたのであろう[free_quake_text][p]
 
 ""
-Line: 593
+Line: 597
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3315,7 +3378,7 @@ YA:
 [quake_text]心なんて読めても…[r]結局…悲しくなるだけだ[free_quake_text][p]
 
 ""
-Line: 598
+Line: 602
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3326,7 +3389,7 @@ YA:
 [quake_text]…あーぁ。変に意識して嫌なこと[r]思い出しちまったな[free_quake_text][p]
 
 ""
-Line: 604
+Line: 608
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3338,7 +3401,7 @@ YA:
 
 
 ""
-Line: 612
+Line: 616
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3349,7 +3412,7 @@ YA:
 [quake_text][font size=75]げひゃははははははは！！[resetfont][free_quake_text][p]
 
 ""
-Line: 654
+Line: 658
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3359,7 +3422,7 @@ YA:
 #クピャドエル
 
 ""
-Line: 661
+Line: 665
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3372,7 +3435,7 @@ YA:
 
 
 ""
-Line: 684
+Line: 688
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3383,7 +3446,7 @@ YA:
 [quake_text][font size=75]ふぎゃはっ！や、やめ！[r]やめ！ぎゃははは！[resetfont][free_quake_text][p]
 
 ""
-Line: 693
+Line: 697
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3394,7 +3457,7 @@ YA:
 [quake_text]はぁ・・・ふぅ・・・[free_quake_text][p]
 
 ""
-Line: 700
+Line: 704
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3405,7 +3468,7 @@ YA:
 ずっとワキが無防備ですよう？[p]
 
 ""
-Line: 706
+Line: 710
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3416,7 +3479,7 @@ YA:
 [quake_text]そりゃ身体はデカく見せた方が[r]かっこいいからに決まってんだろ！[free_quake_text][p]
 
 ""
-Line: 712
+Line: 716
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3428,7 +3491,7 @@ YA:
 
 
 ""
-Line: 718
+Line: 722
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3439,7 +3502,7 @@ YA:
 ワタクシも[emb exp="f.name"]さんも[r]ありのままのでびくんが大好きなんですよぅ[p]
 
 ""
-Line: 725
+Line: 729
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3451,7 +3514,7 @@ YA:
 
 
 ""
-Line: 731
+Line: 735
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3462,7 +3525,7 @@ YA:
 [quake_text]・・・なにを今更[free_quake_text][p]
 
 ""
-Line: 738
+Line: 742
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3472,7 +3535,7 @@ YA:
 #クピャドエル
 
 ""
-Line: 762
+Line: 766
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3484,7 +3547,7 @@ YA:
 
 
 ""
-Line: 790
+Line: 794
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3495,7 +3558,7 @@ YA:
 [quake_text][font size=50]どこ撫でてんだよ[r]ガキ扱いしやがって・・・[resetfont][free_quake_text][p]
 
 ""
-Line: 797
+Line: 801
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3507,7 +3570,7 @@ YA:
 
 
 ""
-Line: 806
+Line: 810
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3518,7 +3581,7 @@ YA:
 [quake_text]そうやって[r]オレサマのことをコケにする[free_quake_text][p]
 
 ""
-Line: 815
+Line: 819
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3529,7 +3592,7 @@ YA:
 ・・・でびくん[p]
 
 ""
-Line: 821
+Line: 825
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3539,7 +3602,7 @@ YA:
 #クピャドエル
 
 ""
-Line: 837
+Line: 841
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3551,7 +3614,7 @@ YA:
 
 
 ""
-Line: 865
+Line: 869
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3562,7 +3625,7 @@ YA:
 [quake_text][font size=50]頭なんて撫でるな[r]ガキ扱いしやがって・・・[resetfont][free_quake_text][p]
 
 ""
-Line: 872
+Line: 876
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3574,7 +3637,7 @@ YA:
 
 
 ""
-Line: 881
+Line: 885
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3585,7 +3648,7 @@ YA:
 [quake_text]そうやって[r]オレサマのことをコケにする[free_quake_text][p]
 
 ""
-Line: 890
+Line: 894
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3596,7 +3659,7 @@ YA:
 ・・・でびくん[p]
 
 ""
-Line: 896
+Line: 900
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3607,7 +3670,7 @@ YA:
 [quake_text]・・・ッ[free_quake_text][p]
 
 ""
-Line: 905
+Line: 909
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3618,7 +3681,7 @@ YA:
 [quake_text][delay speed=100]触んなっ・・・触んなよ・・・・・・[free_quake_text][resetdelay][p]
 
 ""
-Line: 911
+Line: 915
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3629,7 +3692,7 @@ YA:
 [quake_text][delay speed=100]気持ちが・・・[r]変になるから[free_quake_text][resetdelay][p]
 
 ""
-Line: 919
+Line: 923
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3640,7 +3703,7 @@ YA:
 でびくんの心の動揺を感じます[p]
 
 ""
-Line: 925
+Line: 929
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3651,7 +3714,7 @@ YA:
 そうだ！[emb exp="f.name"]さん[r]でびくんの好きなアレ、あげましょう！[p]
 
 ""
-Line: 933
+Line: 937
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3661,7 +3724,7 @@ YA:
 #ネオでびるん
 
 ""
-Line: 953
+Line: 957
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3672,7 +3735,7 @@ YA:
 [quake_text]すごいって言えよ。讃えろよ。[r]オレサマはな…やればできるんだぞ[free_quake_text][p]
 
 ""
-Line: 965
+Line: 969
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3683,7 +3746,7 @@ YA:
 [quake_text]見たか！魔界のやつらめ！クフフ！[free_quake_text][p]
 
 ""
-Line: 971
+Line: 975
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3694,7 +3757,7 @@ YA:
 [quake_text]フフ・・・[free_quake_text][p]
 
 ""
-Line: 977
+Line: 981
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3704,7 +3767,7 @@ YA:
 #ネオでびるん
 
 ""
-Line: 989
+Line: 993
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3715,7 +3778,7 @@ YA:
 [quake_text]このあと・・・[r]どうなっちまうんだろな[free_quake_text][p]
 
 ""
-Line: 1001
+Line: 1005
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3726,7 +3789,7 @@ YA:
 [quake_text]後先・・・考えてなかった[free_quake_text][p]
 
 ""
-Line: 1006
+Line: 1010
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3737,7 +3800,7 @@ YA:
 [quake_text]例え今回の一件で魔界のヤツらに[r]認められたとしても・・・[free_quake_text][p]
 
 ""
-Line: 1011
+Line: 1015
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3748,7 +3811,7 @@ YA:
 [quake_text]あやつはオレサマのこと・・・[r]嫌いのままだろうな[free_quake_text][p]
 
 ""
-Line: 1017
+Line: 1021
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3758,7 +3821,7 @@ YA:
 #ネオでびるん
 
 ""
-Line: 1029
+Line: 1033
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3769,7 +3832,7 @@ YA:
 [quake_text]もう何も気にしたかねぇな・・・[free_quake_text][p]
 
 ""
-Line: 1041
+Line: 1045
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3780,7 +3843,7 @@ YA:
 [quake_text]いっそのこと・・・オレサマだけの[r]世界を創れたらいいのにな・・・[free_quake_text][p]
 
 ""
-Line: 1046
+Line: 1050
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3791,7 +3854,7 @@ YA:
 [quake_text]独裁国家ってやつ？何もかもが[r]思いのままで絶対楽しいはずだぜ[free_quake_text][p]
 
 ""
-Line: 1052
+Line: 1056
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3803,7 +3866,7 @@ YA:
 
 
 ""
-Line: 1058
+Line: 1062
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3815,7 +3878,7 @@ YA:
 
 
 ""
-Line: 1064
+Line: 1068
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3826,7 +3889,7 @@ YA:
 [quake_text][font size=75]もが！[resetfont][free_quake_text][p]
 
 ""
-Line: 1092
+Line: 1096
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3837,7 +3900,7 @@ YA:
 [quake_text][delay speed=100]・・・・・・[resetdelay][free_quake_text][p]
 
 ""
-Line: 1097
+Line: 1101
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3847,7 +3910,7 @@ YA:
 #クピャドエル
 
 ""
-Line: 1102
+Line: 1106
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3860,7 +3923,7 @@ YA:
 
 
 ""
-Line: 1126
+Line: 1130
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3871,7 +3934,7 @@ YA:
 [quake_text][font size=50]甘い。甘すぎるぞ！[r]ばかッ[resetfont][free_quake_text][p]
 
 ""
-Line: 1137
+Line: 1141
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3883,7 +3946,7 @@ YA:
 
 
 ""
-Line: 1143
+Line: 1147
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3896,7 +3959,7 @@ YA:
 
 
 ""
-Line: 1150
+Line: 1154
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3908,7 +3971,7 @@ YA:
 
 
 ""
-Line: 1159
+Line: 1163
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3919,7 +3982,7 @@ YA:
 [quake_text][delay speed=100]・・・[resetdelay][free_quake_text][p]
 
 ""
-Line: 1166
+Line: 1170
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3930,7 +3993,7 @@ YA:
 [quake_text][delay speed=100]・・・・・・[resetdelay][free_quake_text][p]
 
 ""
-Line: 1172
+Line: 1176
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3941,7 +4004,7 @@ YA:
 [quake_text][delay speed=100]・・・・・・・・・[resetdelay][free_quake_text][p]
 
 ""
-Line: 1180
+Line: 1184
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3952,7 +4015,7 @@ YA:
 [quake_text][font size=75]もが！[resetfont][p]
 
 ""
-Line: 1197
+Line: 1201
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3963,7 +4026,7 @@ YA:
 [quake_text][delay speed=100]・・・・・・[resetdelay][p]
 
 ""
-Line: 1202
+Line: 1206
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3973,7 +4036,7 @@ YA:
 #クピャドエル
 
 ""
-Line: 1207
+Line: 1211
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3986,7 +4049,7 @@ YA:
 
 
 ""
-Line: 1231
+Line: 1235
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -3997,7 +4060,7 @@ YA:
 [quake_text][font size=50]ぼへぇッ！味濃すぎんだろ！[resetfont][free_quake_text][p]
 
 ""
-Line: 1242
+Line: 1246
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -4010,7 +4073,7 @@ YA:
 
 
 ""
-Line: 1248
+Line: 1252
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -4021,7 +4084,7 @@ YA:
 [quake_text][font size=50]ふぎゃ！しかもくせぇ！[r]ニンニクが強すぎるッ[resetfont][free_quake_text][p]
 
 ""
-Line: 1256
+Line: 1260
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -4032,7 +4095,7 @@ YA:
 [quake_text][font size=50]ッくそ…卑怯だぞ！[resetfont][free_quake_text][p]
 
 ""
-Line: 1264
+Line: 1268
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -4043,7 +4106,7 @@ YA:
 [emb exp="f.name"]さんがでびくんの感情を[r]揺さぶってくださった分うろたえています[p]
 
 ""
-Line: 1272
+Line: 1276
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -4055,7 +4118,7 @@ YA:
 
 
 ""
-Line: 1277
+Line: 1281
 RU:
 NULL
 File: Chapter4_2kuitomeru.ks
@@ -4068,7 +4131,7 @@ YA:
 
 
 ""
-Line: 24
+Line: 26
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -4080,7 +4143,7 @@ YA:
 
 
 ""
-Line: 38
+Line: 40
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -4092,7 +4155,7 @@ YA:
 
 
 ""
-Line: 65
+Line: 67
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -4102,7 +4165,7 @@ YA:
 #クピャドエル
 
 ""
-Line: 71
+Line: 73
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -4113,7 +4176,7 @@ YA:
 [emb exp="f.name"]さんはずっとでびくんのために[r]頑張ってきたんですよぅ！[p]
 
 ""
-Line: 98
+Line: 100
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -4126,7 +4189,7 @@ YA:
 
 
 ""
-Line: 103
+Line: 105
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -4138,7 +4201,7 @@ YA:
 
 
 ""
-Line: 110
+Line: 112
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -4151,7 +4214,7 @@ YA:
 
 
 ""
-Line: 116
+Line: 118
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -4162,7 +4225,7 @@ YA:
 [delay speed=100]・・・貴様らにはわからぬだろうな[resetdelay][p]
 
 ""
-Line: 124
+Line: 126
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -4175,7 +4238,7 @@ YA:
 
 
 ""
-Line: 129
+Line: 131
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -4187,7 +4250,7 @@ YA:
 
 
 ""
-Line: 138
+Line: 140
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -4200,7 +4263,7 @@ YA:
 
 
 ""
-Line: 144
+Line: 146
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -4212,7 +4275,7 @@ YA:
 
 
 ""
-Line: 161
+Line: 163
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -4225,7 +4288,7 @@ YA:
 
 
 ""
-Line: 173
+Line: 175
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -4239,7 +4302,7 @@ YA:
 
 
 ""
-Line: 195
+Line: 197
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -4251,7 +4314,7 @@ YA:
 
 
 ""
-Line: 221
+Line: 223
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -4264,7 +4327,7 @@ YA:
 
 
 ""
-Line: 227
+Line: 229
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -4276,7 +4339,7 @@ YA:
 
 
 ""
-Line: 234
+Line: 236
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -4289,7 +4352,7 @@ YA:
 
 
 ""
-Line: 240
+Line: 242
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -4301,7 +4364,7 @@ YA:
 
 
 ""
-Line: 248
+Line: 250
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -4312,7 +4375,7 @@ YA:
 [delay speed=100]いや、きっと邪眼すらも魔力量に耐えられず[r]身体は朽ち果て異形の神と成していただろう[resetdelay][p]
 
 ""
-Line: 254
+Line: 256
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -4325,7 +4388,7 @@ YA:
 
 
 ""
-Line: 259
+Line: 261
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -4337,7 +4400,7 @@ YA:
 
 
 ""
-Line: 267
+Line: 269
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -4350,7 +4413,7 @@ YA:
 
 
 ""
-Line: 274
+Line: 276
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -4365,7 +4428,7 @@ YA:
 
 
 ""
-Line: 282
+Line: 284
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -4378,7 +4441,7 @@ YA:
 
 
 ""
-Line: 292
+Line: 294
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -4392,7 +4455,7 @@ YA:
 
 
 ""
-Line: 300
+Line: 302
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -4404,7 +4467,7 @@ YA:
 
 
 ""
-Line: 310
+Line: 312
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -4417,7 +4480,7 @@ YA:
 
 
 ""
-Line: 316
+Line: 318
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -4430,7 +4493,7 @@ YA:
 
 
 ""
-Line: 323
+Line: 325
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -4443,7 +4506,7 @@ YA:
 
 
 ""
-Line: 336
+Line: 338
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -4457,7 +4520,7 @@ YA:
 
 
 ""
-Line: 367
+Line: 369
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -4472,7 +4535,7 @@ YA:
 
 
 ""
-Line: 375
+Line: 377
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -4482,7 +4545,7 @@ YA:
 #BBB
 
 ""
-Line: 388
+Line: 390
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -4500,7 +4563,7 @@ YA:
 
 
 ""
-Line: 393
+Line: 395
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -4513,7 +4576,7 @@ YA:
 
 
 ""
-Line: 405
+Line: 407
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -4526,7 +4589,7 @@ YA:
 
 
 ""
-Line: 412
+Line: 414
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -4540,7 +4603,7 @@ YA:
 
 
 ""
-Line: 419
+Line: 421
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -4553,7 +4616,7 @@ YA:
 
 
 ""
-Line: 427
+Line: 429
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -4568,7 +4631,7 @@ YA:
 
 
 ""
-Line: 434
+Line: 436
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -4581,7 +4644,7 @@ YA:
 
 
 ""
-Line: 443
+Line: 445
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -4594,7 +4657,7 @@ YA:
 
 
 ""
-Line: 450
+Line: 452
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -4608,7 +4671,7 @@ YA:
 
 
 ""
-Line: 457
+Line: 459
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -4622,7 +4685,7 @@ YA:
 
 
 ""
-Line: 476
+Line: 478
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -4633,7 +4696,7 @@ YA:
 [delay speed=120][font size=25]・・・結局こうなってしまうのですね[resetfont][resetdelay][p]
 
 ""
-Line: 517
+Line: 519
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -4645,7 +4708,7 @@ YA:
 
 
 ""
-Line: 522
+Line: 524
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -4656,7 +4719,7 @@ YA:
 [delay speed=120][font size=25]早く！早くやり直してほしいです[resetfont][resetdelay][p]
 
 ""
-Line: 528
+Line: 530
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -4667,7 +4730,7 @@ YA:
 [delay speed=120][font size=25]やり直して・・・ください。[resetfont][resetdelay][p]
 
 ""
-Line: 533
+Line: 535
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -4678,7 +4741,7 @@ YA:
 [delay speed=120][font size=25]天使であるワタクシが、[emb exp="f.name"]さんのこと・・・[r]でびくんのことを救えなくてごめんなさい。[resetfont][resetdelay][p]
 
 ""
-Line: 542
+Line: 544
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -4690,7 +4753,7 @@ YA:
 
 
 ""
-Line: 547
+Line: 549
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -4701,7 +4764,7 @@ YA:
 [delay speed=120][font size=25]でも、それだけじゃだめですよね・・・[resetfont][resetdelay][p]
 
 ""
-Line: 553
+Line: 555
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -4712,7 +4775,7 @@ YA:
 [delay speed=120][font size=25]・・・ネオでびくんの所では助けられませんでしたね[resetfont][resetdelay][p]
 
 ""
-Line: 565
+Line: 567
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -4724,7 +4787,7 @@ YA:
 
 
 ""
-Line: 570
+Line: 572
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -4735,7 +4798,7 @@ YA:
 [delay speed=120][font size=25]・・・・・・あれ[resetfont][resetdelay][p]
 
 ""
-Line: 576
+Line: 578
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -4746,7 +4809,7 @@ YA:
 [delay speed=120][font size=25]・・・・・・何も、見えない[resetfont][resetdelay][p]
 
 ""
-Line: 581
+Line: 583
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -4756,7 +4819,7 @@ YA:
 #ミーティア
 
 ""
-Line: 598
+Line: 600
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -4768,7 +4831,7 @@ YA:
 
 
 ""
-Line: 627
+Line: 629
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -4779,7 +4842,7 @@ YA:
 [emb exp="f.name"]サンと登校できるなんて…[r]ミーの夢が叶って嬉しいデース！[p]
 
 ""
-Line: 634
+Line: 636
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -4790,7 +4853,7 @@ YA:
 さぁさぁ！行きまショー！[p]
 
 ""
-Line: 640
+Line: 642
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -4801,7 +4864,7 @@ YA:
 ・・・なんだか元気がないように見えマース[r]気分が優れなかったら、あまり無理はしちゃだめデスよ[p]
 
 ""
-Line: 653
+Line: 655
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -4812,7 +4875,7 @@ YA:
 久々の登校デスからね・・・[r]そりゃあ緊張するのは当たり前デース[p]
 
 ""
-Line: 662
+Line: 664
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -4823,7 +4886,7 @@ YA:
 今度は遠慮せず！おトモダチの悪魔サンも[r]連れてきていいんデスからね！[p]
 
 ""
-Line: 667
+Line: 669
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -4834,7 +4897,7 @@ YA:
 実は[if exp="f.meteor== 1]悪魔サンにまた会いたかったのデス[else]夢で見た悪魔サンにまた会いたかったのデス[endif][r]だから今度はみんなで登校しまショー！[p]
 
 ""
-Line: 673
+Line: 675
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -4845,7 +4908,7 @@ YA:
 ミャ、見てくだサイ！小さなコウモリサン！[r][if exp="f.meteor == 1"]ツノが生えてるから…きっと悪魔サンデース[endif][p]
 
 ""
-Line: 685
+Line: 687
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -4856,7 +4919,7 @@ YA:
 [font face="KaiseiDecol-Bold"]木苺[resetfont]にはトゲがあるから気をつけてくだサイね！[p]
 
 ""
-Line: 690
+Line: 692
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -4867,7 +4930,7 @@ YA:
 だぎゃ・・・？[p]
 
 ""
-Line: 715
+Line: 717
 RU:
 NULL
 File: Chapter4_BBB.ks
@@ -7669,7 +7732,7 @@ YA:
 
 
 ""
-Line: 22
+Line: 23
 RU:
 NULL
 File: Chapter4_wedding.ks
@@ -7680,7 +7743,7 @@ YA:
 ふぎゃ…[p]
 
 ""
-Line: 55
+Line: 56
 RU:
 NULL
 File: Chapter4_wedding.ks
@@ -7691,7 +7754,7 @@ YA:
 …こ、これは一体なんの真似だ？[p]
 
 ""
-Line: 65
+Line: 66
 RU:
 NULL
 File: Chapter4_wedding.ks
@@ -7701,7 +7764,7 @@ YA:
 #クピャドエル
 
 ""
-Line: 70
+Line: 71
 RU:
 NULL
 File: Chapter4_wedding.ks
@@ -7712,7 +7775,7 @@ YA:
 べるるんくぅん！[r]やはりその衣装、お似合いでステキですよぅ❤[p]
 
 ""
-Line: 93
+Line: 94
 RU:
 NULL
 File: Chapter4_wedding.ks
@@ -7725,7 +7788,7 @@ YA:
 
 
 ""
-Line: 99
+Line: 100
 RU:
 NULL
 File: Chapter4_wedding.ks
@@ -7736,7 +7799,7 @@ YA:
 受け入れてあげてください。[r]…そしたらきっと、彼もこの幸せに気付けるはずです[p]
 
 ""
-Line: 106
+Line: 107
 RU:
 NULL
 File: Chapter4_wedding.ks
@@ -7748,7 +7811,7 @@ YA:
 
 
 ""
-Line: 128
+Line: 129
 RU:
 NULL
 File: Chapter4_wedding.ks
@@ -7761,7 +7824,7 @@ YA:
 
 
 ""
-Line: 138
+Line: 139
 RU:
 NULL
 File: Chapter4_wedding.ks
@@ -7774,7 +7837,7 @@ YA:
 
 
 ""
-Line: 145
+Line: 146
 RU:
 NULL
 File: Chapter4_wedding.ks
@@ -7786,7 +7849,7 @@ YA:
 
 
 ""
-Line: 153
+Line: 154
 RU:
 NULL
 File: Chapter4_wedding.ks
@@ -7798,7 +7861,7 @@ YA:
 
 
 ""
-Line: 169
+Line: 170
 RU:
 NULL
 File: Chapter4_wedding.ks
@@ -7808,7 +7871,7 @@ YA:
 #クピャドエル
 
 ""
-Line: 175
+Line: 176
 RU:
 NULL
 File: Chapter4_wedding.ks
@@ -7820,7 +7883,7 @@ YA:
 
 
 ""
-Line: 200
+Line: 201
 RU:
 NULL
 File: Chapter4_wedding.ks
@@ -7833,7 +7896,7 @@ YA:
 
 
 ""
-Line: 210
+Line: 211
 RU:
 NULL
 File: Chapter4_wedding.ks
@@ -7843,7 +7906,7 @@ YA:
 #でびるん
 
 ""
-Line: 221
+Line: 222
 RU:
 NULL
 File: Chapter4_wedding.ks
@@ -7854,7 +7917,7 @@ YA:
 ・・・なんだ？この温かいものに包まれてるような感覚は[p]
 
 ""
-Line: 227
+Line: 228
 RU:
 NULL
 File: Chapter4_wedding.ks
@@ -7865,7 +7928,7 @@ YA:
 ふぎゃ…[p]
 
 ""
-Line: 251
+Line: 252
 RU:
 NULL
 File: Chapter4_wedding.ks
@@ -7876,7 +7939,7 @@ YA:
 …こ、これは一体なんの真似だ？[p]
 
 ""
-Line: 261
+Line: 262
 RU:
 NULL
 File: Chapter4_wedding.ks
@@ -7886,7 +7949,7 @@ YA:
 #クピャドエル
 
 ""
-Line: 266
+Line: 267
 RU:
 NULL
 File: Chapter4_wedding.ks
@@ -7897,7 +7960,7 @@ YA:
 くっぴゃあ～❤ 無事に魔力を消費できましたぁ！[r]魔法の力はなんでもアリですねぇ[p]
 
 ""
-Line: 289
+Line: 290
 RU:
 NULL
 File: Chapter4_wedding.ks
@@ -7908,7 +7971,7 @@ YA:
 ウェディングでびくん、すっごくかわいいですよぅ❤[r]あ、ベルくんと言った方がよろしいのでしょうか？[p]
 
 ""
-Line: 294
+Line: 295
 RU:
 NULL
 File: Chapter4_wedding.ks
@@ -7921,7 +7984,7 @@ YA:
 
 
 ""
-Line: 300
+Line: 301
 RU:
 NULL
 File: Chapter4_wedding.ks
@@ -7932,7 +7995,7 @@ YA:
 ではべるるんと呼びますぅ♥[emb exp="f.name"]さん、[r]折角ですから沢山かわいがってあげたらどうですぅ？[p]
 
 ""
-Line: 307
+Line: 308
 RU:
 NULL
 File: Chapter4_wedding.ks
@@ -7944,7 +8007,7 @@ YA:
 
 
 ""
-Line: 329
+Line: 330
 RU:
 NULL
 File: Chapter4_wedding.ks
@@ -7957,7 +8020,7 @@ YA:
 
 
 ""
-Line: 339
+Line: 340
 RU:
 NULL
 File: Chapter4_wedding.ks
@@ -7970,7 +8033,7 @@ YA:
 
 
 ""
-Line: 346
+Line: 347
 RU:
 NULL
 File: Chapter4_wedding.ks
@@ -7982,7 +8045,7 @@ YA:
 
 
 ""
-Line: 354
+Line: 355
 RU:
 NULL
 File: Chapter4_wedding.ks
@@ -7994,7 +8057,7 @@ YA:
 
 
 ""
-Line: 370
+Line: 371
 RU:
 NULL
 File: Chapter4_wedding.ks
@@ -8004,7 +8067,7 @@ YA:
 #クピャドエル
 
 ""
-Line: 376
+Line: 377
 RU:
 NULL
 File: Chapter4_wedding.ks
@@ -8015,7 +8078,7 @@ YA:
 なんだか複雑な気持ちですぅ[r]この気持ち、なんて説明したらいいものか…[p]
 
 ""
-Line: 401
+Line: 402
 RU:
 NULL
 File: Chapter4_wedding.ks
@@ -8027,7 +8090,7 @@ YA:
 
 
 ""
-Line: 406
+Line: 407
 RU:
 NULL
 File: Chapter4_wedding.ks
@@ -8040,7 +8103,7 @@ YA:
 
 
 ""
-Line: 416
+Line: 417
 RU:
 NULL
 File: Chapter4_wedding.ks
@@ -11296,7 +11359,7 @@ YA:
 #クピャドエル
 
 ""
-Line: 25
+Line: 29
 RU:
 NULL
 File: Devil_Chapter1.ks
@@ -11307,7 +11370,7 @@ YA:
 くぴゃあー、下界には娯楽が沢山あって楽しいですぅ[p]
 
 ""
-Line: 36
+Line: 40
 RU:
 NULL
 File: Devil_Chapter1.ks
@@ -11318,7 +11381,7 @@ YA:
 それにしてもこのポテチという[r]お菓子はおいしいですねぇ[p]
 
 ""
-Line: 43
+Line: 47
 RU:
 NULL
 File: Devil_Chapter1.ks
@@ -11329,7 +11392,7 @@ YA:
 くぴゃ、[emb exp="f.name"]さんは[r]何の本を読まれているのですか？[p]
 
 ""
-Line: 50
+Line: 54
 RU:
 NULL
 File: Devil_Chapter1.ks
@@ -11340,7 +11403,7 @@ YA:
 悪魔セラピー…悪魔に関する[r]お勉強をしていらっしゃるのですね！[p]
 
 ""
-Line: 55
+Line: 59
 RU:
 NULL
 File: Devil_Chapter1.ks
@@ -11351,7 +11414,7 @@ YA:
 ミカエル様から授かった福従の指輪を使いこなすためには[r]悪魔のみなさんへの理解は必須ですもんねぇ…[p]
 
 ""
-Line: 60
+Line: 64
 RU:
 NULL
 File: Devil_Chapter1.ks
@@ -11362,7 +11425,7 @@ YA:
 お勉強も大事ですがやっと明日からお休みですよぅ[r]この1週間は学校をよぉーく頑張りました[p]
 
 ""
-Line: 66
+Line: 70
 RU:
 NULL
 File: Devil_Chapter1.ks
@@ -11373,7 +11436,7 @@ YA:
 勉学もほどほどに、[r]きちんと休息を取りましょうねぇ[p]
 
 ""
-Line: 71
+Line: 75
 RU:
 NULL
 File: Devil_Chapter1.ks
@@ -11384,7 +11447,7 @@ YA:
 くぴゃ！なんの音ですぅ！？[p]
 
 ""
-Line: 87
+Line: 91
 RU:
 NULL
 File: Devil_Chapter1.ks
@@ -11394,7 +11457,7 @@ YA:
 #クピャドエル
 
 ""
-Line: 96
+Line: 100
 RU:
 NULL
 File: Devil_Chapter1.ks
@@ -11404,7 +11467,7 @@ YA:
 #でびるん
 
 ""
-Line: 121
+Line: 125
 RU:
 NULL
 File: Devil_Chapter1.ks
@@ -11415,7 +11478,7 @@ YA:
 けふっ…この設定で合ってるんじゃねーのかよ[r]急に爆発しやがって[p]
 
 ""
-Line: 126
+Line: 130
 RU:
 NULL
 File: Devil_Chapter1.ks
@@ -11425,7 +11488,7 @@ YA:
 #クピャドエル
 
 ""
-Line: 131
+Line: 135
 RU:
 NULL
 File: Devil_Chapter1.ks
@@ -11436,7 +11499,7 @@ YA:
 [delay speed=100]・・・[resetdelay]でびくん、一体[r]何をされているのですか？[p]
 
 ""
-Line: 154
+Line: 158
 RU:
 NULL
 File: Devil_Chapter1.ks
@@ -11447,7 +11510,7 @@ YA:
 な、なんでもねぇよ[r]なー？[emb exp="f.name"][p]
 
 ""
-Line: 161
+Line: 165
 RU:
 NULL
 File: Devil_Chapter1.ks
@@ -11458,7 +11521,7 @@ YA:
 まさかっ！[r]また悪さしてるのですか！？[p]
 
 ""
-Line: 176
+Line: 180
 RU:
 NULL
 File: Devil_Chapter1.ks
@@ -11470,7 +11533,7 @@ YA:
 
 
 ""
-Line: 183
+Line: 187
 RU:
 NULL
 File: Devil_Chapter1.ks
@@ -11482,7 +11545,7 @@ YA:
 
 
 ""
-Line: 192
+Line: 196
 RU:
 NULL
 File: Devil_Chapter1.ks
@@ -11493,7 +11556,7 @@ YA:
 地上の誘惑に溺れて布団でぐーたら、ポテチをバリボリ…[r]怠惰の悪魔のオレサマ以上にだらけやがって[p]
 
 ""
-Line: 199
+Line: 203
 RU:
 NULL
 File: Devil_Chapter1.ks
@@ -11504,7 +11567,7 @@ YA:
 それが天使のあるまじき姿かぁ？あまりにも醜い…[r]醜いぞクピャドエルゥ！ぷぎゃはは！[p]
 
 ""
-Line: 205
+Line: 209
 RU:
 NULL
 File: Devil_Chapter1.ks
@@ -11515,7 +11578,7 @@ YA:
 [delay speed=300]・・・[resetdelay][p]
 
 ""
-Line: 220
+Line: 224
 RU:
 NULL
 File: Devil_Chapter1.ks
@@ -11526,7 +11589,7 @@ YA:
 そろそろ決行の時ですね。[p]
 
 ""
-Line: 226
+Line: 230
 RU:
 NULL
 File: Devil_Chapter1.ks
@@ -11537,7 +11600,7 @@ YA:
 何をだよ[p]
 
 ""
-Line: 232
+Line: 236
 RU:
 NULL
 File: Devil_Chapter1.ks
@@ -11548,7 +11611,7 @@ YA:
 [font size=50]だぎゃっ！？[resetfont][p]
 
 ""
-Line: 249
+Line: 253
 RU:
 NULL
 File: Devil_Chapter1.ks
@@ -11559,7 +11622,7 @@ YA:
 な[delay speed=100]・・・[resetdelay]なんだこれ[p]
 
 ""
-Line: 263
+Line: 267
 RU:
 NULL
 File: Devil_Chapter1.ks
@@ -11571,7 +11634,7 @@ YA:
 
 
 ""
-Line: 273
+Line: 277
 RU:
 NULL
 File: Devil_Chapter1.ks
@@ -11582,7 +11645,7 @@ YA:
 でびくんが集めたマジリシア中の魔力…[r]まだ返しきれていませんよね？[p]
 
 ""
-Line: 279
+Line: 283
 RU:
 NULL
 File: Devil_Chapter1.ks
@@ -11593,7 +11656,7 @@ YA:
 だぎゃ…でもあれは途中で[r]真の名を呼ばれて結構分散できたというか…[p]
 
 ""
-Line: 290
+Line: 294
 RU:
 NULL
 File: Devil_Chapter1.ks
@@ -11604,7 +11667,7 @@ YA:
 それでは罪を償えたとは言えません[p]
 
 ""
-Line: 295
+Line: 299
 RU:
 NULL
 File: Devil_Chapter1.ks
@@ -11615,7 +11678,7 @@ YA:
 故にでびくんがまた悪事を[r]働いたら行おうと思ってたのです！[p]
 
 ""
-Line: 300
+Line: 304
 RU:
 NULL
 File: Devil_Chapter1.ks
@@ -11626,7 +11689,7 @@ YA:
 その名も・[wait time=300]・[wait time=300]・[wait time=300][p]
 
 ""
-Line: 306
+Line: 310
 RU:
 NULL
 File: Devil_Chapter1.ks
@@ -11638,7 +11701,7 @@ YA:
 
 
 ""
-Line: 328
+Line: 332
 RU:
 NULL
 File: Devil_Chapter1.ks
@@ -11649,7 +11712,7 @@ YA:
 コネクショん…って召喚のことか？[r]それにでびるってまさか…[p]
 
 ""
-Line: 334
+Line: 338
 RU:
 NULL
 File: Devil_Chapter1.ks
@@ -11660,7 +11723,7 @@ YA:
 悪魔のみなさんをお呼び出しして[r]ちょっとずーつ魔力を拝借するのですぅ[p]
 
 ""
-Line: 349
+Line: 353
 RU:
 NULL
 File: Devil_Chapter1.ks
@@ -11671,7 +11734,7 @@ YA:
 [delay speed=300]・・・[resetdelay]クフ[p]
 
 ""
-Line: 355
+Line: 359
 RU:
 NULL
 File: Devil_Chapter1.ks
@@ -11682,7 +11745,7 @@ YA:
 [font size=50]ふははははは！[resetfont][r]笑わせてくれる！[p]
 
 ""
-Line: 364
+Line: 368
 RU:
 NULL
 File: Devil_Chapter1.ks
@@ -11693,7 +11756,7 @@ YA:
 無理だな、[wait time=300]無[wait time=300]・理[wait time=300][p]
 
 ""
-Line: 370
+Line: 374
 RU:
 NULL
 File: Devil_Chapter1.ks
@@ -11704,7 +11767,7 @@ YA:
 最低でも召喚相手と同等の[r]魔力保有量を必要とするのが召喚術だァ[p]
 
 ""
-Line: 379
+Line: 383
 RU:
 NULL
 File: Devil_Chapter1.ks
@@ -11715,7 +11778,7 @@ YA:
 オレサマのことは魔力が不足した状態[r]なおかつ地上にいたから召喚できたのであってェ…[p]
 
 ""
-Line: 384
+Line: 388
 RU:
 NULL
 File: Devil_Chapter1.ks
@@ -11726,7 +11789,7 @@ YA:
 莫大な魔力を保有する悪魔たちを[r]魔界から呼び出すなど到底不可能な芸当ッ！[p]
 
 ""
-Line: 389
+Line: 393
 RU:
 NULL
 File: Devil_Chapter1.ks
@@ -11737,7 +11800,7 @@ YA:
 それもただでさえオレサマたちに魔力を分け与えている[r][emb exp="f.name"]が行えばその負担は計り知れんぞ[p]
 
 ""
-Line: 395
+Line: 399
 RU:
 NULL
 File: Devil_Chapter1.ks
@@ -11748,7 +11811,7 @@ YA:
 ご心配なく！[emb exp="f.name"]さんの福従の指輪が[r]あれば召喚なんてちょちょいのちょいですから！[p]
 
 ""
-Line: 401
+Line: 405
 RU:
 NULL
 File: Devil_Chapter1.ks
@@ -11759,7 +11822,7 @@ YA:
 そ[delay speed=100]・・・[resetdelay]そのちっぽけな指輪[r]そんな効能もあるのか[p]
 
 ""
-Line: 412
+Line: 416
 RU:
 NULL
 File: Devil_Chapter1.ks
@@ -11770,7 +11833,7 @@ YA:
 [delay speed=300]・・・[resetdelay][p]
 
 ""
-Line: 417
+Line: 421
 RU:
 NULL
 File: Devil_Chapter1.ks
@@ -11781,7 +11844,7 @@ YA:
 本気で言ってんのか？[r]けど魔力の奪還はどうやって・・・[p]
 
 ""
-Line: 425
+Line: 429
 RU:
 NULL
 File: Devil_Chapter1.ks
@@ -11792,7 +11855,7 @@ YA:
 感情オーラが出た時点で体内の魔力は放出されますから[r]でびくんは感情オーラを抽出することに専念してください[p]
 
 ""
-Line: 431
+Line: 435
 RU:
 NULL
 File: Devil_Chapter1.ks
@@ -11803,7 +11866,7 @@ YA:
 そうして最後はいつも通り、見せしめとして[r]でびくんはツノで魔力を回収するフリをするのですぅ[p]
 
 ""
-Line: 437
+Line: 441
 RU:
 NULL
 File: Devil_Chapter1.ks
@@ -11814,7 +11877,7 @@ YA:
 なんでオレサマが同族の悪魔と敵対しなきゃならねぇんだよ[r][font size=50]ぜってーやってやらんからなァ！？[resetfont][p]
 
 ""
-Line: 448
+Line: 452
 RU:
 NULL
 File: Devil_Chapter1.ks
@@ -11825,7 +11888,7 @@ YA:
 ふふっでびくんも分かってませんねぇ[delay speed=300]・・・[resetdelay][p]
 
 ""
-Line: 454
+Line: 458
 RU:
 NULL
 File: Devil_Chapter1.ks
@@ -11836,7 +11899,7 @@ YA:
 これはマジリシア中の魔力を奪ったことへの罪滅ぼしですが[r]でびくんの望みを叶えるチャンスでもあるのですよぅ？[p]
 
 ""
-Line: 468
+Line: 472
 RU:
 NULL
 File: Devil_Chapter1.ks
@@ -11847,7 +11910,7 @@ YA:
 [delay speed=300]・・・[resetdelay]どういうことだってばよ[p]
 
 ""
-Line: 479
+Line: 483
 RU:
 NULL
 File: Devil_Chapter1.ks
@@ -11858,7 +11921,7 @@ YA:
 でびくんは魔界の皆さんをギャフンと[r]言わせたかったのでしょう？[p]
 
 ""
-Line: 494
+Line: 498
 RU:
 NULL
 File: Devil_Chapter1.ks
@@ -11869,7 +11932,7 @@ YA:
 まぁ[delay speed=300]・・・[resetdelay]そうだな[r]それにあまり気にしたくはねぇが[p]
 
 ""
-Line: 500
+Line: 504
 RU:
 NULL
 File: Devil_Chapter1.ks
@@ -11880,7 +11943,7 @@ YA:
 今も、オレサマの意志でおみゃーらといると決めたのに[r]魔界から逃げたと勘違いされてたら、正直[delay speed=100]・・・[resetdelay]嫌だな[p]
 
 ""
-Line: 505
+Line: 509
 RU:
 NULL
 File: Devil_Chapter1.ks
@@ -11891,7 +11954,7 @@ YA:
 大悪魔のみなさんが魔力を奪われ魔界に帰還すれば[r][ruby text="⠀"]たちまちその[ruby text="うわさ"]噂は魔界中に広まることでしょう[p]
 
 ""
-Line: 511
+Line: 515
 RU:
 NULL
 File: Devil_Chapter1.ks
@@ -11902,7 +11965,7 @@ YA:
 つまりこの行為はでびくんもその契約者も共に強いんだと[r]魔界の皆様にわからせる為の証明になるのですぅ！[p]
 
 ""
-Line: 517
+Line: 521
 RU:
 NULL
 File: Devil_Chapter1.ks
@@ -11913,7 +11976,7 @@ YA:
 ッ、たしかに！[p]
 
 ""
-Line: 524
+Line: 528
 RU:
 NULL
 File: Devil_Chapter1.ks
@@ -11924,7 +11987,7 @@ YA:
 [font size=50]それは名案だ！乗ったァ！[resetfont][r]それじゃあ早速この縄を解いて[delay speed=100]・・・[resetdelay][p]
 
 ""
-Line: 533
+Line: 537
 RU:
 NULL
 File: Devil_Chapter1.ks
@@ -11935,7 +11998,7 @@ YA:
 それでは決まりですぅ！縄はそのまま[r][font size=50]例の机にいきましょう！[resetfont][p]
 
 ""
-Line: 548
+Line: 552
 RU:
 NULL
 File: Devil_Chapter1.ks
@@ -11946,7 +12009,7 @@ YA:
 ちょ、今なんつった！？[r]さっさとこの縄を解けって…お、おい！[p]
 
 ""
-Line: 557
+Line: 561
 RU:
 NULL
 File: Devil_Chapter1.ks
@@ -17112,7 +17175,7 @@ YA:
 
 
 ""
-Line: 102
+Line: 103
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17125,7 +17188,7 @@ YA:
 
 
 ""
-Line: 132
+Line: 133
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17136,7 +17199,7 @@ YA:
 ずっと貴方様の召喚を心待ちにしておりました[r]お会いできて光栄です[p]
 
 ""
-Line: 143
+Line: 144
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17147,7 +17210,7 @@ YA:
 あなたがル…えぇと[r]ハーデスターさんですか？[p]
 
 ""
-Line: 148
+Line: 149
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17158,7 +17221,7 @@ YA:
 えぇ、私は傲慢の堕天使ルシフェル[r]またの名をハーデスターと申します。[p]
 
 ""
-Line: 153
+Line: 154
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17169,7 +17232,7 @@ YA:
 死は救済故、先程はご無礼を[r]働き申し訳ございません[p]
 
 ""
-Line: 159
+Line: 160
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17180,7 +17243,7 @@ YA:
 死[delay speed=100]・・・[resetdelay]！？[r]ず、随分物騒なのですぅ[p]
 
 ""
-Line: 174
+Line: 175
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17191,7 +17254,7 @@ YA:
 それにしても、ルシフェル様の面影はあるにせよ[r]中身はすっかり別の方なのですぅ[p]
 
 ""
-Line: 189
+Line: 190
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17202,7 +17265,7 @@ YA:
 なんだか頭がこんがらがってしまうので[r]デスターさんと呼ばせていただきますぅ[p]
 
 ""
-Line: 195
+Line: 196
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17214,7 +17277,7 @@ YA:
 
 
 ""
-Line: 201
+Line: 202
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17225,7 +17288,7 @@ YA:
 [if exp="sf.kupya_daten == 1"]…？[else]もちろんですぅ！しかし…[endif]やはりデスターさんは[r]天使だった頃のことは覚えていらっしゃらないのですね[p]
 
 ""
-Line: 208
+Line: 209
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17237,7 +17300,7 @@ YA:
 
 
 ""
-Line: 214
+Line: 215
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17248,7 +17311,7 @@ YA:
 大天使ルシフェル様は皆の幸せを願える素晴らしい[r]お方だったのです！それなのに、どうして堕天など…[p]
 
 ""
-Line: 232
+Line: 233
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17259,7 +17322,7 @@ YA:
 [if exp="sf.epilogue == 0"]"幸せを願う事"が素晴らしいという価値観ならば[r]今でも私は素晴らしいですよ[else]何度でもお話して差し上げますよ。"幸せを願う事"が[r]素晴らしいという価値観ならば今でも私は素晴らしいです。[endif][p]
 
 ""
-Line: 248
+Line: 249
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17270,7 +17333,7 @@ YA:
 なんなら願うだけでなく[r]これは行動に移した結果です[if exp="sf.epilogue == 0][else]から[endif][p]
 
 ""
-Line: 254
+Line: 255
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17281,7 +17344,7 @@ YA:
 ど、どういうことでしょうか[p]
 
 ""
-Line: 260
+Line: 261
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17293,7 +17356,7 @@ YA:
 
 
 ""
-Line: 265
+Line: 266
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17304,7 +17367,7 @@ YA:
 しかし、哀れな子羊たちは永遠と続く幸せを[r]ずっと幸福だと感じ続けられるのでしょうか？[p]
 
 ""
-Line: 271
+Line: 272
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17316,7 +17379,7 @@ YA:
 
 
 ""
-Line: 276
+Line: 277
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17328,7 +17391,7 @@ YA:
 
 
 ""
-Line: 283
+Line: 284
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17339,7 +17402,7 @@ YA:
 故に私は堕天使…いえ、死神として[r][ruby text="みな"]皆の為に、その循環の手助けをしたいのです[p]
 
 ""
-Line: 291
+Line: 292
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17350,7 +17413,7 @@ YA:
 皆さんの為になりたい…[r]そんな思いで堕天をしたのですか[p]
 
 ""
-Line: 297
+Line: 298
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17361,7 +17424,7 @@ YA:
 はい。ある時…私の真実の目が[r]福音に預かったのです[p]
 
 ""
-Line: 303
+Line: 304
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17373,7 +17436,7 @@ YA:
 
 
 ""
-Line: 309
+Line: 310
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17384,7 +17447,7 @@ YA:
 しかし…それと同時に我が身が[r]堕天する未来が視えました[p]
 
 ""
-Line: 316
+Line: 317
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17395,7 +17458,7 @@ YA:
 ですが私はこれを生みの親である神に反逆してまでも[r]新たなる神を信仰するという暗示として受け取りました[p]
 
 ""
-Line: 322
+Line: 323
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17406,7 +17469,7 @@ YA:
 そうして新たなる[r]神のご降臨のために堕天したのです[p]
 
 ""
-Line: 328
+Line: 329
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17417,7 +17480,7 @@ YA:
 くぴゃ、神については存じ上げませんが[r]点と点が繋がりました[p]
 
 ""
-Line: 344
+Line: 345
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17428,7 +17491,7 @@ YA:
 でびくんが大悪魔にならなければきっと[r][emb exp="f.name"]さんに巡り合うことはない…[p]
 
 ""
-Line: 359
+Line: 360
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17439,7 +17502,7 @@ YA:
 つまり、でびくんを大悪魔にすべく[r]怠惰と傲慢の座が空く期間を設け魔界を混沌に陥れる…[p]
 
 ""
-Line: 364
+Line: 365
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17450,7 +17513,7 @@ YA:
 その結果、でびくんは怠惰の悪魔の座に昇格され[r]様々な因果が重なり[emb exp="f.name"]さんに召喚される[p]
 
 ""
-Line: 369
+Line: 370
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17461,7 +17524,7 @@ YA:
 その運命を[delay speed=100]・・・[resetdelay]デスターさんが[r]手繰り寄せたということですかね[p]
 
 ""
-Line: 375
+Line: 376
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17472,7 +17535,7 @@ YA:
 [delay speed=300]・・・[resetdelay]デスティニー[p]
 
 ""
-Line: 380
+Line: 381
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17483,7 +17546,7 @@ YA:
 金星の輝きが未来を照らすならば、明けの[ruby text="みょう"]明[ruby text="じょう"]星たる[r]私は闇に堕ちてでも光をもたらすべきだったのです[p]
 
 ""
-Line: 386
+Line: 387
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17495,7 +17558,7 @@ YA:
 
 
 ""
-Line: 392
+Line: 393
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17506,7 +17569,7 @@ YA:
 しかし…皆の幸せのためならば[r]自らの犠牲をも惜しまない[p]
 
 ""
-Line: 399
+Line: 400
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17517,7 +17580,7 @@ YA:
 そんな貴方様に[r]私は突き動かされたのです[p]
 
 ""
-Line: 405
+Line: 406
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17528,7 +17591,7 @@ YA:
 …それではなぜ、デスターさんは[r]悪魔の皆さんと仲良くなさらないのですか[p]
 
 ""
-Line: 411
+Line: 412
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17539,7 +17602,7 @@ YA:
 私が悪役を買うことで悪魔の皆さんが[r]一致団結し、より絆が強固になるとしたら？[p]
 
 ""
-Line: 417
+Line: 418
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17550,7 +17613,7 @@ YA:
 もしかしてそれすら[r]全てを考えて行動を…[p]
 
 ""
-Line: 423
+Line: 424
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17561,7 +17624,7 @@ YA:
 はい[p]
 
 ""
-Line: 429
+Line: 430
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17573,7 +17636,7 @@ YA:
 
 
 ""
-Line: 446
+Line: 447
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17585,7 +17648,7 @@ YA:
 
 
 ""
-Line: 452
+Line: 453
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17596,7 +17659,7 @@ YA:
 すみません、彼は戦車に興奮していて怖かったんです[p]
 
 ""
-Line: 460
+Line: 461
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17608,7 +17671,7 @@ YA:
 
 
 ""
-Line: 467
+Line: 468
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17619,7 +17682,7 @@ YA:
 しかし[delay speed=100]・・・[resetdelay]こうして皆を救うべく[r]この私を召喚なさったのです[p]
 
 ""
-Line: 485
+Line: 486
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17630,7 +17693,7 @@ YA:
 王の器たる貴方は神託を受けるに値すると[r]改めて、確信いたしました[p]
 
 ""
-Line: 490
+Line: 491
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17641,7 +17704,7 @@ YA:
 さぁ王・・・[r][if exp="sf.epilogue == 0][else]またしても[endif]何がお望みでしょうか？[p]
 
 ""
-Line: 500
+Line: 501
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17652,7 +17715,7 @@ YA:
 どうぞ、何なりと私を召しませ[p]
 
 ""
-Line: 507
+Line: 508
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17662,7 +17725,7 @@ YA:
 #ハーデスター
 
 ""
-Line: 533
+Line: 534
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17673,7 +17736,7 @@ YA:
 なんですか？私の事はご自由にどうぞ[r]貴方の好きにしてください[p]
 
 ""
-Line: 542
+Line: 543
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17683,7 +17746,7 @@ YA:
 #ハーデスター
 
 ""
-Line: 554
+Line: 555
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17694,7 +17757,7 @@ YA:
 [delay speed=300]・・・[resetdelay][p]
 
 ""
-Line: 563
+Line: 564
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17704,7 +17767,7 @@ YA:
 #でびるん
 
 ""
-Line: 595
+Line: 596
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17715,7 +17778,7 @@ YA:
 なんなんだこやつ[r]わっけわかんねぇの[p]
 
 ""
-Line: 604
+Line: 605
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17726,7 +17789,7 @@ YA:
 ・[wait time=300]・[wait time=300]・[wait time=300][p]
 
 ""
-Line: 628
+Line: 629
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17737,7 +17800,7 @@ YA:
 フン…どうです？これほど執事服が似合う者は[r]他にいないでしょう？[p]
 
 ""
-Line: 639
+Line: 640
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17748,7 +17811,7 @@ YA:
 王のお望みとあらば、[r]どんな戯れにもお付き合い致しましょう[p]
 
 ""
-Line: 644
+Line: 645
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17759,7 +17822,7 @@ YA:
 さて、次はいかがなさいますか[r]こちらを悪魔全員に着衣させましょうか？[p]
 
 ""
-Line: 649
+Line: 650
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17770,7 +17833,7 @@ YA:
 く、くぴゃー傲慢というか自信過剰というか… [r]もう少し、恥ずかしがってみてもいいのですよぅ[p]
 
 ""
-Line: 655
+Line: 656
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17781,7 +17844,7 @@ YA:
 ・[wait time=300]・[wait time=300]・[wait time=300][p]
 
 ""
-Line: 661
+Line: 662
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17792,7 +17855,7 @@ YA:
 なぜ？[p]
 
 ""
-Line: 679
+Line: 680
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17803,7 +17866,7 @@ YA:
 でびくんもう魔力吸っちゃってください[p]
 
 ""
-Line: 699
+Line: 700
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17814,7 +17877,7 @@ YA:
 ・・・ッ[p]
 
 ""
-Line: 704
+Line: 705
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17825,7 +17888,7 @@ YA:
 [delay speed=100]・・・[resetdelay][p]
 
 ""
-Line: 730
+Line: 731
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17836,7 +17899,7 @@ YA:
 フン…どうです？これほどバニーが[r]似合う者は他にいないでしょう？[p]
 
 ""
-Line: 739
+Line: 740
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17847,7 +17910,7 @@ YA:
 王のお望みとあらば、[r]どんな戯れにもお付き合い致しましょう[p]
 
 ""
-Line: 745
+Line: 746
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17858,7 +17921,7 @@ YA:
 さて、次はいかがなさいますか[r]こちらを悪魔全員に着衣させましょうか？[p]
 
 ""
-Line: 750
+Line: 751
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17869,7 +17932,7 @@ YA:
 く、くぴゃー傲慢というか自信過剰というか… [r]もう少し、恥ずかしがってみてもいいのですよぅ[p]
 
 ""
-Line: 765
+Line: 766
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17880,7 +17943,7 @@ YA:
 [delay speed=300]・・・[resetdelay][p]
 
 ""
-Line: 771
+Line: 772
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17891,7 +17954,7 @@ YA:
 なぜ？[p]
 
 ""
-Line: 789
+Line: 790
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17902,7 +17965,7 @@ YA:
 でびくんもう魔力吸っちゃってください[p]
 
 ""
-Line: 809
+Line: 810
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17913,7 +17976,7 @@ YA:
 ・・・ッ[p]
 
 ""
-Line: 814
+Line: 815
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17924,7 +17987,7 @@ YA:
 あぁ[p]
 
 ""
-Line: 824
+Line: 825
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17936,7 +17999,7 @@ YA:
 
 
 ""
-Line: 832
+Line: 833
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17949,7 +18012,7 @@ YA:
 
 
 ""
-Line: 848
+Line: 849
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17960,7 +18023,7 @@ YA:
 私欲を捨て、何もない故…王がお望みであれば[r]私めに魔法をかけてくださいませ[p]
 
 ""
-Line: 865
+Line: 866
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17971,7 +18034,7 @@ YA:
 1つでも2つでも…そういえばレヴィアタンは蛇なので2本[r]生えてたりするのでしょうか？それとも鳥…トナカイの陰…[p]
 
 ""
-Line: 870
+Line: 871
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17982,7 +18045,7 @@ YA:
 ちょっと良くない流れなので[r]でびくんもう魔力吸っちゃってください[p]
 
 ""
-Line: 878
+Line: 879
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -17993,7 +18056,7 @@ YA:
 無理して魔力を吸うフリなど[r]しなくても良いのですよ[p]
 
 ""
-Line: 887
+Line: 888
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18004,7 +18067,7 @@ YA:
 [font size=50]こ、これは様式美なのですぅ！[resetfont][p]
 
 ""
-Line: 895
+Line: 896
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18015,7 +18078,7 @@ YA:
 この後はちびっこタイムですよね[r]私も戯れさせてください [p]
 
 ""
-Line: 913
+Line: 914
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18026,7 +18089,7 @@ YA:
 気が早いですし、みなさん遊びで[r]小さくなってたわけじゃないと思いますぅ！[p]
 
 ""
-Line: 930
+Line: 931
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18036,7 +18099,7 @@ YA:
 #ハーデスター
 
 ""
-Line: 937
+Line: 938
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18047,7 +18110,7 @@ YA:
 るしゃあ～[p]
 
 ""
-Line: 971
+Line: 972
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18058,7 +18121,7 @@ YA:
 な、ななななんだその[r]わざとらしい猫撫で声は[p]
 
 ""
-Line: 979
+Line: 980
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18069,7 +18132,7 @@ YA:
 かわいいでしょう、王にお気に召していただけると[r]思い、みなさんの口癖を模倣してみたのです[p]
 
 ""
-Line: 985
+Line: 986
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18080,7 +18143,7 @@ YA:
 [font size=50]そんなとこマネすんな！[resetfont][r]こやつ、想像以上に掴みどころのない奴だな[p]
 
 ""
-Line: 993
+Line: 994
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18091,7 +18154,7 @@ YA:
 ったく、それにしても[r]てみゃーに色々仕組まれていたとはな[p]
 
 ""
-Line: 999
+Line: 1000
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18103,7 +18166,7 @@ YA:
 
 
 ""
-Line: 1004
+Line: 1005
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18114,7 +18177,7 @@ YA:
 オレサマが大悪魔にならなければ[r]魔界から追放されることもなかったんだぞぉ！？[p]
 
 ""
-Line: 1013
+Line: 1014
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18125,7 +18188,7 @@ YA:
 しかし、その未来では決して[r][ruby text="ま"]魔[ruby text="けも"]獣の子と巡り合うことはなかったでしょう[p]
 
 ""
-Line: 1019
+Line: 1020
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18136,7 +18199,7 @@ YA:
 そ、そうなのか[delay speed=100]・・・[resetdelay][p]
 
 ""
-Line: 1025
+Line: 1026
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18147,7 +18210,7 @@ YA:
 んまぁ[delay speed=100]・・・[resetdelay][r]それなら、ありがとよ[p]
 
 ""
-Line: 1032
+Line: 1033
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18158,7 +18221,7 @@ YA:
 こやつらと出会えて[delay speed=100]・・・[resetdelay][r]今はでらすげー[delay speed=100]・・・[resetdelay]楽しいから[p]
 
 ""
-Line: 1038
+Line: 1039
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18169,7 +18232,7 @@ YA:
 [delay speed=100]・・・っ[resetdelay][p]
 
 ""
-Line: 1044
+Line: 1045
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18180,7 +18243,7 @@ YA:
 ていうか、未来が視えんなら[r]この先のこともなんか教えてみろよ！[p]
 
 ""
-Line: 1050
+Line: 1051
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18191,7 +18254,7 @@ YA:
 [delay speed=300]・・・[resetdelay]ぱじゃぱです[p]
 
 ""
-Line: 1056
+Line: 1057
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18202,7 +18265,7 @@ YA:
 ぱじゃ[delay speed=100]・・・[resetdelay]？[r]なんじゃそりゃ[p]
 
 ""
-Line: 1062
+Line: 1063
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18213,7 +18276,7 @@ YA:
 さあ、王よ。[r]次なる神託を。[p]
 
 ""
-Line: 1068
+Line: 1069
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18223,7 +18286,7 @@ YA:
 #クピャドエル
 
 ""
-Line: 1073
+Line: 1074
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18235,7 +18298,7 @@ YA:
 
 
 ""
-Line: 1096
+Line: 1097
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18247,7 +18310,7 @@ YA:
 
 
 ""
-Line: 1119
+Line: 1120
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18258,7 +18321,7 @@ YA:
 王のご命令とあらば、何なりと[p]
 
 ""
-Line: 1137
+Line: 1138
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18269,7 +18332,7 @@ YA:
 [font size=25]やはり[emb exp="f.name"]さんのご命令が全てなのですねぇ・・・[resetfont][p]
 
 ""
-Line: 1152
+Line: 1153
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18280,7 +18343,7 @@ YA:
 それでは、私は悪魔との社交に備え[r]魔界の堕天使達に話をつけてきます[p]
 
 ""
-Line: 1157
+Line: 1158
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18291,7 +18354,7 @@ YA:
 私のことはいつでもお呼びくださいね、王[wait time=1500][p]
 
 ""
-Line: 1175
+Line: 1176
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18302,7 +18365,7 @@ YA:
 [delay speed=300]・・・[resetdelay]未来が視えすぎて堕天する[r]なんてことがあるんだなー[p]
 
 ""
-Line: 1190
+Line: 1191
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18313,7 +18376,7 @@ YA:
 幸せのためならば自らの犠牲をも惜しまない姿勢[r][delay speed=100]・・・[resetdelay]やっぱりルシフェル様らしいのです[p]
 
 ""
-Line: 1196
+Line: 1197
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18324,7 +18387,7 @@ YA:
 天使として誇らしく、ちょっぴり[r]憧れちゃいます。しかし[delay speed=300]・・・[resetdelay][p]
 
 ""
-Line: 1202
+Line: 1203
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18335,7 +18398,7 @@ YA:
 ワタクシには[emb exp="f.name"]さんのような能力や[r]デスターさんのような自信があるわけでもないので[p]
 
 ""
-Line: 1208
+Line: 1209
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18346,7 +18409,7 @@ YA:
 自己犠牲をしてまでも幸せな未来を掴めない、[r]むしろその結果周りを不幸にさせてしまいそうで[p]
 
 ""
-Line: 1213
+Line: 1214
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18357,7 +18420,7 @@ YA:
 [delay speed=300]・・・[resetdelay][p]
 
 ""
-Line: 1219
+Line: 1220
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18368,7 +18431,7 @@ YA:
 ですから、ワタクシはワタクシのできることから[r]少しずつ皆様の幸せの手助けしたいなと思うのです！[p]
 
 ""
-Line: 1234
+Line: 1235
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18380,7 +18443,7 @@ YA:
 
 
 ""
-Line: 1240
+Line: 1241
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18392,7 +18455,7 @@ YA:
 
 
 ""
-Line: 1256
+Line: 1257
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18404,7 +18467,7 @@ YA:
 
 
 ""
-Line: 1263
+Line: 1264
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18417,7 +18480,7 @@ YA:
 
 
 ""
-Line: 1270
+Line: 1271
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18428,7 +18491,7 @@ YA:
 またしても悪事を働こうとしていたでびくんに[r]褒められるのはちょっぴり不服ですが嬉しいのですぅ[p]
 
 ""
-Line: 1278
+Line: 1279
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18440,7 +18503,7 @@ YA:
 
 
 ""
-Line: 1286
+Line: 1287
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18452,7 +18515,7 @@ YA:
 
 
 ""
-Line: 1293
+Line: 1294
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18463,7 +18526,7 @@ YA:
 ミカエル様と直接お話がしたくって…[r]ほんの少々天界に行ってもよろしいでしょうか？[p]
 
 ""
-Line: 1299
+Line: 1300
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18475,7 +18538,7 @@ YA:
 
 
 ""
-Line: 1314
+Line: 1315
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18487,7 +18550,7 @@ YA:
 
 
 ""
-Line: 1330
+Line: 1331
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18499,7 +18562,7 @@ YA:
 
 
 ""
-Line: 1342
+Line: 1343
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18510,7 +18573,7 @@ YA:
 おい！[emb exp="f.name"]！[wait time=300][r]ドエルに甘くねぇか！？[wait time=300][p]
 
 ""
-Line: 1348
+Line: 1349
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18521,7 +18584,7 @@ YA:
 不服なのはこっちのセリフだ！[wait time=300]せっかくおみゃーらの[r]気持ちに答えてやろうとしてやったのに！ [wait time=300][p]
 
 ""
-Line: 1353
+Line: 1354
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18532,7 +18595,7 @@ YA:
 くそぅ！このオレサマの事を[r]ぞんざいに扱いやがってェ[delay speed=100]・・・[resetdelay][p]
 
 ""
-Line: 1361
+Line: 1362
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18544,7 +18607,7 @@ YA:
 
 
 ""
-Line: 1386
+Line: 1387
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18555,7 +18618,7 @@ YA:
 やっぱりこの姿[delay speed=100]・・・[resetdelay]イケてると[r]思わねぇかァ[emb exp="f.name"]ー？[p]
 
 ""
-Line: 1392
+Line: 1393
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18566,7 +18629,7 @@ YA:
 ・[wait time=300]・[wait time=300]・[wait time=300][p]
 
 ""
-Line: 1397
+Line: 1398
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18578,7 +18641,7 @@ YA:
 
 
 ""
-Line: 1403
+Line: 1404
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18589,7 +18652,7 @@ YA:
 ・[wait time=300]・[wait time=300]・[wait time=300]・[wait time=300]・[wait time=300]・[wait time=300][p]
 
 ""
-Line: 1409
+Line: 1410
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18601,7 +18664,7 @@ YA:
 
 
 ""
-Line: 1416
+Line: 1417
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18613,7 +18676,7 @@ YA:
 
 
 ""
-Line: 1443
+Line: 1444
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18624,7 +18687,7 @@ YA:
 くぴゃっ！？一体全体[r]どういうことでしょうか！？[p]
 
 ""
-Line: 1459
+Line: 1460
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18635,7 +18698,7 @@ YA:
 フン、クピャドエル…貴方の力では[r]まだ観測できない領域でしょうね[p]
 
 ""
-Line: 1465
+Line: 1466
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18646,7 +18709,7 @@ YA:
 理想の運命を手繰り寄せる意志の強い者の[r]未来ほど観測が難しいものはありませんから[p]
 
 ""
-Line: 1470
+Line: 1471
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18657,7 +18720,7 @@ YA:
 もしかして…トゥルーアイの[r]お話でしょうか？[p]
 
 ""
-Line: 1485
+Line: 1486
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18668,7 +18731,7 @@ YA:
 えぇ、私も王ほどの運命力には及びませんが[r]この場に出くわすのは今回が初ではないと視てとれました[p]
 
 ""
-Line: 1490
+Line: 1491
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18679,7 +18742,7 @@ YA:
 その天使の能力…堕天してもなお使えるなんて…[r]やはりあなたがル…えぇと、ハーデスターさんなのですね[p]
 
 ""
-Line: 1495
+Line: 1496
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18690,7 +18753,7 @@ YA:
 えぇ、私は傲慢の堕天使ルシフェル[r]またの名をハーデスターと申します。[p]
 
 ""
-Line: 1501
+Line: 1502
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18701,7 +18764,7 @@ YA:
 ルシフェル様の面影はあるにせよ[r]見た目や中身はすっかり別の方なのですぅ[p]
 
 ""
-Line: 1507
+Line: 1508
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18712,7 +18775,7 @@ YA:
 なんだか頭がこんがらがってしまうので[r]デスターさんと呼ばせていただきますぅ[p]
 
 ""
-Line: 1513
+Line: 1514
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -18724,7 +18787,7 @@ YA:
 
 
 ""
-Line: 1519
+Line: 1520
 RU:
 NULL
 File: Devil_Hardester.ks
@@ -39978,7 +40041,7 @@ YA:
 ぼくの知らない魔法学校のお話とか…[r]教えてくれたらうれしいなぁ[p]
 
 ""
-Line: 596
+Line: 595
 RU:
 NULL
 File: kill_ting.ks
@@ -39988,7 +40051,7 @@ YA:
 #ティング
 
 ""
-Line: 623
+Line: 622
 RU:
 NULL
 File: kill_ting.ks
@@ -39999,7 +40062,7 @@ YA:
 魔法学校に通えるなんて羨ましいなぁ[r]一体どんな科目があるんだろう…[p]
 
 ""
-Line: 632
+Line: 631
 RU:
 NULL
 File: kill_ting.ks
@@ -40010,7 +40073,7 @@ YA:
 お家では薬草学やらなんやら代わり映えのない[r]授業ばかりで…正直飽き飽きだよ[p]
 
 ""
-Line: 638
+Line: 637
 RU:
 NULL
 File: kill_ting.ks
@@ -40021,7 +40084,7 @@ YA:
 ぼくもトモダチに囲まれて[r]魔法学校で授業…受けてみたいなぁ[p]
 
 ""
-Line: 643
+Line: 642
 RU:
 NULL
 File: kill_ting.ks
@@ -40034,7 +40097,7 @@ YA:
 
 
 ""
-Line: 664
+Line: 663
 RU:
 NULL
 File: kill_ting.ks
@@ -40044,7 +40107,7 @@ YA:
 #でびるん
 
 ""
-Line: 671
+Line: 670
 RU:
 NULL
 File: kill_ting.ks
@@ -40055,7 +40118,7 @@ YA:
 それってそんなにすごいのかー？[p]
 
 ""
-Line: 694
+Line: 693
 RU:
 NULL
 File: kill_ting.ks
@@ -40066,7 +40129,7 @@ YA:
 [ruby text="⠀"]うん！ほかにも[ruby text="せん"]占[ruby text="せい"]星[ruby text="じゅつ"]術や呪術と難関な[r]科目すべてオール5だなんて…憧れちゃうなぁ[p]
 
 ""
-Line: 699
+Line: 698
 RU:
 NULL
 File: kill_ting.ks
@@ -40077,7 +40140,7 @@ YA:
 クフ、おみゃー…大悪魔のオレサマが[r]見込んだだけあるな[p]
 
 ""
-Line: 714
+Line: 713
 RU:
 NULL
 File: kill_ting.ks
@@ -40088,7 +40151,7 @@ YA:
 僕もお勉強、がんばらなくっちゃな…[r]なんだか刺激を貰ってやる気が出てきたよ！[p]
 
 ""
-Line: 720
+Line: 719
 RU:
 NULL
 File: kill_ting.ks
@@ -40099,7 +40162,7 @@ YA:
 満足ならよかったぜ、んじゃそろそろ魔力回収だ！[p]
 
 ""
-Line: 726
+Line: 725
 RU:
 NULL
 File: kill_ting.ks
@@ -40110,7 +40173,7 @@ YA:
 うぅっ…薬草学はいつも耳にタコが[r]できるくらい勉強させられてるや…[p]
 
 ""
-Line: 739
+Line: 738
 RU:
 NULL
 File: kill_ting.ks
@@ -40121,7 +40184,7 @@ YA:
 でもネコネコ草からネコになれる[r]薬が作れるなんて初めて聞いたよ[p]
 
 ""
-Line: 745
+Line: 744
 RU:
 NULL
 File: kill_ting.ks
@@ -40131,7 +40194,7 @@ YA:
 #でびるん
 
 ""
-Line: 750
+Line: 749
 RU:
 NULL
 File: kill_ting.ks
@@ -40142,7 +40205,7 @@ YA:
 薬草学ゥ？[if exp="f.kansou2 == 1]さっき勉強してるっつってただろアホタレ[else]んなのこやつならやってそうだろ[font size=25]知らねーけど・・・[resetfont][endif][r]おみゃーはその辺の草でも食ってろ[p]
 
 ""
-Line: 775
+Line: 774
 RU:
 NULL
 File: kill_ting.ks
@@ -40153,7 +40216,7 @@ YA:
 ふふ…っ[p]
 
 ""
-Line: 781
+Line: 780
 RU:
 NULL
 File: kill_ting.ks
@@ -40164,7 +40227,7 @@ YA:
 な、なんだよ[r]そんなニヤついて[p]
 
 ""
-Line: 788
+Line: 787
 RU:
 NULL
 File: kill_ting.ks
@@ -40175,7 +40238,7 @@ YA:
 それでも、一生懸命伝えようとしてくれてるところや[r]ふたりの掛け合いが面白くって…つい[p]
 
 ""
-Line: 793
+Line: 792
 RU:
 NULL
 File: kill_ting.ks
@@ -40186,7 +40249,7 @@ YA:
 ケッ、みろ笑ってるぞ。バッドコミュニケーションでも[r]オレサマにユーモアがあってよかったな、感謝しろ。[p]
 
 ""
-Line: 808
+Line: 807
 RU:
 NULL
 File: kill_ting.ks
@@ -40197,7 +40260,7 @@ YA:
 ほんじゃあそろそろ魔力回収するぜ！[p]
 
 ""
-Line: 813
+Line: 812
 RU:
 NULL
 File: kill_ting.ks
@@ -40208,7 +40271,7 @@ YA:
 
 
 ""
-Line: 820
+Line: 819
 RU:
 NULL
 File: kill_ting.ks
@@ -40220,7 +40283,7 @@ YA:
 
 
 ""
-Line: 835
+Line: 834
 RU:
 NULL
 File: kill_ting.ks
@@ -40231,7 +40294,7 @@ YA:
 でも…城の外部の人とお話出来ることあまりないから[r]すごく嬉しかったよ。ありがとう[p]
 
 ""
-Line: 842
+Line: 841
 RU:
 NULL
 File: kill_ting.ks
@@ -40241,7 +40304,7 @@ YA:
 #でびるん
 
 ""
-Line: 847
+Line: 846
 RU:
 NULL
 File: kill_ting.ks
@@ -40252,7 +40315,7 @@ YA:
 な～んか今回甘っちょろくないか…？[r]全然魔法使ってねーじゃん！[p]
 
 ""
-Line: 869
+Line: 868
 RU:
 NULL
 File: kill_ting.ks
@@ -40263,7 +40326,7 @@ YA:
 もしかしてぇ～[r]最初の攻防でビビっちまったのかぁ～？[wait time=500]
 
 ""
-Line: 875
+Line: 874
 RU:
 NULL
 File: kill_ting.ks
@@ -40275,7 +40338,7 @@ YA:
 
 
 ""
-Line: 892
+Line: 891
 RU:
 NULL
 File: kill_ting.ks
@@ -40287,7 +40350,7 @@ YA:
 
 
 ""
-Line: 903
+Line: 902
 RU:
 NULL
 File: kill_ting.ks
@@ -40298,7 +40361,7 @@ YA:
 ふふーん、このオレサマに罵ってもらえることを喜べ[p]
 
 ""
-Line: 910
+Line: 909
 RU:
 NULL
 File: kill_ting.ks
@@ -40311,7 +40374,7 @@ YA:
 
 
 ""
-Line: 919
+Line: 918
 RU:
 NULL
 File: kill_ting.ks
@@ -40322,7 +40385,7 @@ YA:
 [font size=50]恐怖だ！恐怖で制圧するのだ！[r]]狂信者なら余裕だろう？[resetfont][p]
 
 ""
-Line: 942
+Line: 941
 RU:
 NULL
 File: kill_ting.ks
@@ -41353,7 +41416,7 @@ YA:
 一体でびくんはどこで救えるのでしょうかぁ[r]ネオでびくんの時？もう一度やり直した時？[p]
 
 ""
-Line: 800
+Line: 808
 RU:
 NULL
 File: kupya.ks
@@ -41364,7 +41427,7 @@ YA:
 もう…でびくんは本当に手間のかかる子ですねぇ[p]
 
 ""
-Line: 806
+Line: 814
 RU:
 NULL
 File: kupya.ks
@@ -41377,7 +41440,7 @@ YA:
 
 
 ""
-Line: 823
+Line: 831
 RU:
 NULL
 File: kupya.ks
@@ -41389,7 +41452,7 @@ YA:
 
 
 ""
-Line: 8
+Line: 6
 RU:
 NULL
 File: kupya_1.ks
@@ -41403,7 +41466,7 @@ YA:
 
 
 ""
-Line: 25
+Line: 23
 RU:
 NULL
 File: kupya_1.ks
@@ -41415,7 +41478,7 @@ YA:
 
 
 ""
-Line: 8
+Line: 6
 RU:
 NULL
 File: kupya_2.ks
@@ -41429,7 +41492,7 @@ YA:
 
 
 ""
-Line: 24
+Line: 29
 RU:
 NULL
 File: kupya_2.ks
@@ -41441,7 +41504,7 @@ YA:
 
 
 ""
-Line: 21
+Line: 19
 RU:
 NULL
 File: kupya_3.ks
@@ -41452,7 +41515,7 @@ YA:
 雨、[wait time="300"]上がりましたね。[wait time="500"][r]え、えぇと、気を取り直して・・・[p]
 
 ""
-Line: 47
+Line: 45
 RU:
 NULL
 File: kupya_3.ks
@@ -41466,7 +41529,7 @@ YA:
 
 
 ""
-Line: 54
+Line: 52
 RU:
 NULL
 File: kupya_3.ks
@@ -41990,7 +42053,7 @@ YA:
 
 
 ""
-Line: 348
+Line: 349
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42001,7 +42064,7 @@ YA:
 後でお口を塞いであげますからね[delay speed=100]・・・[resetdelay]❤︎[p]
 
 ""
-Line: 365
+Line: 366
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42015,7 +42078,7 @@ YA:
 
 
 ""
-Line: 380
+Line: 381
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42028,7 +42091,7 @@ YA:
 
 
 ""
-Line: 388
+Line: 389
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42039,7 +42102,7 @@ YA:
 あなたのような迷える子羊をひとりでも[r]多く救うのがワタクシ天使の役目・・・[p]
 
 ""
-Line: 406
+Line: 407
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42050,7 +42113,7 @@ YA:
 [delay speed=100]・・・[resetdelay]協力していただけないのならそれでも構いません。[r]今のでびくん位ワタクシならお茶の子さいさいですぅ[p]
 
 ""
-Line: 412
+Line: 413
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42061,7 +42124,7 @@ YA:
 それでは・・・[r]今はこの辺で失礼いたしますぅ[p]
 
 ""
-Line: 419
+Line: 420
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42071,7 +42134,7 @@ YA:
 #でびるん
 
 ""
-Line: 440
+Line: 441
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42082,7 +42145,7 @@ YA:
 おせーぞ、[wait time=200]ったく何してたんだ[delay speed=100]・・・[resetdelay][p]
 
 ""
-Line: 445
+Line: 446
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42094,7 +42157,7 @@ YA:
 
 
 ""
-Line: 458
+Line: 459
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42104,7 +42167,7 @@ YA:
 #でびるん
 
 ""
-Line: 464
+Line: 465
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42117,7 +42180,7 @@ YA:
 
 
 ""
-Line: 472
+Line: 473
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42129,7 +42192,7 @@ YA:
 
 
 ""
-Line: 479
+Line: 480
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42142,7 +42205,7 @@ YA:
 
 
 ""
-Line: 488
+Line: 489
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42155,7 +42218,7 @@ YA:
 
 
 ""
-Line: 504
+Line: 505
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42165,7 +42228,7 @@ YA:
 #クピャドエル
 
 ""
-Line: 511
+Line: 512
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42176,7 +42239,7 @@ YA:
 くぴゃ？[wait time=300]すみませんお見苦しいものをお見せしてしまい。[r]天使たるもの、[wait time=100]みなさまを幸せにするのが役目[delay speed=100]・・・[resetdelay][p]
 
 ""
-Line: 534
+Line: 535
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42191,7 +42254,7 @@ YA:
 
 
 ""
-Line: 549
+Line: 550
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42204,7 +42267,7 @@ YA:
 
 
 ""
-Line: 561
+Line: 562
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42215,7 +42278,7 @@ YA:
 後でお口を塞いであげますからね[delay speed=100]・・・[resetdelay]❤︎[p]
 
 ""
-Line: 578
+Line: 579
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42229,7 +42292,7 @@ YA:
 
 
 ""
-Line: 593
+Line: 594
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42242,7 +42305,7 @@ YA:
 
 
 ""
-Line: 602
+Line: 603
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42254,7 +42317,7 @@ YA:
 あなたのような迷える子羊をひとりでも[r]多く救うのがワタクシ天使の役目…[p]
 
 ""
-Line: 619
+Line: 620
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42265,7 +42328,7 @@ YA:
 [delay speed=100]・・・[resetdelay]しかしそれでもなお、あなたが悪魔との関係を[r]望むのなら潔くワタクシはここで引き下がります。[p]
 
 ""
-Line: 626
+Line: 627
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42277,7 +42340,7 @@ YA:
 今後ヒントを散りばめておきますから[r]なにか違和感があったらこの事を思い出してみてください[p]
 
 ""
-Line: 632
+Line: 633
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42290,7 +42353,7 @@ YA:
 
 
 ""
-Line: 639
+Line: 640
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42300,7 +42363,7 @@ YA:
 #でびるん
 
 ""
-Line: 650
+Line: 651
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42313,7 +42376,7 @@ YA:
 
 
 ""
-Line: 684
+Line: 685
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42326,7 +42389,7 @@ YA:
 
 
 ""
-Line: 691
+Line: 692
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42340,7 +42403,7 @@ YA:
 
 
 ""
-Line: 699
+Line: 700
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42352,7 +42415,7 @@ YA:
 
 
 ""
-Line: 714
+Line: 715
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42366,7 +42429,7 @@ YA:
 
 
 ""
-Line: 720
+Line: 721
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42377,7 +42440,7 @@ YA:
 …思い出すだけで胸が締め付けられます[p]
 
 ""
-Line: 731
+Line: 732
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42388,7 +42451,7 @@ YA:
 けど、[emb exp="f.name"]さんの魔法で[r]今のでびくんはまだ元気なのですね！[p]
 
 ""
-Line: 737
+Line: 738
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42399,7 +42462,7 @@ YA:
 [delay speed=100]・・・[resetdelay]よかったぁ[p]
 
 ""
-Line: 742
+Line: 743
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42410,7 +42473,7 @@ YA:
 今度こそ真の名を突き止めて[r]でびくんを止められるのですぅ！[p]
 
 ""
-Line: 747
+Line: 748
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42421,7 +42484,7 @@ YA:
 [delay speed=100]・・・[resetdelay]それならば[p]
 
 ""
-Line: 755
+Line: 756
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42432,7 +42495,7 @@ YA:
 ワタクシの"真実"を視る瞳…トゥルーアイを使って[r]幸せの可能性を探すご助言をいたしますっ！[p]
 
 ""
-Line: 764
+Line: 765
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42444,7 +42507,7 @@ YA:
 
 
 ""
-Line: 770
+Line: 771
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42455,7 +42518,7 @@ YA:
 以前ワタクシがベッドの上のでびくんを捕まえた時も[r][emb exp="f.name"]さんがロードした真実を観測しました[p]
 
 ""
-Line: 776
+Line: 777
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42466,7 +42529,7 @@ YA:
 真実のみを観測しただけですので、自身の記憶は保持せず[r]ロードでやり直したことを自体を認知したのですぅ[p]
 
 ""
-Line: 781
+Line: 782
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42477,7 +42540,7 @@ YA:
 しかし、あなたのセーブ＆ロードの能力はでびくんを[r]召喚する直前がチェックポイントになっており…[p]
 
 ""
-Line: 787
+Line: 788
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42488,7 +42551,7 @@ YA:
 どうやらワタクシはその位置にリスポーン[r]されるたび、記憶を引き継げるみたいですね[p]
 
 ""
-Line: 792
+Line: 793
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42499,7 +42562,7 @@ YA:
 不思議なものですぅ…けれども、天使として[r]お力になれること、喜ばしい限りですぅ！[p]
 
 ""
-Line: 797
+Line: 798
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42510,7 +42573,7 @@ YA:
 …とは言ったものの、でびくんの真の名も視えない[r]くらいにはトゥルーアイの精度はまだまだ未熟なのです[p]
 
 ""
-Line: 803
+Line: 804
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42521,7 +42584,7 @@ YA:
 うーん…今のところ幸せの可能性は[font color=0xEC6FC5 bold=true]30[resetfont]通り視えますね[r]そして今まで見つけた数は[font color=0xEC6FC5 bold=true][emb exp="dc.endCount()"][resetfont]個ほど…[p]
 
 ""
-Line: 809
+Line: 810
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42532,7 +42595,7 @@ YA:
 きっと[emb exp="f.name"]さんの記録している[r][font color=0xEC6FC5 bold=true]エンディング[resetfont]一覧も手がかりになるかもしれません…[p]
 
 ""
-Line: 814
+Line: 815
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42543,7 +42606,7 @@ YA:
 くぴゃ…！少々長居しすぎました！[r]それでは、失礼いたしますぅ[p]
 
 ""
-Line: 841
+Line: 842
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42554,7 +42617,7 @@ YA:
 何かありましたらいつでも[r]すずらんベルでお呼びくださいませ～[p]
 
 ""
-Line: 848
+Line: 849
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42565,7 +42628,7 @@ YA:
 あ、あの[delay speed=100]・・・[resetdelay][emb exp="f.name"]さん[delay speed=100]・・・[resetdelay][r]今[delay speed=100]・・・[resetdelay]天使のお迎えが見えたような[p]
 
 ""
-Line: 859
+Line: 860
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42576,7 +42639,7 @@ YA:
 い、生きてますか？[r]生きてますよね。よかったぁ[delay speed=100]・・・[resetdelay][p]
 
 ""
-Line: 866
+Line: 867
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42587,7 +42650,7 @@ YA:
 えぇと[delay speed=100]・・・[resetdelay]急に押しかけてしまいすみません。[r]ソルシエール魔法学校、担任のマルスです。[p]
 
 ""
-Line: 872
+Line: 873
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42598,7 +42661,7 @@ YA:
 [delay speed=100]・・・[resetdelay]えぇと[p]
 
 ""
-Line: 877
+Line: 878
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42609,7 +42672,7 @@ YA:
 [font size=50]あの！なんでも[r]相談には乗りますから！[resetfont][p]
 
 ""
-Line: 883
+Line: 884
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42620,7 +42683,7 @@ YA:
 だからっ[delay speed=100]・・・[resetdelay]早まらないでください！[p]
 
 ""
-Line: 888
+Line: 889
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42631,7 +42694,7 @@ YA:
 [delay speed=100]・・・・・・[resetdelay][p]
 
 ""
-Line: 894
+Line: 895
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42643,7 +42706,7 @@ YA:
 
 
 ""
-Line: 900
+Line: 901
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42654,7 +42717,7 @@ YA:
 それでは、ここいらで失礼いたします[p]
 
 ""
-Line: 906
+Line: 907
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42664,7 +42727,7 @@ YA:
 #でびるん
 
 ""
-Line: 914
+Line: 915
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42676,7 +42739,7 @@ YA:
 
 
 ""
-Line: 930
+Line: 931
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42689,7 +42752,7 @@ YA:
 
 
 ""
-Line: 947
+Line: 948
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42702,7 +42765,7 @@ YA:
 
 
 ""
-Line: 957
+Line: 958
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42713,7 +42776,7 @@ YA:
 おみゃー[delay speed=100]・・・[resetdelay][p]
 
 ""
-Line: 968
+Line: 969
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42725,7 +42788,7 @@ YA:
 
 
 ""
-Line: 981
+Line: 982
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42736,7 +42799,7 @@ YA:
 [c]死[_c]ぬならさっさとオレサマに魂と魔力を差し出せ。[r]さもなくばオレサマの下僕になる事を生き甲斐にするんだな[p]
 
 ""
-Line: 990
+Line: 991
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42747,7 +42810,7 @@ YA:
 ・・・なんだ？それとも他に[r]オレサマを召喚したワケがあるってのか？[wait time=500]
 
 ""
-Line: 996
+Line: 997
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42758,7 +42821,7 @@ YA:
 [delay speed=100]・・・[resetdelay]でびくんの真の名を突き止め[r]暴走を阻止できると思ったのに[p]
 
 ""
-Line: 1007
+Line: 1008
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42769,7 +42832,7 @@ YA:
 [delay speed=300]・・・[resetdelay]のに[p]
 
 ""
-Line: 1012
+Line: 1013
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42780,7 +42843,7 @@ YA:
 あんな結果[delay speed=100]・・・[resetdelay][r]きっとでびくんは望んでいませんよね[p]
 
 ""
-Line: 1018
+Line: 1019
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42791,7 +42854,7 @@ YA:
 [delay speed=100]・・・[resetdelay]でもよかった[p]
 
 ""
-Line: 1024
+Line: 1025
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42802,7 +42865,7 @@ YA:
 今度こそ、でびくんを助けられるのですね！[p]
 
 ""
-Line: 1029
+Line: 1030
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42813,7 +42876,7 @@ YA:
 そのためにはひたすら沢山の結末を探求して[r]皆さんが幸せになれる可能性を見つけなければですね[p]
 
 ""
-Line: 1034
+Line: 1035
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42823,7 +42886,7 @@ YA:
 #①マルス①
 
 ""
-Line: 1042
+Line: 1043
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42835,7 +42898,7 @@ YA:
 ソルシエール魔法学校、担任のマルスです。[r][wait time=100]えと…覚えてないかもしれませんが…[p]
 
 ""
-Line: 1054
+Line: 1055
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42846,7 +42909,7 @@ YA:
 最後に[emb exp="f.name"][if exp="f.seibetu == 1]くん[else]さん[endif]が魔法学校に来てから[r]丸1か月が経ち、心配で様子を見に来てしまいました…[p]
 
 ""
-Line: 1061
+Line: 1062
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42857,7 +42920,7 @@ YA:
 えと…キミは本当に成績優秀ですから。授業が退屈だったり[r]周りから一目置かれてしまうこともあるとは思いますが[p]
 
 ""
-Line: 1066
+Line: 1067
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42868,7 +42931,7 @@ YA:
 こ、こんな僕でよければ…なんでも相談に乗りますので、[r]いつでも魔法学校に来てくださいね。[p]
 
 ""
-Line: 1072
+Line: 1073
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42879,7 +42942,7 @@ YA:
 [delay speed=100]・・・・・・[resetdelay][p]
 
 ""
-Line: 1078
+Line: 1079
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42890,7 +42953,7 @@ YA:
 そ、それではここいらで失礼いたします[p]
 
 ""
-Line: 1084
+Line: 1085
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42900,7 +42963,7 @@ YA:
 #クピャドエル
 
 ""
-Line: 1091
+Line: 1092
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42912,7 +42975,7 @@ YA:
 
 
 ""
-Line: 1120
+Line: 1121
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42923,7 +42986,7 @@ YA:
 繰り返すのは[r]これで[emb exp="f.currentLoop-1"]回目ですね[delay speed=100]・・・[resetdelay][p]
 
 ""
-Line: 1127
+Line: 1128
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42934,7 +42997,7 @@ YA:
 [delay speed=100]・・・[resetdelay][if exp="f.bel_name==1||f.bel_name_first==1"]大丈夫[else]真の名前[p][endif]
 
 ""
-Line: 1132
+Line: 1133
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42945,7 +43008,7 @@ YA:
 [if exp="f.bel_name==1||f.bel_name_first==1"]皆さんが幸せになれる結末はあるはずです！[r]その可能性を探しましょう[else]でびくんの真の名前っ[r]絶対に突きとめて、彼を救いましょう[endif][p]
 
 ""
-Line: 1137
+Line: 1138
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42955,7 +43018,7 @@ YA:
 #でびるん
 
 ""
-Line: 1202
+Line: 1203
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42966,7 +43029,7 @@ YA:
 [delay speed=100]・・・[resetdelay]無事にでびくんの真の名を[r]突き止めることに成功したんですね[p]
 
 ""
-Line: 1225
+Line: 1226
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42977,7 +43040,7 @@ YA:
 [delay speed=300]・・・[resetdelay]でもっ[p]
 
 ""
-Line: 1240
+Line: 1241
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42988,7 +43051,7 @@ YA:
 でもあんな結果[delay speed=100]・・・[resetdelay][r]でびくんは望んでないですよね[p]
 
 ""
-Line: 1245
+Line: 1246
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -42999,7 +43062,7 @@ YA:
 [font size=50][delay speed=300]・・・[resetdelay]繰り返しましょう！[resetfont][p]
 
 ""
-Line: 1251
+Line: 1252
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43010,7 +43073,7 @@ YA:
 何度だってやり直せるんです！[r]すなわち皆さんが幸せになれる可能性があるということ[p]
 
 ""
-Line: 1257
+Line: 1258
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43021,7 +43084,7 @@ YA:
 [delay speed=100]・・・[resetdelay]だから、大丈夫です！[r][ruby text="⠀"]ワタクシもお[ruby text="そば"]傍についてます[p]
 
 ""
-Line: 1263
+Line: 1264
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43032,7 +43095,7 @@ YA:
 でびくんも[emb exp="f.name"]さんも他の皆さんも[delay speed=100]・・・[resetdelay][r]全員が幸せになれるために共にあがくのです！[p]
 
 ""
-Line: 1268
+Line: 1269
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43043,7 +43106,7 @@ YA:
 くぴゃあ、一緒にがんばりましょうね[r][emb exp="f.name"]さん・・・[wait time=500]
 
 ""
-Line: 1274
+Line: 1275
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43054,7 +43117,7 @@ YA:
 [delay speed=300]！・・・[resetdelay]天使の力すら必要いらずの[r]何らかの方法が見つかったのですね！[p]
 
 ""
-Line: 1298
+Line: 1299
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43065,7 +43128,7 @@ YA:
 それなら[delay speed=100]・・・[resetdelay]よかった[r]うまくいくことを切に願っています[p]
 
 ""
-Line: 1303
+Line: 1304
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43076,7 +43139,7 @@ YA:
 また[delay speed=100]・・・[resetdelay]ですか[p]
 
 ""
-Line: 1313
+Line: 1314
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43087,7 +43150,7 @@ YA:
 い、いいのですよ。ワタクシだって[r]つかの間の甘美に浸ってしまっているのですから[p]
 
 ""
-Line: 1319
+Line: 1320
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43098,7 +43161,7 @@ YA:
 [delay speed=100]・・・[resetdelay]だから、行ってきてください[p]
 
 ""
-Line: 1329
+Line: 1330
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43108,7 +43171,7 @@ YA:
 #でびるん
 
 ""
-Line: 1340
+Line: 1341
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43119,7 +43182,7 @@ YA:
 おせーぞ、[wait time=200]ったく何してたんだ[delay speed=100]・・・[resetdelay][p]
 
 ""
-Line: 1358
+Line: 1359
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43132,7 +43195,7 @@ YA:
 
 
 ""
-Line: 1371
+Line: 1372
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43145,7 +43208,7 @@ YA:
 
 
 ""
-Line: 1382
+Line: 1383
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43156,7 +43219,7 @@ YA:
 おみゃーをこっそり邪眼サーチする度オレサマのこと[r]考えてて気持ちわりぃと思ってはいたが[p]
 
 ""
-Line: 1389
+Line: 1390
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43167,7 +43230,7 @@ YA:
 まだ力を全開放できないオレサマをそのお得意の[r]魔法でどうにかする機会をうかがっていたのだな！[p]
 
 ""
-Line: 1394
+Line: 1395
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43179,7 +43242,7 @@ YA:
 
 
 ""
-Line: 1421
+Line: 1422
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43192,7 +43255,7 @@ YA:
 
 
 ""
-Line: 1427
+Line: 1428
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43205,7 +43268,7 @@ YA:
 
 
 ""
-Line: 1434
+Line: 1435
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43217,7 +43280,7 @@ YA:
 
 
 ""
-Line: 1446
+Line: 1447
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43229,7 +43292,7 @@ YA:
 
 
 ""
-Line: 1456
+Line: 1457
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43241,7 +43304,7 @@ YA:
 
 
 ""
-Line: 1476
+Line: 1477
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43252,7 +43315,7 @@ YA:
 [font size=25][delay speed=100]・・・トゥルーアイの視界が真っ暗で[resetdelay][resetfont][p]
 
 ""
-Line: 1492
+Line: 1493
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43263,7 +43326,7 @@ YA:
 [font size=25][delay speed=200]もう何も視えないのです。[resetdelay][resetfont][p]
 
 ""
-Line: 1497
+Line: 1498
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43274,7 +43337,7 @@ YA:
 [font size=25][delay speed=100]・・・できる限りのことはしました[resetdelay][resetfont][p]
 
 ""
-Line: 1502
+Line: 1503
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43285,7 +43348,7 @@ YA:
 [font size=25][delay speed=100]でも、無意味です[resetdelay][resetfont][p]
 
 ""
-Line: 1507
+Line: 1508
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43296,7 +43359,7 @@ YA:
 [font size=25][delay speed=100]何度やり直しても、もう無意味なんです[resetdelay][resetfont][p]
 
 ""
-Line: 1512
+Line: 1513
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43307,7 +43370,7 @@ YA:
 [font size=25][delay speed=100]全員が幸せになれる結末なんて・・・[r]はじめから用意されていなかったんです[resetdelay][resetfont][p]
 
 ""
-Line: 1517
+Line: 1518
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43318,7 +43381,7 @@ YA:
 [font size=25][delay speed=100]すずらんベルも、もう・・・必要ないです[resetdelay][resetfont][p]
 
 ""
-Line: 1522
+Line: 1523
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43329,7 +43392,7 @@ YA:
 [font size=25][delay speed=100]・・・では、失礼します[resetdelay][resetfont][p]
 
 ""
-Line: 1532
+Line: 1533
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43339,7 +43402,7 @@ YA:
 #①マルス①
 
 ""
-Line: 1537
+Line: 1538
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43351,7 +43414,7 @@ YA:
 
 
 ""
-Line: 1548
+Line: 1549
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43362,7 +43425,7 @@ YA:
 だ、[wait time=300]大丈夫ですか[delay speed=100]・・・[resetdelay]？[r]なんだかすごく神妙そうな面持ちで[p]
 
 ""
-Line: 1562
+Line: 1563
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43373,7 +43436,7 @@ YA:
 こ、[wait time=300]こんばんは。夜分遅くにすみません。[r]ソルシエール魔法学校、担任のマルスです。[p]
 
 ""
-Line: 1568
+Line: 1569
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43384,7 +43447,7 @@ YA:
 最後に[emb exp="f.name"][if exp="f.seibetu == 1]くん[else]さん[endif]が魔法学校に来てから[r]1か月ほど経ち、心配で様子を見に来たのですが…[p]
 
 ""
-Line: 1573
+Line: 1574
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43395,7 +43458,7 @@ YA:
 あの[delay speed=300]・・・[resetdelay][p]
 
 ""
-Line: 1579
+Line: 1580
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43407,7 +43470,7 @@ YA:
 
 
 ""
-Line: 1585
+Line: 1586
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43419,7 +43482,7 @@ YA:
 
 
 ""
-Line: 1592
+Line: 1593
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43431,7 +43494,7 @@ YA:
 
 
 ""
-Line: 1598
+Line: 1599
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43442,7 +43505,7 @@ YA:
 えぇと[delay speed=100]・・・[resetdelay]無理して話さなくても[r]いいんですからね[wait time=500]
 
 ""
-Line: 1605
+Line: 1606
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43453,7 +43516,7 @@ YA:
 そ、[wait time=300]そんなことが・・・！[p]
 
 ""
-Line: 1623
+Line: 1624
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43464,7 +43527,7 @@ YA:
 正直なところ、なんてお声をかけたらいいのか・・・[p]
 
 ""
-Line: 1628
+Line: 1629
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43475,7 +43538,7 @@ YA:
 [delay speed=500]・・・[resetdelay]でも[p]
 
 ""
-Line: 1634
+Line: 1635
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43486,7 +43549,7 @@ YA:
 がんばりましたね[p]
 
 ""
-Line: 1647
+Line: 1648
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43497,7 +43560,7 @@ YA:
 [emb exp="f.name"][if exp="f.seibetu == 1]くん[else]さん[endif]は、とっても勇敢で[r]担任として誇らしいです[p]
 
 ""
-Line: 1652
+Line: 1653
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43508,7 +43571,7 @@ YA:
 担任と言っても、まだ1学期間しか[r]経ってないですし、おこがましいかもしれませんが [p]
 
 ""
-Line: 1658
+Line: 1659
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43519,7 +43582,7 @@ YA:
 ですが、[emb exp="f.name"][if exp="f.seibetu == 1]くん[else]さん[endif]なら大丈夫です。[wait time=300][r]えと、無責任な言葉に聞こえるかもしれませんが[delay speed=100]・・・[resetdelay][p]
 
 ""
-Line: 1664
+Line: 1665
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43530,7 +43593,7 @@ YA:
 今の[emb exp="f.name"][if exp="f.seibetu == 1]くん[else]さん[endif]からは[r]何かとても強い意志を感じるのです[p]
 
 ""
-Line: 1669
+Line: 1670
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43541,7 +43604,7 @@ YA:
 だから僕は、笑顔の[emb exp="f.name"][if exp="f.seibetu == 1]くん[else]さん[endif]と学校で[r]お会い出来る日が来ると、確信しています[p]
 
 ""
-Line: 1674
+Line: 1675
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43552,7 +43615,7 @@ YA:
 [delay speed=300]・・・[resetdelay]それではまた、[wait time=300]学校でお会いしましょう[p]
 
 ""
-Line: 1679
+Line: 1680
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43563,7 +43626,7 @@ YA:
 それでも大丈夫ですよ[p]
 
 ""
-Line: 1698
+Line: 1696
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43574,7 +43637,7 @@ YA:
 ですが[delay speed=300]・・・[resetdelay][p]
 
 ""
-Line: 1704
+Line: 1702
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43585,7 +43648,7 @@ YA:
 こうしてぎゅうっとだけさせてください[p]
 
 ""
-Line: 1717
+Line: 1715
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43596,7 +43659,7 @@ YA:
 こ、こんな形で励ますことしかできませんが、少しでも[r][emb exp="f.name"][if exp="f.seibetu == 1]くん[else]さん[endif]のお力になれたら幸いです[p]
 
 ""
-Line: 1723
+Line: 1721
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43607,7 +43670,7 @@ YA:
 [delay speed=300]・・・[resetdelay]それでは、また[p]
 
 ""
-Line: 1729
+Line: 1727
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43617,7 +43680,7 @@ YA:
 #でびるん
 
 ""
-Line: 1740
+Line: 1742
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43628,7 +43691,7 @@ YA:
 おせーぞ[emb exp="f.name"]。[wait time=300][r]って、なぁに強く握りしめてんだ？[p]
 
 ""
-Line: 1757
+Line: 1759
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43641,7 +43704,7 @@ YA:
 
 
 ""
-Line: 1773
+Line: 1775
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43654,7 +43717,7 @@ YA:
 
 
 ""
-Line: 1783
+Line: 1785
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43665,7 +43728,7 @@ YA:
 おみゃー[delay speed=100]・・・[resetdelay][p]
 
 ""
-Line: 1794
+Line: 1796
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43677,7 +43740,7 @@ YA:
 
 
 ""
-Line: 1807
+Line: 1809
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43688,7 +43751,7 @@ YA:
 しょーがねーにゃあ、このオレサマも[r]トクベツにおみゃーの話を聞いてやるよ
 
 ""
-Line: 1814
+Line: 1816
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43700,7 +43763,7 @@ YA:
 
 
 ""
-Line: 1828
+Line: 1830
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43712,7 +43775,7 @@ YA:
 
 
 ""
-Line: 1835
+Line: 1837
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43723,7 +43786,7 @@ YA:
 なっ、なんか文句でもあんのか？[p]
 
 ""
-Line: 1865
+Line: 1867
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43735,7 +43798,7 @@ YA:
 
 
 ""
-Line: 1896
+Line: 1898
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43747,7 +43810,7 @@ YA:
 
 
 ""
-Line: 1902
+Line: 1904
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -43759,7 +43822,7 @@ YA:
 
 
 ""
-Line: 1917
+Line: 1919
 RU:
 NULL
 File: loop_Chapter1.ks
@@ -47928,7 +47991,7 @@ YA:
 #？？？①
 
 ""
-Line: 1642
+Line: 1643
 RU:
 NULL
 File: loop_Chapter4.ks
@@ -47939,7 +48002,7 @@ YA:
 幸せにして差し上げますからね[p]
 
 ""
-Line: 1654
+Line: 1655
 RU:
 NULL
 File: loop_Chapter4.ks
@@ -47950,7 +48013,7 @@ YA:
 このラズベリーパイうみゃそーだな！[p]
 
 ""
-Line: 1670
+Line: 1671
 RU:
 NULL
 File: loop_Chapter4.ks
@@ -47961,7 +48024,7 @@ YA:
 でしょう！1寸の狂いも焦げもなく[r]カンペキに焼けたのですぅ[p]
 
 ""
-Line: 1679
+Line: 1680
 RU:
 NULL
 File: loop_Chapter4.ks
@@ -47973,7 +48036,7 @@ YA:
 
 
 ""
-Line: 1684
+Line: 1685
 RU:
 NULL
 File: loop_Chapter4.ks
@@ -47985,7 +48048,7 @@ YA:
 
 
 ""
-Line: 1690
+Line: 1691
 RU:
 NULL
 File: loop_Chapter4.ks
@@ -47996,7 +48059,7 @@ YA:
 あ、[emb exp="f.name"]さん！[p]
 
 ""
-Line: 1697
+Line: 1698
 RU:
 NULL
 File: loop_Chapter4.ks
@@ -48007,7 +48070,7 @@ YA:
 ったく、なぁにぼーっとつったんてんだ？[r]早く来いよ[p]
 
 ""
-Line: 1703
+Line: 1704
 RU:
 NULL
 File: loop_Chapter4.ks
@@ -48019,7 +48082,7 @@ YA:
 
 
 ""
-Line: 1708
+Line: 1709
 RU:
 NULL
 File: loop_Chapter4.ks
@@ -48030,7 +48093,7 @@ YA:
 くぴゃあ・・・[p]
 
 ""
-Line: 1715
+Line: 1716
 RU:
 NULL
 File: loop_Chapter4.ks
@@ -48041,7 +48104,7 @@ YA:
 どうした？[p]
 
 ""
-Line: 1721
+Line: 1722
 RU:
 NULL
 File: loop_Chapter4.ks
@@ -48052,7 +48115,7 @@ YA:
 なんだかすごく・・・[r]すごぉーく[p]
 
 ""
-Line: 1726
+Line: 1727
 RU:
 NULL
 File: loop_Chapter4.ks
@@ -48064,7 +48127,7 @@ YA:
 
 
 ""
-Line: 1737
+Line: 1738
 RU:
 NULL
 File: loop_Chapter4.ks
@@ -48416,7 +48479,7 @@ YA:
 
 
 ""
-Line: 23
+Line: 276
 RU:
 NULL
 File: loop_kupya_2.ks
@@ -48427,7 +48490,7 @@ YA:
 昨晩、でびくんがお外に出てきて[r]なにやら怪しい動きをしていました[p]
 
 ""
-Line: 32
+Line: 285
 RU:
 NULL
 File: loop_kupya_2.ks
@@ -48440,7 +48503,7 @@ YA:
 
 
 ""
-Line: 37
+Line: 290
 RU:
 NULL
 File: loop_kupya_2.ks
@@ -48451,7 +48514,7 @@ YA:
 早速ですが…何かワタクシが[r]お力になれることはありますか？[wait time=300]
 
 ""
-Line: 46
+Line: 299
 RU:
 NULL
 File: loop_kupya_2.ks
@@ -48464,7 +48527,7 @@ YA:
 
 
 ""
-Line: 72
+Line: 325
 RU:
 NULL
 File: loop_kupya_2.ks
@@ -48475,7 +48538,7 @@ YA:
 何かワタクシがお力になれることはありますか？[wait time=300]
 
 ""
-Line: 81
+Line: 334
 RU:
 NULL
 File: loop_kupya_2.ks
@@ -48485,7 +48548,7 @@ YA:
 #でびるん
 
 ""
-Line: 100
+Line: 353
 RU:
 NULL
 File: loop_kupya_2.ks
@@ -48762,7 +48825,7 @@ YA:
 
 
 ""
-Line: 225
+Line: 223
 RU:
 NULL
 File: loop_kupya_3.ks
@@ -48774,7 +48837,7 @@ YA:
 
 
 ""
-Line: 240
+Line: 238
 RU:
 NULL
 File: loop_kupya_3.ks
@@ -48787,7 +48850,7 @@ YA:
 
 
 ""
-Line: 246
+Line: 244
 RU:
 NULL
 File: loop_kupya_3.ks
@@ -48798,7 +48861,7 @@ YA:
 なんですか[emb exp="f.name"]さん、もう…[r]からかわないでくださいよぅ[p]
 
 ""
-Line: 268
+Line: 266
 RU:
 NULL
 File: loop_kupya_3.ks
@@ -48811,7 +48874,7 @@ YA:
 
 
 ""
-Line: 280
+Line: 278
 RU:
 NULL
 File: loop_kupya_3.ks
@@ -48824,7 +48887,7 @@ YA:
 
 
 ""
-Line: 291
+Line: 289
 RU:
 NULL
 File: loop_kupya_3.ks
@@ -48835,7 +48898,7 @@ YA:
 [font size=50]うわあぁあぁあぁあぁあぁあぁあぁん[resetfont][p]
 
 ""
-Line: 304
+Line: 302
 RU:
 NULL
 File: loop_kupya_3.ks
@@ -48846,7 +48909,7 @@ YA:
 [font size=50]嘘ですぅ！ほんとは堕天使になんて[r]なりたくないですぅ！[resetfont][p]
 
 ""
-Line: 309
+Line: 307
 RU:
 NULL
 File: loop_kupya_3.ks
@@ -48857,7 +48920,7 @@ YA:
 [emb exp="f.name"]さんのこと[delay speed=100]・・・[resetdelay][r]でびくんのこと、忘れたくなんかないですぅう！[p]
 
 ""
-Line: 314
+Line: 312
 RU:
 NULL
 File: loop_kupya_3.ks
@@ -48868,7 +48931,7 @@ YA:
 [font size=50]ボクだって！[r]幸せになりたいですぅ！[resetfont][p]
 
 ""
-Line: 319
+Line: 317
 RU:
 NULL
 File: loop_kupya_3.ks
@@ -48879,7 +48942,7 @@ YA:
 [delay speed=100]ぅう・・・・・・[resetdelay][p]
 
 ""
-Line: 335
+Line: 333
 RU:
 NULL
 File: loop_kupya_3.ks
@@ -48890,7 +48953,7 @@ YA:
 [delay speed=100]・・・[resetdelay]たくさん泣いたら[r]なんだかすっきりしました[p]
 
 ""
-Line: 341
+Line: 339
 RU:
 NULL
 File: loop_kupya_3.ks
@@ -48901,7 +48964,7 @@ YA:
 な、なんですか？[p]
 
 ""
-Line: 353
+Line: 351
 RU:
 NULL
 File: loop_kupya_3.ks
@@ -48912,7 +48975,7 @@ YA:
 これ[delay speed=100]・・・[resetdelay]でびくんからですよね[p]
 
 ""
-Line: 360
+Line: 358
 RU:
 NULL
 File: loop_kupya_3.ks
@@ -48923,7 +48986,7 @@ YA:
 もー、隠しててもそれだけはお見通しですよぅ[p]
 
 ""
-Line: 365
+Line: 363
 RU:
 NULL
 File: loop_kupya_3.ks
@@ -48934,7 +48997,7 @@ YA:
 はむっ[p]
 
 ""
-Line: 371
+Line: 369
 RU:
 NULL
 File: loop_kupya_3.ks
@@ -48945,7 +49008,7 @@ YA:
 [delay speed=300]・・・[resetdelay]ちょっぴり時間が経って[r]パイ生地がしなしなですぅ[p]
 
 ""
-Line: 376
+Line: 374
 RU:
 NULL
 File: loop_kupya_3.ks
@@ -48956,7 +49019,7 @@ YA:
 ふふっ[delay speed=100]・・・[resetdelay]でもそんな所が愛おしくて[r]甘くって[delay speed=100]・・・[resetdelay]おいし[delay speed=100]・・・[resetdelay][p]
 
 ""
-Line: 382
+Line: 380
 RU:
 NULL
 File: loop_kupya_3.ks
@@ -48968,7 +49031,7 @@ YA:
 
 
 ""
-Line: 387
+Line: 385
 RU:
 NULL
 File: loop_kupya_3.ks
@@ -48981,7 +49044,7 @@ YA:
 
 
 ""
-Line: 393
+Line: 391
 RU:
 NULL
 File: loop_kupya_3.ks
@@ -48994,7 +49057,7 @@ YA:
 
 
 ""
-Line: 400
+Line: 398
 RU:
 NULL
 File: loop_kupya_3.ks
@@ -49005,7 +49068,7 @@ YA:
 おふたりのおかげで[r][delay speed=100]・・・[resetdelay]救われました。[p]
 
 ""
-Line: 412
+Line: 410
 RU:
 NULL
 File: loop_kupya_3.ks
@@ -49016,7 +49079,7 @@ YA:
 だから・・・[p]
 
 ""
-Line: 424
+Line: 422
 RU:
 NULL
 File: loop_kupya_3.ks
@@ -49027,7 +49090,7 @@ YA:
 だから、ボクは[r]もう自分の気持ちに嘘はつきません[p]
 
 ""
-Line: 432
+Line: 430
 RU:
 NULL
 File: loop_kupya_3.ks
@@ -49038,7 +49101,7 @@ YA:
 諦めたりだってしません[p]
 
 ""
-Line: 437
+Line: 435
 RU:
 NULL
 File: loop_kupya_3.ks
@@ -49049,7 +49112,7 @@ YA:
 立ち向かってみせます！[p]
 
 ""
-Line: 442
+Line: 440
 RU:
 NULL
 File: loop_kupya_3.ks
@@ -49060,7 +49123,7 @@ YA:
 でびくんの、[emb exp="f.name"]さんの[r]自分自身の、未来のために！[p]
 
 ""
-Line: 447
+Line: 445
 RU:
 NULL
 File: loop_kupya_3.ks
@@ -49071,7 +49134,7 @@ YA:
 [delay speed=100]・・・[resetdelay]招集の鐘が鳴ったので、教会に行って参ります[p]
 
 ""
-Line: 452
+Line: 450
 RU:
 NULL
 File: loop_kupya_3.ks
@@ -49082,7 +49145,7 @@ YA:
 1度あんな思いで悪魔に触れてしまった故[r]どうなってしまうかは分かりませんが[delay speed=100]・・・[resetdelay][p]
 
 ""
-Line: 457
+Line: 455
 RU:
 NULL
 File: loop_kupya_3.ks
@@ -49093,7 +49156,7 @@ YA:
 ですが、大丈夫な気がするんです[p]
 
 ""
-Line: 463
+Line: 461
 RU:
 NULL
 File: loop_kupya_3.ks
@@ -49104,7 +49167,7 @@ YA:
 だって先程まで、視界が真っ暗だったのに[p]
 
 ""
-Line: 468
+Line: 466
 RU:
 NULL
 File: loop_kupya_3.ks
@@ -49115,7 +49178,7 @@ YA:
 今はすっごく、澄んでるから[p]
 
 ""
-Line: 473
+Line: 471
 RU:
 NULL
 File: loop_kupya_3.ks
@@ -49127,7 +49190,7 @@ YA:
 
 
 ""
-Line: 479
+Line: 477
 RU:
 NULL
 File: loop_kupya_3.ks
@@ -49138,7 +49201,7 @@ YA:
 くぴゃ～[delay speed=100]・・・[resetdelay]でびくんに[p]
 
 ""
-Line: 485
+Line: 483
 RU:
 NULL
 File: loop_kupya_3.ks
@@ -49149,7 +49212,7 @@ YA:
 [emb exp="f.name"]さんに[p]
 
 ""
-Line: 490
+Line: 488
 RU:
 NULL
 File: loop_kupya_3.ks
@@ -49161,7 +49224,7 @@ YA:
 
 
 ""
-Line: 495
+Line: 493
 RU:
 NULL
 File: loop_kupya_3.ks
@@ -49173,7 +49236,7 @@ YA:
 
 
 ""
-Line: 503
+Line: 501
 RU:
 NULL
 File: loop_kupya_3.ks
@@ -49183,7 +49246,7 @@ YA:
 #でびるん
 
 ""
-Line: 547
+Line: 545
 RU:
 NULL
 File: loop_kupya_3.ks
@@ -49193,7 +49256,7 @@ YA:
 #クピャドエル
 
 ""
-Line: 576
+Line: 574
 RU:
 NULL
 File: loop_kupya_3.ks
@@ -49204,7 +49267,7 @@ YA:
 トゥルーアイで視えるすべての結末が集まりましたね[p]
 
 ""
-Line: 582
+Line: 580
 RU:
 NULL
 File: loop_kupya_3.ks
@@ -49215,7 +49278,7 @@ YA:
 [delay speed=100]・・・[resetdelay]しかしその様子では[r]理想の結末は見つからなかったのですね[p]
 
 ""
-Line: 589
+Line: 587
 RU:
 NULL
 File: loop_kupya_3.ks
@@ -49226,7 +49289,7 @@ YA:
 [delay speed=100]・・・[resetdelay][p]
 
 ""
-Line: 594
+Line: 592
 RU:
 NULL
 File: loop_kupya_3.ks
@@ -49237,7 +49300,7 @@ YA:
 しかしっ[delay speed=100]・・・[resetdelay]まだ諦めてはいけません！[p]
 
 ""
-Line: 601
+Line: 599
 RU:
 NULL
 File: loop_kupya_3.ks
@@ -49248,7 +49311,7 @@ YA:
 [ruby text="いん"]因[ruby text="が"]果[ruby text="りつ"]律が変わったことにより[r]まだどこかででびくんを救えると思うんです[p]
 
 ""
-Line: 606
+Line: 604
 RU:
 NULL
 File: loop_kupya_3.ks
@@ -49259,7 +49322,7 @@ YA:
 [font size=45]最後まで希望を捨てず、前へ進みましょう！[resetfont][p]
 
 ""
-Line: 611
+Line: 609
 RU:
 NULL
 File: loop_kupya_3.ks
@@ -49270,7 +49333,7 @@ YA:
 [delay speed=100]・・・[resetdelay]まだトゥルーアイから[r][ruby text="かす"]微かな希望が視える気がするのです[p]
 
 ""
-Line: 618
+Line: 616
 RU:
 NULL
 File: loop_kupya_3.ks
@@ -49281,7 +49344,7 @@ YA:
 それにしても、一体でびくんは[r]どこで救えるのでしょうかぁ[p]
 
 ""
-Line: 644
+Line: 642
 RU:
 NULL
 File: loop_kupya_3.ks
@@ -49292,7 +49355,7 @@ YA:
 ネオでびくんの時？[r]それとも、もう一度やり直した時？[p]
 
 ""
-Line: 649
+Line: 647
 RU:
 NULL
 File: loop_kupya_3.ks
@@ -49303,7 +49366,7 @@ YA:
 んもう…でびくんは本当に世話の焼ける子ですねぇ[p]
 
 ""
-Line: 655
+Line: 653
 RU:
 NULL
 File: loop_kupya_3.ks
@@ -49314,7 +49377,7 @@ YA:
 ワタクシももう少し感覚を研ぎ澄ませて[r]トゥルーエンドのヒントを探してみますね！[p]
 
 ""
-Line: 662
+Line: 660
 RU:
 NULL
 File: loop_kupya_3.ks
@@ -49491,7 +49554,7 @@ YA:
 召喚したみなさんからもでびくんの[r]真の名のヒントをいただけるといいですねぇ[p]
 
 ""
-Line: 118
+Line: 165
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -49502,7 +49565,7 @@ YA:
 しかし・・・契約者以外が安易に[r]悪魔の真の名を口にしてしまうと・・・[p]
 
 ""
-Line: 124
+Line: 171
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -49513,7 +49576,7 @@ YA:
 上級悪魔の名であればただではすみません[r]これは悪魔の性・・・彼らの本能なのです[p]
 
 ""
-Line: 129
+Line: 176
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -49524,7 +49587,7 @@ YA:
 [ruby text="⠀"]どうなってしまうのかは口にするのも[ruby text="はばか"]憚られるので[r]黙っておきますぅ！そこはお気を付けくださいねぇ[p]
 
 ""
-Line: 135
+Line: 182
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -49535,7 +49598,7 @@ YA:
 ヒントはトゥルーアイで視えた[r]情報を率直にお伝えしておりますぅ[p]
 
 ""
-Line: 145
+Line: 192
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -49546,7 +49609,7 @@ YA:
 日によって視える事柄が変わったりさっき視えてた[r]ものが突如視えなくなったりと不安定ではありますが…[p]
 
 ""
-Line: 150
+Line: 197
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -49557,7 +49620,7 @@ YA:
 [emb exp="f.name"]さんのお力になれたらば幸いなのです[r]皆が幸せになれる結末が見つけられることを信じて…[p]
 
 ""
-Line: 156
+Line: 203
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -49568,7 +49631,7 @@ YA:
 なんだか[emb exp="f.name"]さんはこの世界を[r]良い方向に導いてくれるような気がするのですぅ[p]
 
 ""
-Line: 166
+Line: 213
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -49583,7 +49646,7 @@ YA:
 
 
 ""
-Line: 172
+Line: 219
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -49594,7 +49657,7 @@ YA:
 [delay speed=100]・・・[resetdelay]正直、甘く見てました[p]
 
 ""
-Line: 186
+Line: 233
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -49605,7 +49668,7 @@ YA:
 [if exp="f.bel_name_first == 1]でびくんのお名前を呼べば無事に[r]ハッピーエンドを迎えられる[delay speed=100]・・・[resetdelay]って[else]でびくんのお名前を呼べば無事に食い止められて[r]ハッピーエンド[delay speed=100]・・・[resetdelay]って[endif][p]
 
 ""
-Line: 191
+Line: 238
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -49616,7 +49679,7 @@ YA:
 ですが、これで幸せの可能性が[r]絶たれた訳ではないですからね[p]
 
 ""
-Line: 197
+Line: 244
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -49627,7 +49690,7 @@ YA:
 くぴゃあ、へこたれませんよぅ！[p]
 
 ""
-Line: 203
+Line: 250
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -49638,7 +49701,7 @@ YA:
 幸せへの可能性はきっと[r]あちらこちらに散らばっています[p]
 
 ""
-Line: 213
+Line: 260
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -49649,7 +49712,7 @@ YA:
 探しましょう！トゥルーアイで視える[r]ヒントを手がかりに、様々な結末を見つけるのです！[p]
 
 ""
-Line: 219
+Line: 266
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -49660,7 +49723,7 @@ YA:
 きっと[emb exp="f.name"]さんの記録している[r][font color=0xEC6FC5 bold=true]エンディング一覧[resetfont]も手がかりになるはずですよぅ！[p]
 
 ""
-Line: 224
+Line: 271
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -49671,7 +49734,7 @@ YA:
 今のところ結末は[font color=0xEC6FC5 bold=true]30[resetfont]通り、そして[r]今まで見つけた数は[font color=0xEC6FC5 bold=true][emb exp="dc.endCount()"][resetfont]個…[p]
 
 ""
-Line: 229
+Line: 276
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -49682,7 +49745,7 @@ YA:
 きっとどこかに幸せな結末…そう[r][font color=0xEC6FC5 bold=true]トゥルーエンディング[resetfont]が待っているはずですぅ！[p]
 
 ""
-Line: 234
+Line: 281
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -49693,7 +49756,7 @@ YA:
 [ruby text="⠀"]ワタクシのお腹のおめめは邪眼じゃないですぅ！[r][ruby text="⠀"]天使のお腹の瞳は[ruby text="しん"]神[ruby text="がん"]眼と呼ばれるのですよぅ[p]
 
 ""
-Line: 294
+Line: 341
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -49704,7 +49767,7 @@ YA:
 中でもワタクシの真実を視ることのできる[r]トゥルーアイは、扱いがとても難しいのです[p]
 
 ""
-Line: 300
+Line: 347
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -49715,7 +49778,7 @@ YA:
 精神を統一し、物事の核心を見つめると[r]ぼうっと浮かびあがってくることもあれば…[p]
 
 ""
-Line: 305
+Line: 352
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -49727,7 +49790,7 @@ YA:
 
 
 ""
-Line: 310
+Line: 357
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -49738,7 +49801,7 @@ YA:
 [ruby text="⠀"]ワタクシはこの姿では真実の[ruby text="め"]瞳を凝らすために[r]ノイズとなるお顔のおめめは閉じているのですぅ[p]
 
 ""
-Line: 321
+Line: 368
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -49749,7 +49812,7 @@ YA:
 それくらい、魔神にとってのお腹の瞳は重要なもので[r]基本的に常時開けたままがデフォなのですが…[p]
 
 ""
-Line: 326
+Line: 373
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -49760,7 +49823,7 @@ YA:
 [if exp="f.koukai_kidoku"]いつも閉じている理由が走馬灯を通じて分かりました[r]でびくんにあんな過去があったなんて…胸が痛いのです[else]何故でびくんはいつも閉じてるのでしょうか？[r]きっと面倒くさいだけなのだとは思いますが…[endif] [p]
 
 ""
-Line: 332
+Line: 379
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -49771,7 +49834,7 @@ YA:
 もしかして…開眼したワタクシも[r]オッドアイだと思いましたか？[p]
 
 ""
-Line: 342
+Line: 389
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -49783,7 +49846,7 @@ YA:
 
 
 ""
-Line: 347
+Line: 394
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -49794,7 +49857,7 @@ YA:
 故にワタクシのようなしがない中級天使の[r]お顔のおめめは単色なのですぅ[p]
 
 ""
-Line: 354
+Line: 401
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -49805,7 +49868,7 @@ YA:
 ワタクシの大きな姿…[if exp="f.currentLoop == 1][r]びっくりさせちゃいましたよね[else]毎度[r]びっくりさせてしまいすみません[endif][p]
 
 ""
-Line: 364
+Line: 411
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -49816,7 +49879,7 @@ YA:
 一人称がボクになるのは…[r]元々のクセなのですぅ[p]
 
 ""
-Line: 369
+Line: 416
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -49827,7 +49890,7 @@ YA:
 昔から憧れの大天使様を真似ていたのですが[r]他の天使たちに皮肉を言われてしまい…[p]
 
 ""
-Line: 374
+Line: 421
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -49838,7 +49901,7 @@ YA:
 せめて小さな姿では[r]ワタクシと言うようにしているのです[p]
 
 ""
-Line: 379
+Line: 426
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -49849,7 +49912,7 @@ YA:
 こんなことで自分を偽るなんて…[r]馬鹿馬鹿しいですよねぇ[p]
 
 ""
-Line: 385
+Line: 432
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -49860,7 +49923,7 @@ YA:
 でびくんの真のお名前を予想してみたのですぅ！[r]あくまで予想なので聞き流して貰って構わないのですが…[p]
 
 ""
-Line: 395
+Line: 442
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -49871,7 +49934,7 @@ YA:
 ワタクシと同じく口癖があるので[r]それが名前に関係すると思うのです！[p]
 
 ""
-Line: 400
+Line: 447
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -49882,7 +49945,7 @@ YA:
 たぶんダギャなんちゃら～だとは思うのですが…[p]
 
 ""
-Line: 405
+Line: 452
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -49893,7 +49956,7 @@ YA:
 「ダギャマキコ」とかいかがでしょうか！[p]
 
 ""
-Line: 411
+Line: 458
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -49904,7 +49967,7 @@ YA:
 [delay speed=300]・・・[resetdelay]マキコはテキトーですぅ[p]
 
 ""
-Line: 417
+Line: 464
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -49915,7 +49978,7 @@ YA:
 でびくんの真のお名前[r]一体何なのでしょうかねぇ・・・[p]
 
 ""
-Line: 427
+Line: 474
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -49926,7 +49989,7 @@ YA:
 これさえわかればでびくんの暴走を止められるのです[r]がんばって探しましょう！えいえいおーなのです！[p]
 
 ""
-Line: 433
+Line: 480
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -49937,7 +50000,7 @@ YA:
 今はとにかく、でびくんの[r]真の名前を探しましょう[p]
 
 ""
-Line: 443
+Line: 490
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -49948,7 +50011,7 @@ YA:
 無理に今のでびくんを止めれば[r][emb exp="f.name"]さんの命が危険にさらされます[delay speed=100]・・・[resetdelay][p]
 
 ""
-Line: 448
+Line: 495
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -49959,7 +50022,7 @@ YA:
 しかし不等な契約を結ばれている中でも、[r]名前が分かればこっちのものなのです！[p]
 
 ""
-Line: 453
+Line: 500
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -49970,7 +50033,7 @@ YA:
 でびくんの哀しい結末を見て[r]もう一度やり直せたらいいのに…と思ったんです[p]
 
 ""
-Line: 463
+Line: 510
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -49981,7 +50044,7 @@ YA:
 それで[emb exp="f.name"]さんが本を開いた瞬間[r]元いた霊魂の泉に瞬間移動していてビックリしたのです[p]
 
 ""
-Line: 469
+Line: 516
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -49992,7 +50055,7 @@ YA:
 想いが通じ合ったみたいで嬉しかったのです[r]ロード魔法、まるで神のような能力ですね！[p]
 
 ""
-Line: 475
+Line: 522
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50003,7 +50066,7 @@ YA:
 [if exp="f.currentLoop == 2][else]何度も[endif]繰り返すたび[r]よかったなぁって思うようにしているのです[p]
 
 ""
-Line: 486
+Line: 533
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50014,7 +50077,7 @@ YA:
 完璧ではありませんが[r]記憶を引き継ぐことができること[delay speed=100]・・・[resetdelay][p]
 
 ""
-Line: 491
+Line: 538
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50025,7 +50088,7 @@ YA:
 そうでなかったら、[emb exp="f.name"]さんは[r]ずっとこのループの中でひとりぼっちだったのですよね[p]
 
 ""
-Line: 497
+Line: 544
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50036,7 +50099,7 @@ YA:
 そう思うと、ワタクシの存在が[emb exp="f.name"]さんの[r]心の支えになれている気がして、嬉しいのです[p]
 
 ""
-Line: 502
+Line: 549
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50047,7 +50110,7 @@ YA:
 っすみません、でびくんのことを考えていたら[r]フラッシュバックしてしまって[p]
 
 ""
-Line: 513
+Line: 560
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50058,7 +50121,7 @@ YA:
 …食い止めには成功したのにでびくん[r]目玉だけのお姿になってしまいましたね[p]
 
 ""
-Line: 518
+Line: 565
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50069,7 +50132,7 @@ YA:
 あまりにもいたたまれなくてワタクシは[r]目を覆ってしまいました、うろたえちゃいました[p]
 
 ""
-Line: 523
+Line: 570
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50080,7 +50143,7 @@ YA:
 …でびくんがどんなお姿になっても態度ひとつ変えない[r][emb exp="f.name"]さんはすごいです[p]
 
 ""
-Line: 528
+Line: 575
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50091,7 +50154,7 @@ YA:
 それはどんなでびくんも受け入れるという[r][emb exp="f.name"]さんなりの意思表示なのですね[p]
 
 ""
-Line: 534
+Line: 581
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50102,7 +50165,7 @@ YA:
 [emb exp="f.name"]さんはでびくんの本質をちゃんと[r]視ている、それは簡単にはできない素晴らしいことですよ[p]
 
 ""
-Line: 540
+Line: 587
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50113,7 +50176,7 @@ YA:
 [delay speed=100]・・・[resetdelay]
 
 ""
-Line: 545
+Line: 592
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50124,7 +50187,7 @@ YA:
 結婚って本来幸せであるべきものなのに[r]ウェディング姿のでびくんは心底嫌そうでしたね[p]
 
 ""
-Line: 555
+Line: 602
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50135,7 +50198,7 @@ YA:
 えと…でも、あれは[emb exp="f.name"]さんとの[r]結婚が嫌なのではないと思います！[p]
 
 ""
-Line: 560
+Line: 607
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50146,7 +50209,7 @@ YA:
 だって魔界の方々から軽蔑されることを[r]恐れていたからです[p]
 
 ""
-Line: 565
+Line: 612
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50157,7 +50220,7 @@ YA:
 魔界の呪縛なんかから[r]解き放たれたらいいのに[delay speed=100]・・・[resetdelay][p]
 
 ""
-Line: 571
+Line: 618
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50168,7 +50231,7 @@ YA:
 ってそれは、自身の気持ちを押し殺して天界のルールに[r]付き従うワタクシにも同じことが言えますね[p]
 
 ""
-Line: 577
+Line: 624
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50179,7 +50242,7 @@ YA:
 …周りからの評価を気にしないで[r]自分らしくいることって、すごく難しいですね[p]
 
 ""
-Line: 583
+Line: 630
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50190,7 +50253,7 @@ YA:
 全てを忘れて1からやり直す[delay speed=100]・・・[resetdelay][p]
 
 ""
-Line: 593
+Line: 640
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50201,7 +50264,7 @@ YA:
 あれは本当にでびくんにとっての[r]最適解だったのでしょうか？[p]
 
 ""
-Line: 598
+Line: 645
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50212,7 +50275,7 @@ YA:
 知らない方が幸せなこともあるとは聞きますが[r]なんだか腑に落ちないのです[delay speed=100]・・・[resetdelay][p]
 
 ""
-Line: 603
+Line: 650
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50223,7 +50286,7 @@ YA:
 …こんなこと聞くのも失礼ではありますが[r]ネオでびくんの食い止めに、失敗していますよね？[p]
 
 ""
-Line: 613
+Line: 660
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50234,7 +50297,7 @@ YA:
 これは真実の目を通して視えたのです。[r]超新星爆発でしょうか、目の前が真っ白になってそれで…[p]
 
 ""
-Line: 618
+Line: 665
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50245,7 +50308,7 @@ YA:
 だから…[emb exp="f.name"]さんが無事[r]やり直せたことがすごいなと思ったのですぅ[p]
 
 ""
-Line: 624
+Line: 671
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50256,7 +50319,7 @@ YA:
 あんな中でロード魔法を唱えられたのならナイスなのですぅ！[p]
 
 ""
-Line: 630
+Line: 677
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50267,7 +50330,7 @@ YA:
 ネオでびくんの食い止め、失敗しちゃいましたね[p]
 
 ""
-Line: 640
+Line: 687
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50278,7 +50341,7 @@ YA:
 一瞬でしたが身体が熱くなって[r]解けていくような感覚がして・・・[p]
 
 ""
-Line: 645
+Line: 692
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50289,7 +50352,7 @@ YA:
 あれが消えるという感覚なんですね・・・[r]何故だかあまり辛くはなかったような気がします[p]
 
 ""
-Line: 650
+Line: 697
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50300,7 +50363,7 @@ YA:
 でもあの超新星爆発に飲み込まれず無事に[r]チェックポイントまでロードできたなんてナイスですぅ！[p]
 
 ""
-Line: 656
+Line: 703
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50311,7 +50374,7 @@ YA:
 さすがは[emb exp="f.name"]さんですね！[r]
 
 ""
-Line: 662
+Line: 709
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50322,7 +50385,7 @@ YA:
 天使の朝は早いのです！[p]
 
 ""
-Line: 672
+Line: 719
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50333,7 +50396,7 @@ YA:
 朝は噴水で顔を洗って、前髪を整えて、エンジェル[r]パウダーをぱふぱふして…耳あてを付けるのですぅ！[p]
 
 ""
-Line: 677
+Line: 724
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50344,7 +50407,7 @@ YA:
 天使はみぃんなオシャレさんなのですよぅ♪[r]
 
 ""
-Line: 683
+Line: 730
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50355,7 +50418,7 @@ YA:
 かれこれループするのは[r]もう[emb exp="f.currentLoop-1"]回[delay speed=100]・・・[resetdelay][p]
 
 ""
-Line: 693
+Line: 740
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50366,7 +50429,7 @@ YA:
 いくら体力はあろうと心はすり減っていきます[r]あまりご無理はなさらぬように[delay speed=100]・・・[resetdelay][p]
 
 ""
-Line: 699
+Line: 746
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50377,7 +50440,7 @@ YA:
 [delay speed=100]・・・[resetdelay]ってワタクシが言っても説得力ありませんね[p]
 
 ""
-Line: 705
+Line: 752
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50388,7 +50451,7 @@ YA:
 かれこれやり直して[r]もう[emb exp="f.currentLoop-1"]回[delay speed=100]・・・[resetdelay][p]
 
 ""
-Line: 714
+Line: 761
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50399,7 +50462,7 @@ YA:
 [emb exp="f.name"]さん[delay speed=100]・・・[resetdelay][r]だ、大丈夫ですか？[p]
 
 ""
-Line: 720
+Line: 767
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50410,7 +50473,7 @@ YA:
 [delay speed=100]・・・・・・[resetdelay]心配ですぅ[p]
 
 ""
-Line: 725
+Line: 772
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50421,7 +50484,7 @@ YA:
 [delay speed=100]・・・[resetdelay]
 
 ""
-Line: 730
+Line: 777
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50432,7 +50495,7 @@ YA:
 ご、ご安心ください！ワタクシはこの通り[r]もう元気いっぱいなのですぅ[p]
 
 ""
-Line: 740
+Line: 787
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50443,7 +50506,7 @@ YA:
 天使であろうワタクシが笑顔でなきゃ[r][emb exp="f.name"]さんも不安ですものね[p]
 
 ""
-Line: 746
+Line: 793
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50454,7 +50517,7 @@ YA:
 ご心配おかけしましたぁ！えぇと[wait time=300][r]
 
 ""
-Line: 751
+Line: 798
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50465,7 +50528,7 @@ YA:
 [delay speed=100]・・・[resetdelay]昨日はご心配をおかけしてすみませんでした[p]
 
 ""
-Line: 761
+Line: 808
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50476,7 +50539,7 @@ YA:
 でびくんに触れられて・・・[r]嬉しかった・・・[p]
 
 ""
-Line: 767
+Line: 814
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50487,7 +50550,7 @@ YA:
 くぴゃっ！？今言ったことは[r]天界の皆様にはナイショですぅ！[p]
 
 ""
-Line: 773
+Line: 820
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50498,7 +50561,7 @@ YA:
 [delay speed=100]・・・[resetdelay]っ、昨日はすみません[p]
 
 ""
-Line: 783
+Line: 830
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50509,7 +50572,7 @@ YA:
 でびくんに触れられることが[r]繰り返す日々の中で唯一の幸せで・・・[p]
 
 ""
-Line: 788
+Line: 835
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50520,7 +50583,7 @@ YA:
 こんなことでしか幸せを享受できないなんて・・・[p]
 
 ""
-Line: 794
+Line: 841
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50531,7 +50594,7 @@ YA:
 ってネガティブになってはいけませんね！[r]
 
 ""
-Line: 800
+Line: 847
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50542,7 +50605,7 @@ YA:
 [delay speed=100]・・・[resetdelay]今宵またでびくんに触れられる[p]
 
 ""
-Line: 810
+Line: 857
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50553,7 +50616,7 @@ YA:
 [delay speed=300]・・・[resetdelay]でびくん[p]
 
 ""
-Line: 816
+Line: 863
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50564,7 +50627,7 @@ YA:
 はっ、[wait time=100]す…すみません[r][wait time=300]
 
 ""
-Line: 822
+Line: 869
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50575,7 +50638,7 @@ YA:
 昨日のジャムでべったべたなでびくん…[r]食べ方が下手っぴでかわいらしいのですぅ♥[p]
 
 ""
-Line: 832
+Line: 879
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50586,7 +50649,7 @@ YA:
 それにしてもラズベリーパイ[delay speed=300]・・・[resetdelay][r]懐かしいのですぅ[p]
 
 ""
-Line: 838
+Line: 885
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50597,7 +50660,7 @@ YA:
 あぁ、いえ[delay speed=100]・・・[resetdelay]こちらの話ですぅ[r]
 
 ""
-Line: 844
+Line: 891
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50608,7 +50671,7 @@ YA:
 昨晩はラズベリーパイではなく[r]ブルーベリーパイを食べたのですねぇ！[p]
 
 ""
-Line: 854
+Line: 901
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50619,7 +50682,7 @@ YA:
 でびくんのミスだとは思いますが、同じ時を[r]繰り返していてもこのような変化があるのは興味深いですぅ[p]
 
 ""
-Line: 860
+Line: 907
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50630,7 +50693,7 @@ YA:
 もしかしたらワタクシたちの行動によって[r]時間にズレが生じて事象が変わっている…[p]
 
 ""
-Line: 866
+Line: 913
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50641,7 +50704,7 @@ YA:
 いわゆるバタフライエフェクトなのかもしれませんねぇ！[p]
 
 ""
-Line: 872
+Line: 919
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50652,7 +50715,7 @@ YA:
 窓の外からチラっと見ましたよ！昨日食べていた[r][if exp="f.blueberry == 1"]ブルーベリー[else]ラズベリー[endif]パイ…すごく美味しそうでしたねぇ！[p]
 
 ""
-Line: 882
+Line: 929
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50663,7 +50726,7 @@ YA:
 ワタクシは酸っぱいのはあまり得意ではないので[r]クリームたっぷりの甘ぁいカスタードパイがいいですぅ[p]
 
 ""
-Line: 888
+Line: 935
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50674,7 +50737,7 @@ YA:
 いつかカスタードパイも・・・[r]みんなで食べましょうね！[p]
 
 ""
-Line: 893
+Line: 940
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50685,7 +50748,7 @@ YA:
 [if exp="f.currentLoop == 1]でびくん、なんだか気持ち悪そうです…[else]相変わらずでびくんは気持ち悪そうで[r]見ていてこっちが辛くなってきますぅ[endif][p]
 
 ""
-Line: 903
+Line: 950
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50696,7 +50759,7 @@ YA:
 [if exp="f.currentLoop == 1]あれは魔力過多で吐き気をを催しているのです、[r]あんな小さな体では負担すぎます[else]あんな小さな体では負担すぎるのにどうして…[endif][p]
 
 ""
-Line: 909
+Line: 956
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50707,7 +50770,7 @@ YA:
 [if exp="f.currentLoop == 1]…あそこまでして魔力を集める理由が[r]まるで分からないのですぅ[else]…けどでびくんをあそこまで突き動かすものの正体が[r]少しずつ分かってきたような気がします[endif][p]
 
 ""
-Line: 914
+Line: 961
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50718,7 +50781,7 @@ YA:
 あんな姿にならなくても[r]でびくんはでびくんのままでいいのに…[p]
 
 ""
-Line: 924
+Line: 971
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50729,7 +50792,7 @@ YA:
 どうしたらでびくんにそれを[r]気付かせてあげられるのでしょうか[p]
 
 ""
-Line: 929
+Line: 976
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50740,7 +50803,7 @@ YA:
 [if exp="f.currentLoop == 1]邪眼に人格が乗っ取られ始め[r]狂暴になっているように感じます[else]でびくん…邪眼に人格が[r]乗っ取られ始め、狂暴になって…[endif][p]
 
 ""
-Line: 939
+Line: 986
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50751,7 +50814,7 @@ YA:
 [if exp="f.currentLoop == 1]あんなのでびくんじゃないです！[r]とっても心配ですぅ…[else]挙句自身の五感まで失い始めて…[r]そこまでして得たいものってなんなのでしょうか[endif][p]
 
 ""
-Line: 945
+Line: 992
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50762,7 +50825,7 @@ YA:
 [delay speed=300]・・・[resetdelay][p]
 
 ""
-Line: 950
+Line: 997
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50773,7 +50836,7 @@ YA:
 [delay speed=100]・・・[resetdelay]気を取り直して[r]えぇと、
 
 ""
-Line: 955
+Line: 1002
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50784,7 +50847,7 @@ YA:
 でびくんはただ自分が本当に望んでることに[r]気付いていないだけなのですぅ[p]
 
 ""
-Line: 965
+Line: 1012
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50795,7 +50858,7 @@ YA:
 失ってはじめて気付くこと…それを失う前に[r]ワタクシたちが気付かせてあげないといけませんね[p]
 
 ""
-Line: 971
+Line: 1018
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50806,7 +50869,7 @@ YA:
 [delay speed=100]・・・[resetdelay]ッ[if exp="f.kupya_syouziki == 1]やっぱり[else]正直[endif]！[p]
 
 ""
-Line: 981
+Line: 1028
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50817,7 +50880,7 @@ YA:
 [if exp="f.kupya_syouziki == 1]やっぱり[delay speed=100]・・・[resetdelay]この日は[else][delay speed=100]・・・[resetdelay]正直[endif]、明日が来るのが憂鬱です[p]
 
 ""
-Line: 987
+Line: 1034
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50828,7 +50891,7 @@ YA:
 辛そうなでびくんを目の前にして[r]ワタクシはどうすることもできないなんて[p]
 
 ""
-Line: 992
+Line: 1039
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50839,7 +50902,7 @@ YA:
 [delay speed=100]・・・[resetdelay]ワタクシにもっと力があったら[r]皆様を幸せに導くことができるのに[p]
 
 ""
-Line: 998
+Line: 1045
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50850,7 +50913,7 @@ YA:
 [delay speed=200]・・・[resetdelay]失礼しました、えぇと[wait time=300]
 
 ""
-Line: 1007
+Line: 1054
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50861,7 +50924,7 @@ YA:
 地上の皆様は[r]よく勘違いされておりますが…[p]
 
 ""
-Line: 1017
+Line: 1064
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50872,7 +50935,7 @@ YA:
 元来天使は、善と悪のバランスを保つべく地上に[r]悪を増幅させる悪魔と対峙するための存在なのですぅ[p]
 
 ""
-Line: 1022
+Line: 1069
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50883,7 +50946,7 @@ YA:
 なので地上のみなさんへの干渉は推奨されていないのです。[r]例えそれが悪魔に堕とされてしまった方だとしても…[p]
 
 ""
-Line: 1027
+Line: 1074
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50894,7 +50957,7 @@ YA:
 それはエクソシストさんのお仕事で、ワタクシたち天使は[r]悪魔に堕とされる前に手立てを打っていなくてはならない…[p]
 
 ""
-Line: 1032
+Line: 1079
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50905,7 +50968,7 @@ YA:
 その為、地上の皆様の幸せは祈りつつも[r]全員を幸せに導けるような大層な存在ではないのです[p]
 
 ""
-Line: 1037
+Line: 1084
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50917,7 +50980,7 @@ YA:
 
 
 ""
-Line: 1043
+Line: 1090
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50929,7 +50992,7 @@ YA:
 
 
 ""
-Line: 1049
+Line: 1096
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50940,7 +51003,7 @@ YA:
 トゥルーアイで視えるすべての結末が集まりましたね[p]
 
 ""
-Line: 1059
+Line: 1106
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50951,7 +51014,7 @@ YA:
 [delay speed=100]・・・[resetdelay]しかしその様子では[r]理想の結末は見つからなかったのですね[p]
 
 ""
-Line: 1065
+Line: 1112
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50962,7 +51025,7 @@ YA:
 [delay speed=100]・・・[resetdelay][p]
 
 ""
-Line: 1071
+Line: 1118
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50973,7 +51036,7 @@ YA:
 しかしっ[delay speed=100]・・・[resetdelay]まだ諦めてはいけません！[p]
 
 ""
-Line: 1077
+Line: 1124
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50984,7 +51047,7 @@ YA:
 [ruby text="いん"]因[ruby text="が"]果[ruby text="りつ"]律が変わったことにより[r]まだどこかででびくんを救えると思うんです[p]
 
 ""
-Line: 1082
+Line: 1129
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -50995,7 +51058,7 @@ YA:
 [font size=45]最後まで希望を捨てず、前へ進みましょう！[resetfont][p]
 
 ""
-Line: 1087
+Line: 1134
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -51006,7 +51069,7 @@ YA:
 [delay speed=100]・・・[resetdelay]まだトゥルーアイから[r][ruby text="かす"]微かな希望が視える気がするのです[p]
 
 ""
-Line: 1093
+Line: 1140
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -51017,7 +51080,7 @@ YA:
 一体でびくんはどこで救えるのでしょうかぁ[r]ネオでびくんの時？もう一度やり直した時？[p]
 
 ""
-Line: 1103
+Line: 1150
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -51028,7 +51091,7 @@ YA:
 もう…でびくんは本当に手間のかかる子ですねぇ[p]
 
 ""
-Line: 1109
+Line: 1156
 RU:
 NULL
 File: loop_kupya_talk.ks
@@ -52154,7 +52217,7 @@ YA:
 
 
 ""
-Line: 177
+Line: 178
 RU:
 NULL
 File: mp_hantei2.ks
@@ -52166,7 +52229,7 @@ YA:
 
 
 ""
-Line: 184
+Line: 185
 RU:
 NULL
 File: mp_hantei2.ks
@@ -52177,7 +52240,7 @@ YA:
 [delay speed=300]・・・[resetdelay]うーん足りねぇなあー[r]普通に足りねぇ[p]
 
 ""
-Line: 197
+Line: 198
 RU:
 NULL
 File: mp_hantei2.ks
@@ -52188,7 +52251,7 @@ YA:
 [delay speed=300]・・・[resetdelay]うーん全然足りねぇなあー[r]もはやわざとか疑うくらいには足りねぇ[p]
 
 ""
-Line: 209
+Line: 210
 RU:
 NULL
 File: mp_hantei2.ks
@@ -52199,7 +52262,7 @@ YA:
 [font size=50]ゼ、[wait time=300]ゼロパーセントォ！？！？[resetfont][p]
 
 ""
-Line: 222
+Line: 223
 RU:
 NULL
 File: mp_hantei2.ks
@@ -52210,7 +52273,7 @@ YA:
 昨日はちゃんとやってただろうが[r][wait time=300]なんなんだ！？[wait time=300]おみゃー[p]
 
 ""
-Line: 227
+Line: 228
 RU:
 NULL
 File: mp_hantei2.ks
@@ -52222,7 +52285,7 @@ YA:
 
 
 ""
-Line: 232
+Line: 233
 RU:
 NULL
 File: mp_hantei2.ks
@@ -52234,7 +52297,7 @@ YA:
 
 
 ""
-Line: 238
+Line: 239
 RU:
 NULL
 File: mp_hantei2.ks
@@ -52245,7 +52308,7 @@ YA:
 わかったぞ！オレサマの反応を見るために[r]"わざと"やってるだろ、邪眼でお見通しだぞ！[p]
 
 ""
-Line: 245
+Line: 246
 RU:
 NULL
 File: mp_hantei2.ks
@@ -52257,7 +52320,7 @@ YA:
 
 
 ""
-Line: 250
+Line: 251
 RU:
 NULL
 File: mp_hantei2.ks
@@ -52268,7 +52331,7 @@ YA:
 だーもう何も反応してやんねぇ[p]
 
 ""
-Line: 257
+Line: 258
 RU:
 NULL
 File: mp_hantei2.ks
@@ -52279,7 +52342,7 @@ YA:
 [delay speed=300]・・・[resetdelay][p]
 
 ""
-Line: 263
+Line: 264
 RU:
 NULL
 File: mp_hantei2.ks
@@ -52290,7 +52353,7 @@ YA:
 魔力？[wait time=300]吸ってもやんねーよ[p]
 
 ""
-Line: 269
+Line: 270
 RU:
 NULL
 File: mp_hantei2.ks
@@ -52301,7 +52364,7 @@ YA:
 [delay speed=300]・・・・・・[resetdelay][p]
 
 ""
-Line: 275
+Line: 276
 RU:
 NULL
 File: mp_hantei2.ks
@@ -52312,7 +52375,7 @@ YA:
 [delay speed=300]・・・・・・・・[resetdelay][p]
 
 ""
-Line: 280
+Line: 281
 RU:
 NULL
 File: mp_hantei2.ks
@@ -52323,7 +52386,7 @@ YA:
 もういい、魔界帰る[p]
 
 ""
-Line: 289
+Line: 290
 RU:
 NULL
 File: mp_hantei2.ks
@@ -52335,7 +52398,7 @@ YA:
 
 
 ""
-Line: 300
+Line: 301
 RU:
 NULL
 File: mp_hantei2.ks
@@ -52348,7 +52411,7 @@ YA:
 
 
 ""
-Line: 306
+Line: 307
 RU:
 NULL
 File: mp_hantei2.ks
@@ -52360,7 +52423,7 @@ YA:
 
 
 ""
-Line: 314
+Line: 315
 RU:
 NULL
 File: mp_hantei2.ks
@@ -52372,7 +52435,7 @@ YA:
 
 
 ""
-Line: 321
+Line: 322
 RU:
 NULL
 File: mp_hantei2.ks
@@ -52385,7 +52448,7 @@ YA:
 
 
 ""
-Line: 329
+Line: 330
 RU:
 NULL
 File: mp_hantei2.ks
@@ -52397,7 +52460,7 @@ YA:
 
 
 ""
-Line: 336
+Line: 337
 RU:
 NULL
 File: mp_hantei2.ks
@@ -52409,7 +52472,7 @@ YA:
 
 
 ""
-Line: 344
+Line: 345
 RU:
 NULL
 File: mp_hantei2.ks
@@ -52421,7 +52484,7 @@ YA:
 
 
 ""
-Line: 352
+Line: 353
 RU:
 NULL
 File: mp_hantei2.ks
@@ -52433,7 +52496,7 @@ YA:
 
 
 ""
-Line: 371
+Line: 372
 RU:
 NULL
 File: mp_hantei2.ks
@@ -52444,7 +52507,7 @@ YA:
 あ、そーだ。ちょっくら外に仕掛けを施してくるから[r]おみゃーは先に寝室行ってろ。[p]
 
 ""
-Line: 383
+Line: 384
 RU:
 NULL
 File: mp_hantei2.ks
@@ -52455,7 +52518,7 @@ YA:
 [delay speed=100]・・・[resetdelay]フフーン、なんだ？[r]仕掛けが気になるか？[p]
 
 ""
-Line: 389
+Line: 390
 RU:
 NULL
 File: mp_hantei2.ks
@@ -52466,7 +52529,7 @@ YA:
 オレサマに信心深いおみゃーには[r]トクベツに教えてやろう！[p]
 
 ""
-Line: 395
+Line: 396
 RU:
 NULL
 File: mp_hantei2.ks
@@ -52477,7 +52540,7 @@ YA:
 本日、オレサマの不完全であった[r]邪神能力が覚醒したのだァ！[p]
 
 ""
-Line: 401
+Line: 402
 RU:
 NULL
 File: mp_hantei2.ks
@@ -52488,7 +52551,7 @@ YA:
 魔力を吸い尽くす見えざる怠惰の根を[r][ruby text="⠀"]マジリシア中に[ruby text="は"]蔓[ruby text="びこ"]延らせにいくんだぜ！[p]
 
 ""
-Line: 407
+Line: 408
 RU:
 NULL
 File: mp_hantei2.ks
@@ -52499,7 +52562,7 @@ YA:
 これも良質な魔力を大量に回収できたおかげ…[r]よくやったぞ[emb exp="f.name"][p]
 
 ""
-Line: 413
+Line: 414
 RU:
 NULL
 File: mp_hantei2.ks
@@ -52510,7 +52573,7 @@ YA:
 引き続きコネクショんを続けて、オレサマが[r]神の姿になれちまうくらい莫大な魔力を回収するぞ！[p]
 
 ""
-Line: 420
+Line: 421
 RU:
 NULL
 File: mp_hantei2.ks
@@ -52521,7 +52584,7 @@ YA:
 [font size=50][emb exp="f.mp"]％！！！！[resetfont][p]
 
 ""
-Line: 456
+Line: 457
 RU:
 NULL
 File: mp_hantei2.ks
@@ -56777,7 +56840,7 @@ YA:
 [if exp="!f.name"]召喚士[else][emb exp="f.name"][endif]さんと契約を結んでからの[r]お家での様子をご紹介しますぅ！[p]
 
 ""
-Line: 141
+Line: 140
 RU:
 NULL
 File: omake_geki.ks
@@ -56789,7 +56852,7 @@ YA:
 
 
 ""
-Line: 147
+Line: 146
 RU:
 NULL
 File: omake_geki.ks
@@ -56801,7 +56864,7 @@ YA:
 
 
 ""
-Line: 161
+Line: 163
 RU:
 NULL
 File: omake_geki.ks
@@ -56812,7 +56875,7 @@ YA:
 おぉ、こりゃこの前の！[p]
 
 ""
-Line: 167
+Line: 169
 RU:
 NULL
 File: omake_geki.ks
@@ -56823,7 +56886,7 @@ YA:
 学校っつーのは朝早いんだなー[r]クソ眠い中食った覚えがあるぜ[p]
 
 ""
-Line: 172
+Line: 174
 RU:
 NULL
 File: omake_geki.ks
@@ -56834,7 +56897,7 @@ YA:
 やっぱりパンに塗るのは[r]ミルクジャムに限りますねぇ♪[p]
 
 ""
-Line: 177
+Line: 179
 RU:
 NULL
 File: omake_geki.ks
@@ -56845,7 +56908,7 @@ YA:
 じ、邪道すぎるだろ[r]なんだよミルクのジャムって…[p]
 
 ""
-Line: 182
+Line: 184
 RU:
 NULL
 File: omake_geki.ks
@@ -56856,7 +56919,7 @@ YA:
 お次はこちら！[p]
 
 ""
-Line: 188
+Line: 190
 RU:
 NULL
 File: omake_geki.ks
@@ -56867,7 +56930,7 @@ YA:
 お風呂上がりの熱風魔法[r]乾かしでびくんですぅ[p]
 
 ""
-Line: 193
+Line: 195
 RU:
 NULL
 File: omake_geki.ks
@@ -56878,7 +56941,7 @@ YA:
 別に生乾きでもいいが…[r]ま、こういうのも悪くないな[p]
 
 ""
-Line: 198
+Line: 200
 RU:
 NULL
 File: omake_geki.ks
@@ -56889,7 +56952,7 @@ YA:
 ビシャビシャのままお布団にダイブされるのは[r]たまったもんじゃないですからねぇ[p]
 
 ""
-Line: 203
+Line: 205
 RU:
 NULL
 File: omake_geki.ks
@@ -56900,7 +56963,7 @@ YA:
 最後はこちら…[p]
 
 ""
-Line: 210
+Line: 212
 RU:
 NULL
 File: omake_geki.ks
@@ -56911,7 +56974,7 @@ YA:
 [font size=50]ち、ちょ！？[r]いつの間にそれをっ[resetfont][p]
 
 ""
-Line: 218
+Line: 220
 RU:
 NULL
 File: omake_geki.ks
@@ -56922,7 +56985,7 @@ YA:
 [if exp="!f.name"]召喚士[else][emb exp="f.name"][endif]さんの脱ぎたてほやほやローブを[r]こっそり着ているでびくんですぅ[p]
 
 ""
-Line: 223
+Line: 225
 RU:
 NULL
 File: omake_geki.ks
@@ -56934,7 +56997,7 @@ YA:
 
 
 ""
-Line: 228
+Line: 230
 RU:
 NULL
 File: omake_geki.ks
@@ -56945,7 +57008,7 @@ YA:
 劇場はこれにてお開きだ[r][font size=50]あばよ[resetfont][p]
 
 ""
-Line: 254
+Line: 256
 RU:
 NULL
 File: omake_geki.ks
@@ -56956,7 +57019,7 @@ YA:
 くぴゃーんそんなぁ！[p]
 
 ""
-Line: 260
+Line: 262
 RU:
 NULL
 File: omake_geki.ks
@@ -56967,7 +57030,7 @@ YA:
 [delay speed=300]・・・[resetdelay]ふふ[p]
 
 ""
-Line: 266
+Line: 268
 RU:
 NULL
 File: omake_geki.ks
@@ -56979,7 +57042,7 @@ YA:
 
 
 ""
-Line: 273
+Line: 275
 RU:
 NULL
 File: omake_geki.ks
@@ -56990,7 +57053,7 @@ YA:
 [if exp="!f.name"]召喚士[else][emb exp="f.name"][endif]さんっ[p]
 
 ""
-Line: 279
+Line: 281
 RU:
 NULL
 File: omake_geki.ks
@@ -57001,7 +57064,7 @@ YA:
 ここまで本当にありがとうございましたぁ！[p]
 
 ""
-Line: 294
+Line: 296
 RU:
 NULL
 File: omake_geki.ks
@@ -57012,7 +57075,7 @@ YA:
 そ、そう言われるとなんだか…[r]もの寂しくなってきたぞ[p]
 
 ""
-Line: 300
+Line: 302
 RU:
 NULL
 File: omake_geki.ks
@@ -57023,7 +57086,7 @@ YA:
 あらあら、じゃあ延長戦行きますぅ？[p]
 
 ""
-Line: 315
+Line: 317
 RU:
 NULL
 File: omake_geki.ks
@@ -57034,7 +57097,7 @@ YA:
 まだ出し惜しみしている[r]写真がこぉーんなにも…[p]
 
 ""
-Line: 330
+Line: 332
 RU:
 NULL
 File: omake_geki.ks
@@ -57045,7 +57108,7 @@ YA:
 [font size=50]やめんか！！！[resetfont][p]
 
 ""
-Line: 338
+Line: 340
 RU:
 NULL
 File: omake_geki.ks
@@ -58584,7 +58647,7 @@ YA:
 [delay speed=100]・・・[resetdelay]この世界は、私の宝物なんです[p]
 
 ""
-Line: 170
+Line: 172
 RU:
 NULL
 File: omake_yume_kupya.ks
@@ -58595,7 +58658,7 @@ YA:
 この世界が、思い出が[delay speed=100]・・・[resetdelay][r]あなたの宝物にもなりますように！[p]
 
 ""
-Line: 176
+Line: 178
 RU:
 NULL
 File: omake_yume_kupya.ks
@@ -58606,7 +58669,7 @@ YA:
 あ、良かったらどの子が気に入ったーとか[r]感想をくれたらうれしいなーみたいな[p]
 
 ""
-Line: 182
+Line: 184
 RU:
 NULL
 File: omake_yume_kupya.ks
@@ -58617,7 +58680,7 @@ YA:
 それ言われるとなんだか[r]やりたくなくなるんだよな[p]
 
 ""
-Line: 188
+Line: 190
 RU:
 NULL
 File: omake_yume_kupya.ks
@@ -58628,7 +58691,7 @@ YA:
 [delay speed=100]・・・[resetdelay]私の意向次第では全てを[r]消し去ることだって出来るんだぞ[p]
 
 ""
-Line: 199
+Line: 201
 RU:
 NULL
 File: omake_yume_kupya.ks
@@ -58639,7 +58702,7 @@ YA:
 つ、次だ！次！[p]
 
 ""
-Line: 216
+Line: 218
 RU:
 NULL
 File: omake_yume_kupya.ks
@@ -58650,7 +58713,7 @@ YA:
 はぁ、バグ修正疲れたな[p]
 
 ""
-Line: 241
+Line: 243
 RU:
 NULL
 File: omake_yume_kupya.ks
@@ -58661,7 +58724,7 @@ YA:
 さっきのやつの仲間か…[p]
 
 ""
-Line: 247
+Line: 249
 RU:
 NULL
 File: omake_yume_kupya.ks
@@ -58672,7 +58735,7 @@ YA:
 何か不具合があればフォームにご報告をお願いします[p]
 
 ""
-Line: 253
+Line: 255
 RU:
 NULL
 File: omake_yume_kupya.ks
@@ -58683,7 +58746,7 @@ YA:
 なんだなんだぁ？[r]バグが怖いのかー？[p]
 
 ""
-Line: 268
+Line: 270
 RU:
 NULL
 File: omake_yume_kupya.ks
@@ -58695,7 +58758,7 @@ YA:
 
 
 ""
-Line: 274
+Line: 276
 RU:
 NULL
 File: omake_yume_kupya.ks
@@ -58706,7 +58769,7 @@ YA:
 [font size=50]ちょ、やめい！！！！[r]な、なんだこのバグはッ[resetfont][wait time=100][p]
 
 ""
-Line: 327
+Line: 329
 RU:
 NULL
 File: omake_yume_kupya.ks
@@ -58717,7 +58780,7 @@ YA:
 [font size=50]コラー！！！！！[resetfont][r]やめんかい！！！！[wait time=100][p]
 
 ""
-Line: 352
+Line: 354
 RU:
 NULL
 File: omake_yume_kupya.ks
@@ -58728,7 +58791,7 @@ YA:
 おいしゅー！[p]
 
 ""
-Line: 378
+Line: 380
 RU:
 NULL
 File: omake_yume_kupya.ks
@@ -58739,7 +58802,7 @@ YA:
 今度はなんだ[p]
 
 ""
-Line: 384
+Line: 386
 RU:
 NULL
 File: omake_yume_kupya.ks
@@ -58751,7 +58814,7 @@ YA:
 
 
 ""
-Line: 390
+Line: 392
 RU:
 NULL
 File: omake_yume_kupya.ks
@@ -58762,7 +58825,7 @@ YA:
 おみゃ、もしかしてこの曲作った音楽家か？[p]
 
 ""
-Line: 396
+Line: 398
 RU:
 NULL
 File: omake_yume_kupya.ks
@@ -58774,7 +58837,7 @@ YA:
 
 
 ""
-Line: 402
+Line: 404
 RU:
 NULL
 File: omake_yume_kupya.ks
@@ -58785,7 +58848,7 @@ YA:
 ホントかー？[r]んじゃ証明してみせろや[p]
 
 ""
-Line: 418
+Line: 420
 RU:
 NULL
 File: omake_yume_kupya.ks
@@ -58798,7 +58861,7 @@ YA:
 
 
 ""
-Line: 423
+Line: 425
 RU:
 NULL
 File: omake_yume_kupya.ks
@@ -58809,7 +58872,7 @@ YA:
 おぉ、音がピコピコしてるぞ[p]
 
 ""
-Line: 447
+Line: 449
 RU:
 NULL
 File: omake_yume_kupya.ks
@@ -58821,7 +58884,7 @@ YA:
 
 
 ""
-Line: 452
+Line: 454
 RU:
 NULL
 File: omake_yume_kupya.ks
@@ -58832,7 +58895,7 @@ YA:
 お次はこれ～[p]
 
 ""
-Line: 462
+Line: 464
 RU:
 NULL
 File: omake_yume_kupya.ks
@@ -58843,7 +58906,7 @@ YA:
 ふむ、ピコピコがいつもの音になったな！[p]
 
 ""
-Line: 468
+Line: 470
 RU:
 NULL
 File: omake_yume_kupya.ks
@@ -58855,7 +58918,7 @@ YA:
 
 
 ""
-Line: 473
+Line: 475
 RU:
 NULL
 File: omake_yume_kupya.ks
@@ -58867,7 +58930,7 @@ YA:
 
 
 ""
-Line: 485
+Line: 487
 RU:
 NULL
 File: omake_yume_kupya.ks
@@ -58878,7 +58941,7 @@ YA:
 だぎゃー本当だ！[r]こんなの作れるなんてでらすげーなーおみゃー！[p]
 
 ""
-Line: 501
+Line: 503
 RU:
 NULL
 File: omake_yume_kupya.ks
@@ -58889,7 +58952,7 @@ YA:
 えへへ… これからもいっぱい[r]聞いてくれると嬉しいな～[p]
 
 ""
-Line: 507
+Line: 509
 RU:
 NULL
 File: omake_yume_kupya.ks
@@ -58900,7 +58963,7 @@ YA:
 [font size=50]なんか乗ってきたぜぇー！[resetfont][p]
 
 ""
-Line: 513
+Line: 515
 RU:
 NULL
 File: omake_yume_kupya.ks
@@ -58911,7 +58974,7 @@ YA:
 [font size=80]イェ～イ！[resetfont][p]
 
 ""
-Line: 528
+Line: 530
 RU:
 NULL
 File: omake_yume_kupya.ks
@@ -58921,7 +58984,7 @@ YA:
 #クピャドエル
 
 ""
-Line: 551
+Line: 553
 RU:
 NULL
 File: omake_yume_kupya.ks
@@ -58932,7 +58995,7 @@ YA:
 ぐぴゃ[delay speed=100]・・・[resetdelay]今、何か見えちゃいけない[r]真実が見えたような[p]
 
 ""
-Line: 556
+Line: 558
 RU:
 NULL
 File: omake_yume_kupya.ks
@@ -58943,7 +59006,7 @@ YA:
 [delay speed=100]・・・[resetdelay][p]
 
 ""
-Line: 561
+Line: 563
 RU:
 NULL
 File: omake_yume_kupya.ks
@@ -58954,7 +59017,7 @@ YA:
 た、ただの夢[delay speed=100]・・・[resetdelay]ですよね[p]
 
 ""
-Line: 566
+Line: 568
 RU:
 NULL
 File: omake_yume_kupya.ks
@@ -68141,7 +68204,7 @@ YA:
 [font face="YOWAKU"]MPで修復をば[delay speed=300]・・・[resetdelay][resetfont][p]
 
 ""
-Line: 324
+Line: 323
 RU:
 NULL
 File: scenario_fuga.ks
@@ -70248,7 +70311,7 @@ YA:
 んえ？魔力が少ない？ったくこんな時に…[r]蓄えてる分から少し取り繕ってやる！[p]
 
 ""
-Line: 152
+Line: 153
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70258,7 +70321,7 @@ YA:
 #ガウルォス
 
 ""
-Line: 181
+Line: 182
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70270,7 +70333,7 @@ YA:
 
 
 ""
-Line: 191
+Line: 192
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70285,7 +70348,7 @@ YA:
 
 
 ""
-Line: 197
+Line: 198
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70302,7 +70365,7 @@ YA:
 
 
 ""
-Line: 226
+Line: 227
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70313,7 +70376,7 @@ YA:
 あぁこの仮面の下に、な[p]
 
 ""
-Line: 238
+Line: 239
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70325,7 +70388,7 @@ YA:
 
 
 ""
-Line: 253
+Line: 254
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70335,7 +70398,7 @@ YA:
 #でびるん
 
 ""
-Line: 259
+Line: 260
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70352,7 +70415,7 @@ YA:
 
 
 ""
-Line: 275
+Line: 276
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70364,7 +70427,7 @@ YA:
 
 
 ""
-Line: 287
+Line: 288
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70383,7 +70446,7 @@ YA:
 
 
 ""
-Line: 303
+Line: 304
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70395,7 +70458,7 @@ YA:
 
 
 ""
-Line: 316
+Line: 317
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70411,7 +70474,7 @@ YA:
 
 
 ""
-Line: 323
+Line: 324
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70424,7 +70487,7 @@ YA:
 
 
 ""
-Line: 333
+Line: 334
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70439,7 +70502,7 @@ YA:
 
 
 ""
-Line: 341
+Line: 342
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70450,7 +70513,7 @@ YA:
 突然なんだァ？怪しくねぇか～？[r]うみゃー話には気をつけろ[emb exp="f.name"][p]
 
 ""
-Line: 351
+Line: 352
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70465,7 +70528,7 @@ YA:
 
 
 ""
-Line: 356
+Line: 357
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70480,7 +70543,7 @@ YA:
 
 
 ""
-Line: 365
+Line: 366
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70490,7 +70553,7 @@ YA:
 #ガウルォス
 
 ""
-Line: 390
+Line: 391
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70501,7 +70564,7 @@ YA:
 俺はただ魔眼の特性を理解し、[r]上手に使ってほしいと思っているだけだ[p]
 
 ""
-Line: 399
+Line: 400
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70514,7 +70577,7 @@ YA:
 
 
 ""
-Line: 406
+Line: 407
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70524,7 +70587,7 @@ YA:
 #でびるん
 
 ""
-Line: 413
+Line: 414
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70536,7 +70599,7 @@ YA:
 
 
 ""
-Line: 436
+Line: 437
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70546,7 +70609,7 @@ YA:
 #ガウルォス
 
 ""
-Line: 449
+Line: 450
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70557,7 +70620,7 @@ YA:
 [font size=75]それやめろ[resetfont][p]
 
 ""
-Line: 471
+Line: 472
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70568,7 +70631,7 @@ YA:
 [if exp="f.kansou1 == 1]ほれ、こんなにカッチョいい師匠が[r]できるんだぞ、嬉しかろう！[tb_eval  exp="f.HANYOU=1"  name="HANYOU"  cmd="="  op="t"  val="1"  val_2="undefined"  ][else]俺から稽古を持ちかけることなんざ[r]滅多にないぞ！だからほら…な？[tb_eval  exp="f.HANYOU=0"  name="HANYOU"  cmd="="  op="t"  val="1"  val_2="undefined"  ][endif]
 
 ""
-Line: 486
+Line: 487
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70579,7 +70642,7 @@ YA:
 沈黙…それは[p]
 
 ""
-Line: 497
+Line: 498
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70590,7 +70653,7 @@ YA:
 [font size=75]合意とみなす！[resetfont][p]
 
 ""
-Line: 506
+Line: 507
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70601,7 +70664,7 @@ YA:
 [font size=75]都合のいい解釈やめろ！[resetfont][p]
 
 ""
-Line: 522
+Line: 523
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70612,7 +70675,7 @@ YA:
 ったく…茶番は終わりだ、[r]ほれ、やるぞ。これを受け取れ！[p]
 
 ""
-Line: 529
+Line: 530
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70624,7 +70687,7 @@ YA:
 
 
 ""
-Line: 535
+Line: 536
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70636,7 +70699,7 @@ YA:
 
 
 ""
-Line: 545
+Line: 546
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70646,7 +70709,7 @@ YA:
 #でびるん
 
 ""
-Line: 551
+Line: 552
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70657,7 +70720,7 @@ YA:
 こんなチャランポランな奴が[r]師匠なんて[emb exp="f.name"]でも嫌だろ[p]
 
 ""
-Line: 574
+Line: 575
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70668,7 +70731,7 @@ YA:
 [font face="DZUYOKU"][font size=75]ウッ・・・[resetfont][p]
 
 ""
-Line: 584
+Line: 585
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70679,7 +70742,7 @@ YA:
 [font face="YOWAKU"][delay speed=300]・・・[resetdelay]過去、弟子にも同じようなことを[r]言われた覚えがある。くっ、どうじでそんなごどをッ[resetfont][p]
 
 ""
-Line: 591
+Line: 592
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70690,7 +70753,7 @@ YA:
 [font size=50]おみゃーの言動がアホそうだからだよ[resetfont][r]あ、案外打たれ弱いのなこやつ…[p]
 
 ""
-Line: 601
+Line: 602
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70701,7 +70764,7 @@ YA:
 [font face="YOWAKU"]グスッずびずび…茶番はここまでだ…[resetfont][r]さぁ、これを受け取れ！[p]
 
 ""
-Line: 607
+Line: 608
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70712,7 +70775,7 @@ YA:
 [font size=50]ちょちょちょ！それで鼻をかむな！[r][resetfont]なんだその布切れ！[p]
 
 ""
-Line: 615
+Line: 616
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70723,7 +70786,7 @@ YA:
 [if exp="f.HANYOU == 1]まぁな！お前さん、よぅ分かっておる。[r]もうちとそのへんフウガにもリスペクトしてほしいものだ[else]うむ！よかろう！[r]早速だが…[endif][p]
 
 ""
-Line: 625
+Line: 626
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70734,7 +70797,7 @@ YA:
 [if exp="f.HANYOU == 1]早速だが…[r]ほれ、これを受け取れ。[else]ほれ、これを受け取れ。[endif][p]
 
 ""
-Line: 631
+Line: 632
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70744,7 +70807,7 @@ YA:
 #でびるん
 
 ""
-Line: 636
+Line: 637
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70761,7 +70824,7 @@ YA:
 
 
 ""
-Line: 661
+Line: 662
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70771,7 +70834,7 @@ YA:
 #でびるん
 
 ""
-Line: 673
+Line: 674
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70784,7 +70847,7 @@ YA:
 
 
 ""
-Line: 690
+Line: 691
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70801,7 +70864,7 @@ YA:
 
 
 ""
-Line: 703
+Line: 704
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70812,7 +70875,7 @@ YA:
 [p]俺が仮面をつけている理由は魔眼で周りを[r]怖がらせないためでもあるが、それだけじゃない[p]
 
 ""
-Line: 728
+Line: 729
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70823,7 +70886,7 @@ YA:
 その力を最大限まで極めるためでもある[p]
 
 ""
-Line: 733
+Line: 734
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70834,7 +70897,7 @@ YA:
 見るのではない、魔力からオーラを感じるのだ。[p]
 
 ""
-Line: 738
+Line: 739
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70845,7 +70908,7 @@ YA:
 極めれば仮面を隔てていても視界が脳ミソに[r]流れ込んでくる。今回はそのための目隠しだ[p]
 
 ""
-Line: 744
+Line: 745
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70856,7 +70919,7 @@ YA:
 魔眼はまぶたが開いている限り発動する。[r]魔眼を凝らしてみろ。段々と見えてくるだろう[wait time=2000][p]
 
 ""
-Line: 762
+Line: 763
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70869,7 +70932,7 @@ YA:
 
 
 ""
-Line: 767
+Line: 768
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70883,7 +70946,7 @@ YA:
 
 
 ""
-Line: 774
+Line: 775
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70898,7 +70961,7 @@ YA:
 
 
 ""
-Line: 782
+Line: 783
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70910,7 +70973,7 @@ YA:
 
 
 ""
-Line: 791
+Line: 792
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70921,7 +70984,7 @@ YA:
 まぁ手始めだ、このままお前さんの[r][font color=0xEC6FC5 bold=true]魔眼サーチ[resetfont]を見せてみろ。[p]
 
 ""
-Line: 799
+Line: 800
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70933,7 +70996,7 @@ YA:
 
 
 ""
-Line: 804
+Line: 805
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70943,7 +71006,7 @@ YA:
 #ガウルォス
 
 ""
-Line: 830
+Line: 831
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70954,7 +71017,7 @@ YA:
 [if exp="f.kansou2 == 1]繰り返し思考する。悪魔のいる方面から斬るぞ。[r]左だと思うならしゃがめ。右と思うなら飛び跳ねるのだ[else]さ。悪魔のいる方面から斬るぞ、いいか？[r]左だと思うならしゃがめ。右と思うなら飛び跳ねるのだ[endif][p]
 
 ""
-Line: 861
+Line: 862
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70966,7 +71029,7 @@ YA:
 
 
 ""
-Line: 884
+Line: 885
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70977,7 +71040,7 @@ YA:
 っておみゃー…[if exp="f.kansou3 == 1]まぁーた魔力不足かよ…[else]さては魔力不足だろ[endif][r]ったく、蓄えてる分から少し取り繕ってやる！[p]
 
 ""
-Line: 959
+Line: 960
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70988,7 +71051,7 @@ YA:
 お前さん[delay speed=300]・・・[resetdelay][wait time=5000][p]
 
 ""
-Line: 1016
+Line: 1021
 RU:
 NULL
 File: scenario_gauru.ks
@@ -70999,7 +71062,7 @@ YA:
 [ruby text="⠀"]左右盲か？我が[ruby text="まな"]愛[ruby text="で"]弟[ruby text="し"]子フウガもそうなんだよ…[r]その上方向音痴でいつも道に迷って心配で…[p]
 
 ""
-Line: 1033
+Line: 1038
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71010,7 +71073,7 @@ YA:
 あ、目隠し斬っちまったけど…[r]ギリギリお前さんに当たらなくてよかったな！ガハハ[p]
 
 ""
-Line: 1039
+Line: 1044
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71023,7 +71086,7 @@ YA:
 
 
 ""
-Line: 1055
+Line: 1060
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71036,7 +71099,7 @@ YA:
 
 
 ""
-Line: 1063
+Line: 1068
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71048,7 +71111,7 @@ YA:
 
 
 ""
-Line: 1081
+Line: 1086
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71060,7 +71123,7 @@ YA:
 
 
 ""
-Line: 1090
+Line: 1095
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71072,7 +71135,7 @@ YA:
 
 
 ""
-Line: 1097
+Line: 1102
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71087,7 +71150,7 @@ YA:
 
 
 ""
-Line: 1113
+Line: 1118
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71099,7 +71162,7 @@ YA:
 
 
 ""
-Line: 1122
+Line: 1127
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71111,7 +71174,7 @@ YA:
 
 
 ""
-Line: 1163
+Line: 1168
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71122,7 +71185,7 @@ YA:
 な、なにが起きてるんだ？[p]
 
 ""
-Line: 1169
+Line: 1174
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71133,7 +71196,7 @@ YA:
 …悪魔からはまだお前さんの[r]魔眼サーチの思考に介入できないようだな[p]
 
 ""
-Line: 1174
+Line: 1179
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71144,7 +71207,7 @@ YA:
 さ、目隠しは外していいぞ[l][r]
 
 ""
-Line: 1201
+Line: 1206
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71155,7 +71218,7 @@ YA:
 ただし悪魔、お前さんはダメだ[p]
 
 ""
-Line: 1207
+Line: 1212
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71167,7 +71230,7 @@ YA:
 
 
 ""
-Line: 1213
+Line: 1218
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71179,7 +71242,7 @@ YA:
 
 
 ""
-Line: 1230
+Line: 1235
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71192,7 +71255,7 @@ YA:
 
 
 ""
-Line: 1238
+Line: 1243
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71207,7 +71270,7 @@ YA:
 
 
 ""
-Line: 1256
+Line: 1261
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71219,7 +71282,7 @@ YA:
 
 
 ""
-Line: 1265
+Line: 1270
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71231,7 +71294,7 @@ YA:
 
 
 ""
-Line: 1274
+Line: 1279
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71242,7 +71305,7 @@ YA:
 [font face="DZUYOKU"][font size=75]そこは水着にしとけよ！[resetfont][p]
 
 ""
-Line: 1286
+Line: 1291
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71253,7 +71316,7 @@ YA:
 [font size=75]何の話だよ！[resetfont][p]
 
 ""
-Line: 1305
+Line: 1310
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71264,7 +71327,7 @@ YA:
 さてはこやつ、知らんうちに[r]おみゃーの記憶を読んでるな？[p]
 
 ""
-Line: 1320
+Line: 1325
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71275,7 +71338,7 @@ YA:
 水着かおにぎりかで選ぶなら水着だろうが…[r]花より団子、言い得て妙。[p]
 
 ""
-Line: 1326
+Line: 1331
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71286,7 +71349,7 @@ YA:
 [font face="DZUYOKU"][font size=75]ぐはっ・・・[resetfont][p]
 
 ""
-Line: 1337
+Line: 1342
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71297,7 +71360,7 @@ YA:
 だぎゃ！急に何だ！？[r][font size=25]しんだか？[resetfont][p]
 
 ""
-Line: 1362
+Line: 1367
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71308,7 +71371,7 @@ YA:
 水着のフウガ[delay speed=300]・・・[resetdelay][r]かわいいな。[p]
 
 ""
-Line: 1369
+Line: 1374
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71319,7 +71382,7 @@ YA:
 さてはこやつ、知らんうちに[r]おみゃーの記憶を読んでるな？[p]
 
 ""
-Line: 1386
+Line: 1391
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71330,7 +71393,7 @@ YA:
 お前さん方[delay speed=300]・・・[resetdelay][p]
 
 ""
-Line: 1392
+Line: 1397
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71341,7 +71404,7 @@ YA:
 良い趣味してんな[p]
 
 ""
-Line: 1399
+Line: 1404
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71352,7 +71415,7 @@ YA:
 あの双剣使い、普段こんなヤツと[r]稽古してるとは…ちと同情するぜ[p]
 
 ""
-Line: 1407
+Line: 1412
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71363,7 +71426,7 @@ YA:
 さ、第二の試練だ[p]
 
 ""
-Line: 1424
+Line: 1429
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71374,7 +71437,7 @@ YA:
 [emb exp="f.name"]…お前さん、読心以外にも[r]能力を隠し持ってるであろう[p]
 
 ""
-Line: 1429
+Line: 1434
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71386,7 +71449,7 @@ YA:
 
 
 ""
-Line: 1434
+Line: 1439
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71398,7 +71461,7 @@ YA:
 
 
 ""
-Line: 1440
+Line: 1445
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71408,7 +71471,7 @@ YA:
 #ガウルォス
 
 ""
-Line: 1448
+Line: 1453
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71421,7 +71484,7 @@ YA:
 [ruby text="⠀"]これは我が[ruby text="まな"]愛[ruby text="で"]弟[ruby text="し"]子フウガが風の精霊と[r]出会い、契約した頃の記憶だ。[p]
 
 ""
-Line: 1482
+Line: 1487
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71433,7 +71496,7 @@ YA:
 共に飯を食う、共闘する。[r]そんな些細なことが使い魔との関係のカギとなってくる[p]
 
 ""
-Line: 1490
+Line: 1495
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71446,7 +71509,7 @@ YA:
 
 
 ""
-Line: 1497
+Line: 1502
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71457,7 +71520,7 @@ YA:
 ここまでの会話は悪魔には聞こえまい[p]
 
 ""
-Line: 1525
+Line: 1530
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71468,7 +71531,7 @@ YA:
 悪魔側が魔眼サーチを読み取れないのは[r]コネクトリンクできていない、そう[p]
 
 ""
-Line: 1530
+Line: 1535
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71480,7 +71543,7 @@ YA:
 
 
 ""
-Line: 1535
+Line: 1540
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71491,7 +71554,7 @@ YA:
 [font face="YOWAKU"][font size=25]すぴー・・・[resetfont][p]
 
 ""
-Line: 1543
+Line: 1548
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71504,7 +71567,7 @@ YA:
 
 
 ""
-Line: 1549
+Line: 1554
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71515,7 +71578,7 @@ YA:
 …明日、こやつは邪眼に乗っ取られ[r]異形の化け物となるのであろう？[p]
 
 ""
-Line: 1559
+Line: 1564
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71527,7 +71590,7 @@ YA:
 
 
 ""
-Line: 1564
+Line: 1569
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71539,7 +71602,7 @@ YA:
 
 
 ""
-Line: 1571
+Line: 1576
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71551,7 +71614,7 @@ YA:
 
 
 ""
-Line: 1577
+Line: 1582
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71563,7 +71626,7 @@ YA:
 
 
 ""
-Line: 1584
+Line: 1589
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71576,7 +71639,7 @@ YA:
 
 
 ""
-Line: 1590
+Line: 1595
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71588,7 +71651,7 @@ YA:
 
 
 ""
-Line: 1597
+Line: 1602
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71599,7 +71662,7 @@ YA:
 [delay speed=300]・・・[resetdelay]よし。[r]最後の試練だ[p]
 
 ""
-Line: 1604
+Line: 1609
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71610,7 +71673,7 @@ YA:
 強くなれ。[r]己の心の弱さを克服するのだ[p]
 
 ""
-Line: 1610
+Line: 1615
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71621,7 +71684,7 @@ YA:
 お前さんはこの悪魔に居場所を見出そうとしている[r]だがな[p]
 
 ""
-Line: 1615
+Line: 1620
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71632,7 +71695,7 @@ YA:
 弱いもの同士、共依存でいてはならない。[r]共倒れしてはならない。[p]
 
 ""
-Line: 1620
+Line: 1625
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71645,7 +71708,7 @@ YA:
 
 
 ""
-Line: 1627
+Line: 1632
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71655,7 +71718,7 @@ YA:
 #ガウルォス
 
 ""
-Line: 1662
+Line: 1667
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71666,7 +71729,7 @@ YA:
 [font size=75]来いッ！[resetfont][p]
 
 ""
-Line: 1671
+Line: 1676
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71678,7 +71741,7 @@ YA:
 
 
 ""
-Line: 1697
+Line: 1702
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71690,7 +71753,7 @@ YA:
 
 
 ""
-Line: 1703
+Line: 1708
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71702,7 +71765,7 @@ YA:
 
 
 ""
-Line: 1709
+Line: 1714
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71714,7 +71777,7 @@ YA:
 
 
 ""
-Line: 1720
+Line: 1725
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71725,7 +71788,7 @@ YA:
 ふぁーっ・・・[r]アイマスクでぐっすり、よぉく寝たぜぇ[p]
 
 ""
-Line: 1737
+Line: 1742
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71741,7 +71804,7 @@ YA:
 
 
 ""
-Line: 1744
+Line: 1749
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71753,7 +71816,7 @@ YA:
 
 
 ""
-Line: 1766
+Line: 1771
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71764,7 +71827,7 @@ YA:
 [delay speed=300]・・・・・・[resetdelay][p]
 
 ""
-Line: 1811
+Line: 1816
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71776,7 +71839,7 @@ YA:
 
 
 ""
-Line: 1816
+Line: 1821
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71787,7 +71850,7 @@ YA:
 しかしまぁ、それでもその禁術を使っても[r]発狂せずに立っていれるとは[p]
 
 ""
-Line: 1825
+Line: 1830
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71800,7 +71863,7 @@ YA:
 
 
 ""
-Line: 1831
+Line: 1836
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71813,7 +71876,7 @@ YA:
 
 
 ""
-Line: 1838
+Line: 1843
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71826,7 +71889,7 @@ YA:
 
 
 ""
-Line: 1848
+Line: 1853
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71837,7 +71900,7 @@ YA:
 ふぁーっ・・・[r]アイマスクでぐっすり、よぉく寝たぜぇ[p]
 
 ""
-Line: 1865
+Line: 1870
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71853,7 +71916,7 @@ YA:
 
 
 ""
-Line: 1872
+Line: 1877
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71869,7 +71932,7 @@ YA:
 
 
 ""
-Line: 1894
+Line: 1899
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71883,7 +71946,7 @@ YA:
 
 
 ""
-Line: 1905
+Line: 1910
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71900,7 +71963,7 @@ YA:
 
 
 ""
-Line: 1914
+Line: 1919
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71910,7 +71973,7 @@ YA:
 #ガウルォス
 
 ""
-Line: 1928
+Line: 1933
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71925,7 +71988,7 @@ YA:
 
 
 ""
-Line: 1942
+Line: 1947
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71935,7 +71998,7 @@ YA:
 #でびるん
 
 ""
-Line: 1954
+Line: 1959
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71948,7 +72011,7 @@ YA:
 
 
 ""
-Line: 1977
+Line: 1982
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71959,7 +72022,7 @@ YA:
 それにしても、目と目を合わせるだけで脳内で意思疎通が[r]出来ちまうから急に語りかけられるとビビるぜぇ…[p]
 
 ""
-Line: 1986
+Line: 1991
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71970,7 +72033,7 @@ YA:
 邪眼は心を読む能力をはじめ、[r]持ち主によって付与される性能が異なる[p]
 
 ""
-Line: 1992
+Line: 1997
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71981,7 +72044,7 @@ YA:
 あの仮面狼もおみゃーと同じで[r]相手の記憶が読めるのだろうな[p]
 
 ""
-Line: 1997
+Line: 2002
 RU:
 NULL
 File: scenario_gauru.ks
@@ -71992,7 +72055,7 @@ YA:
 うーむ、過去を視る能力…相手の弱みも握れそうで[r]なかなかに悪用できそうだぜ、クフフ！[p]
 
 ""
-Line: 2003
+Line: 2008
 RU:
 NULL
 File: scenario_gauru.ks
@@ -72005,7 +72068,7 @@ YA:
 
 
 ""
-Line: 2027
+Line: 2032
 RU:
 NULL
 File: scenario_gauru.ks
@@ -72018,7 +72081,7 @@ YA:
 
 
 ""
-Line: 2039
+Line: 2044
 RU:
 NULL
 File: scenario_gauru.ks
@@ -72031,7 +72094,7 @@ YA:
 
 
 ""
-Line: 2052
+Line: 2057
 RU:
 NULL
 File: scenario_gauru.ks
@@ -72042,7 +72105,7 @@ YA:
 クフフ…なかなかやるな！[p]
 
 ""
-Line: 2060
+Line: 2065
 RU:
 NULL
 File: scenario_gauru.ks
@@ -72053,7 +72116,7 @@ YA:
 煽りは悪魔の十八番！だんだん精神性も[r]悪魔に近付いてきたようだなァ[p]
 
 ""
-Line: 2065
+Line: 2070
 RU:
 NULL
 File: scenario_gauru.ks
@@ -72068,7 +72131,7 @@ YA:
 
 
 ""
-Line: 2071
+Line: 2076
 RU:
 NULL
 File: scenario_gauru.ks
@@ -72080,7 +72143,7 @@ YA:
 
 
 ""
-Line: 2098
+Line: 2103
 RU:
 NULL
 File: scenario_gauru.ks
@@ -72092,7 +72155,7 @@ YA:
 
 
 ""
-Line: 2107
+Line: 2112
 RU:
 NULL
 File: scenario_gauru.ks
@@ -72106,7 +72169,7 @@ YA:
 
 
 ""
-Line: 2115
+Line: 2120
 RU:
 NULL
 File: scenario_gauru.ks
@@ -72117,7 +72180,7 @@ YA:
 [font face="DZUYOKU"][font size=80]ふぎゃ！？[resetfont][p]
 
 ""
-Line: 2137
+Line: 2142
 RU:
 NULL
 File: scenario_gauru.ks
@@ -72130,7 +72193,7 @@ YA:
 
 
 ""
-Line: 2145
+Line: 2150
 RU:
 NULL
 File: scenario_gauru.ks
@@ -72142,7 +72205,7 @@ YA:
 
 
 ""
-Line: 2172
+Line: 2177
 RU:
 NULL
 File: scenario_gauru.ks
@@ -72154,7 +72217,7 @@ YA:
 
 
 ""
-Line: 2179
+Line: 2184
 RU:
 NULL
 File: scenario_gauru.ks
@@ -72166,7 +72229,7 @@ YA:
 
 
 ""
-Line: 2187
+Line: 2192
 RU:
 NULL
 File: scenario_gauru.ks
@@ -77746,7 +77809,7 @@ YA:
 [font size=50][font face="DZUYOKU"]ちょ、何やってんだおみゃ！[r][emb exp="f.name"]！おい！[resetfont][p]
 
 ""
-Line: 1003
+Line: 1005
 RU:
 NULL
 File: scenario_Lamia.ks
@@ -77757,7 +77820,7 @@ YA:
 ふふ、まだ呪いの効果が残ってたのね[r][if exp="f.kansou2 == 1]そうだ！特別に[c]死[_c]なない程度に生かしておいてあげる[else]自分に着火するなんて滑稽なこと！[endif][p]
 
 ""
-Line: 1014
+Line: 1016
 RU:
 NULL
 File: scenario_Lamia.ks
@@ -77770,7 +77833,7 @@ YA:
 
 
 ""
-Line: 1019
+Line: 1021
 RU:
 NULL
 File: scenario_Lamia.ks
@@ -77781,7 +77844,7 @@ YA:
 [if exp="f.kansou2 == 1]この業火の記憶は一生アンタにこびり付いて離れない。[r]ふふ。その顔、滑稽なこと！きゃはは！[else]炎の中で心中だなんて素敵じゃない。[r]ま、[c]殺[_c]してなんてあげないけどね！きゃはは！[endif][p]
 
 ""
-Line: 1026
+Line: 1028
 RU:
 NULL
 File: scenario_Lamia.ks
@@ -77794,7 +77857,7 @@ YA:
 
 
 ""
-Line: 1061
+Line: 1064
 RU:
 NULL
 File: scenario_Lamia.ks
@@ -77806,7 +77869,7 @@ YA:
 
 
 ""
-Line: 1074
+Line: 1077
 RU:
 NULL
 File: scenario_Lamia.ks
@@ -77819,7 +77882,7 @@ YA:
 
 
 ""
-Line: 1080
+Line: 1083
 RU:
 NULL
 File: scenario_Lamia.ks
@@ -77831,7 +77894,7 @@ YA:
 
 
 ""
-Line: 1087
+Line: 1090
 RU:
 NULL
 File: scenario_Lamia.ks
@@ -77844,7 +77907,7 @@ YA:
 
 
 ""
-Line: 1093
+Line: 1096
 RU:
 NULL
 File: scenario_Lamia.ks
@@ -77855,7 +77918,7 @@ YA:
 そしてこの世界はアタシが壊すの[r]きゃは、きゃははははは[p]
 
 ""
-Line: 1100
+Line: 1103
 RU:
 NULL
 File: scenario_Lamia.ks
@@ -77866,7 +77929,7 @@ YA:
 視たのね、アタシの過去[p]
 
 ""
-Line: 1131
+Line: 1135
 RU:
 NULL
 File: scenario_Lamia.ks
@@ -77877,7 +77940,7 @@ YA:
 そんなゲスな魔法が使えるなんて[r]アンタたちのこと、心の弱いヤツらだって甘く見てたわ[p]
 
 ""
-Line: 1136
+Line: 1140
 RU:
 NULL
 File: scenario_Lamia.ks
@@ -77888,7 +77951,7 @@ YA:
 [delay speed=300]・・・[resetdelay][if exp="sf.Lamia_noroi == 1]でもなぁぜ？[r]アタシの呪いの残り香を感じる[resetdelay][else]アタシの負けよ。[r]魔力なんかくれてやる[endif][p]
 
 ""
-Line: 1142
+Line: 1146
 RU:
 NULL
 File: scenario_Lamia.ks
@@ -77900,7 +77963,7 @@ YA:
 
 
 ""
-Line: 1168
+Line: 1172
 RU:
 NULL
 File: scenario_Lamia.ks
@@ -77910,7 +77973,7 @@ YA:
 #ラミア
 
 ""
-Line: 1174
+Line: 1178
 RU:
 NULL
 File: scenario_Lamia.ks
@@ -77921,7 +77984,7 @@ YA:
 [if exp="sf.Lamia_noroi == 1]長い目で見たらアタシの勝ちね[else]世界を終末に陥れてくれてありがとう[endif][p]
 
 ""
-Line: 1188
+Line: 1192
 RU:
 NULL
 File: scenario_Lamia.ks
@@ -77931,7 +77994,7 @@ YA:
 #でびるん
 
 ""
-Line: 1195
+Line: 1199
 RU:
 NULL
 File: scenario_Lamia.ks
@@ -77944,7 +78007,7 @@ YA:
 
 
 ""
-Line: 1217
+Line: 1221
 RU:
 NULL
 File: scenario_Lamia.ks
@@ -77955,7 +78018,7 @@ YA:
 でもま、オレサマたちが[r]力を合わせたらなんとかなったな！[p]
 
 ""
-Line: 1225
+Line: 1229
 RU:
 NULL
 File: scenario_Lamia.ks
@@ -77966,7 +78029,7 @@ YA:
 おみゃーもすぐそのおでこの邪眼に順応できてえらいぞ～[r]仮面狼との修行の成果が出てるな！[p]
 
 ""
-Line: 1231
+Line: 1235
 RU:
 NULL
 File: scenario_Lamia.ks
@@ -77978,7 +78041,7 @@ YA:
 
 
 ""
-Line: 1237
+Line: 1241
 RU:
 NULL
 File: scenario_Lamia.ks
@@ -77989,7 +78052,7 @@ YA:
 オレサマがガキ扱いされるのを嫌がってたからか？[r]なぁ、聞いてんだよ[p]
 
 ""
-Line: 1243
+Line: 1247
 RU:
 NULL
 File: scenario_Lamia.ks
@@ -78000,7 +78063,7 @@ YA:
 [delay speed=500]・・・[resetdelay][p]
 
 ""
-Line: 1249
+Line: 1253
 RU:
 NULL
 File: scenario_Lamia.ks
@@ -78012,7 +78075,7 @@ YA:
 
 
 ""
-Line: 1255
+Line: 1259
 RU:
 NULL
 File: scenario_Lamia.ks
@@ -78023,7 +78086,7 @@ YA:
 もう1度、あたま撫でてみろ
 
 ""
-Line: 1262
+Line: 1266
 RU:
 NULL
 File: scenario_Lamia.ks
@@ -78035,7 +78098,7 @@ YA:
 
 
 ""
-Line: 1279
+Line: 1283
 RU:
 NULL
 File: scenario_Lamia.ks
@@ -78047,7 +78110,7 @@ YA:
 
 
 ""
-Line: 1285
+Line: 1289
 RU:
 NULL
 File: scenario_Lamia.ks
@@ -78058,7 +78121,7 @@ YA:
 おみゃーに撫でられるのは[r]嫌いじゃないかも…な。ふすす[p]
 
 ""
-Line: 1292
+Line: 1296
 RU:
 NULL
 File: scenario_Lamia.ks
@@ -78723,7 +78786,7 @@ YA:
 
 
 ""
-Line: 689
+Line: 690
 RU:
 NULL
 File: scenario_lapis.ks
@@ -78736,7 +78799,7 @@ YA:
 
 
 ""
-Line: 702
+Line: 703
 RU:
 NULL
 File: scenario_lapis.ks
@@ -78749,7 +78812,7 @@ YA:
 
 
 ""
-Line: 713
+Line: 714
 RU:
 NULL
 File: scenario_lapis.ks
@@ -78761,7 +78824,7 @@ YA:
 
 
 ""
-Line: 738
+Line: 739
 RU:
 NULL
 File: scenario_lapis.ks
@@ -78773,7 +78836,7 @@ YA:
 
 
 ""
-Line: 750
+Line: 751
 RU:
 NULL
 File: scenario_lapis.ks
@@ -78786,7 +78849,7 @@ YA:
 
 
 ""
-Line: 757
+Line: 758
 RU:
 NULL
 File: scenario_lapis.ks
@@ -78797,7 +78860,7 @@ YA:
 だぎゃ、たしかに[r]もう感情オーラがたっぷりと浮遊してるぜ[p]
 
 ""
-Line: 774
+Line: 775
 RU:
 NULL
 File: scenario_lapis.ks
@@ -78808,7 +78871,7 @@ YA:
 って…あれ？[r][if exp="f.lapis_watasu == 0]オレサマが[else]やっぱり[endif]悪魔ってバレてる？[p]
 
 ""
-Line: 790
+Line: 791
 RU:
 NULL
 File: scenario_lapis.ks
@@ -78818,7 +78881,7 @@ YA:
 #ラピス
 
 ""
-Line: 795
+Line: 796
 RU:
 NULL
 File: scenario_lapis.ks
@@ -78829,7 +78892,7 @@ YA:
 がんばってくださいね[p]
 
 ""
-Line: 809
+Line: 810
 RU:
 NULL
 File: scenario_lapis.ks
@@ -78839,7 +78902,7 @@ YA:
 #でびるん
 
 ""
-Line: 816
+Line: 817
 RU:
 NULL
 File: scenario_lapis.ks
@@ -78850,7 +78913,7 @@ YA:
 ったくなんだったんだあやつ[r]知った口聞きやがって…[p]
 
 ""
-Line: 839
+Line: 840
 RU:
 NULL
 File: scenario_lapis.ks
@@ -78861,7 +78924,7 @@ YA:
 おみゃあも！オレサマがツノゴシゴシされて[r]助けを求めてる間、なぁに固まってたんだ？[p]
 
 ""
-Line: 845
+Line: 846
 RU:
 NULL
 File: scenario_lapis.ks
@@ -78872,7 +78935,7 @@ YA:
 今回のコネクショんはやけに早く終わったから[r]手際の良さだけは認める。だがな[p]
 
 ""
-Line: 851
+Line: 852
 RU:
 NULL
 File: scenario_lapis.ks
@@ -78884,7 +78947,7 @@ YA:
 
 
 ""
-Line: 857
+Line: 858
 RU:
 NULL
 File: scenario_lapis.ks
@@ -78895,7 +78958,7 @@ YA:
 そういやおみゃあ魔法学校の生徒なんだってな[r]もしかしてぇ…学校でもこんな調子だったりしてぇ[p]
 
 ""
-Line: 864
+Line: 865
 RU:
 NULL
 File: scenario_lapis.ks
@@ -78906,7 +78969,7 @@ YA:
 そんなんじゃ周りの生徒から浮いて、影口叩かれんぞー[r]一生陰キャで脇役のような学校生活送ってろ！[p]
 
 ""
-Line: 870
+Line: 871
 RU:
 NULL
 File: scenario_lapis.ks
@@ -78917,7 +78980,7 @@ YA:
 [delay speed=300]・・・[resetdelay]な、なんか反応しろよ[p]
 
 ""
-Line: 876
+Line: 877
 RU:
 NULL
 File: scenario_lapis.ks
@@ -78928,7 +78991,7 @@ YA:
 おーい。[p]
 
 ""
-Line: 881
+Line: 882
 RU:
 NULL
 File: scenario_lapis.ks
@@ -78942,7 +79005,7 @@ YA:
 
 
 ""
-Line: 905
+Line: 906
 RU:
 NULL
 File: scenario_lapis.ks
@@ -78954,7 +79017,7 @@ YA:
 
 
 ""
-Line: 915
+Line: 916
 RU:
 NULL
 File: scenario_lapis.ks
@@ -78967,7 +79030,7 @@ YA:
 
 
 ""
-Line: 933
+Line: 934
 RU:
 NULL
 File: scenario_lapis.ks
@@ -88630,7 +88693,6 @@ YA:
 いいんだベルベル。確かに泉の資源を[r]独占しようとする不届き者は僕と同じ[ruby text="ま"]魔[ruby text="けも"]獣がされど[p]
 
 
-
 ""
 Line: 143
 RU:
@@ -91010,7 +91072,7 @@ YA:
 #ルビー
 
 ""
-Line: 44
+Line: 45
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91021,7 +91083,7 @@ YA:
 どこのどいつだぁ…？魔力が枯渇してるっつーのに[r]大量の魔力を消耗する召喚魔法なんて使いやがって[p]
 
 ""
-Line: 50
+Line: 51
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91033,7 +91095,7 @@ YA:
 
 
 ""
-Line: 55
+Line: 56
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91044,7 +91106,7 @@ YA:
 [font size=70]熟成モノのワインっす！[resetfont][p]
 
 ""
-Line: 62
+Line: 63
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91054,7 +91116,7 @@ YA:
 #でびるん
 
 ""
-Line: 67
+Line: 68
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91066,7 +91128,7 @@ YA:
 
 
 ""
-Line: 91
+Line: 92
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91078,7 +91140,7 @@ YA:
 
 
 ""
-Line: 97
+Line: 98
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91091,7 +91153,7 @@ YA:
 
 
 ""
-Line: 104
+Line: 105
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91104,7 +91166,7 @@ YA:
 
 
 ""
-Line: 112
+Line: 113
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91115,7 +91177,7 @@ YA:
 [font size=50]んぎゃ、おいらも知らないっす[resetfont][p]
 
 ""
-Line: 120
+Line: 121
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91127,7 +91189,7 @@ YA:
 
 
 ""
-Line: 138
+Line: 139
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91139,7 +91201,7 @@ YA:
 
 
 ""
-Line: 145
+Line: 146
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91150,7 +91212,7 @@ YA:
 名の知れた悪魔ならルビー様のような[r]持ち前のカリスマ性で使い魔を引き連れてるはずっすよ[p]
 
 ""
-Line: 152
+Line: 153
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91161,7 +91223,7 @@ YA:
 くそっ…こやつら見てると嫌んなってくるぜ[r]まさかこんな所で出くわすとは…[p]
 
 ""
-Line: 167
+Line: 168
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91174,7 +91236,7 @@ YA:
 
 
 ""
-Line: 173
+Line: 174
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91186,7 +91248,7 @@ YA:
 
 
 ""
-Line: 181
+Line: 182
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91199,7 +91261,7 @@ YA:
 
 
 ""
-Line: 199
+Line: 200
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91212,7 +91274,7 @@ YA:
 
 
 ""
-Line: 207
+Line: 208
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91222,7 +91284,7 @@ YA:
 #ルビー
 
 ""
-Line: 231
+Line: 232
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91234,7 +91296,7 @@ YA:
 
 
 ""
-Line: 240
+Line: 241
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91245,7 +91307,7 @@ YA:
 うまくやったら褒美に好物の[r]木の実を与えてやってもいい[p]
 
 ""
-Line: 246
+Line: 247
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91256,7 +91318,7 @@ YA:
 渋くて食えたもんじゃないヤツをな！[p]
 
 ""
-Line: 251
+Line: 252
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91271,7 +91333,7 @@ YA:
 
 
 ""
-Line: 297
+Line: 298
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91284,7 +91346,7 @@ YA:
 
 
 ""
-Line: 334
+Line: 335
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91298,7 +91360,7 @@ YA:
 
 
 ""
-Line: 353
+Line: 354
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91311,7 +91373,7 @@ YA:
 
 
 ""
-Line: 380
+Line: 381
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91325,7 +91387,7 @@ YA:
 
 
 ""
-Line: 399
+Line: 400
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91339,7 +91401,7 @@ YA:
 
 
 ""
-Line: 409
+Line: 410
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91351,7 +91413,7 @@ YA:
 
 
 ""
-Line: 418
+Line: 419
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91362,7 +91424,7 @@ YA:
 ほんとだぎゃ！[r]バカとハサミは使いようだぎゃ！[p]
 
 ""
-Line: 424
+Line: 425
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91373,7 +91435,7 @@ YA:
 おい、今なんか言ったか？[p]
 
 ""
-Line: 439
+Line: 440
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91385,7 +91447,7 @@ YA:
 
 
 ""
-Line: 445
+Line: 446
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91400,7 +91462,7 @@ YA:
 
 
 ""
-Line: 483
+Line: 484
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91411,7 +91473,7 @@ YA:
 [font size=50]だぎゃ！？ニンニクくさいんぎゃあー！[resetfont][p]
 
 ""
-Line: 515
+Line: 516
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91423,7 +91485,7 @@ YA:
 
 
 ""
-Line: 522
+Line: 523
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91434,7 +91496,7 @@ YA:
 んぐっ…ただでさえ魔力過多で気持ち悪いのに[r]ニンニクの香りはかなりキツイッ…[p]
 
 ""
-Line: 542
+Line: 543
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91445,7 +91507,7 @@ YA:
 クフフ、強くなった今のオレサマにはそんなもん[r]効かないぜ。ほれほれ…どうだ？臭いか？[p]
 
 ""
-Line: 561
+Line: 562
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91458,7 +91520,7 @@ YA:
 
 
 ""
-Line: 571
+Line: 572
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91469,7 +91531,7 @@ YA:
 そうですぎゃねぇ…この部屋[r]魔力がうにょうにょで気持ちが悪くなってきますぎゃ[p]
 
 ""
-Line: 579
+Line: 580
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91482,7 +91544,7 @@ YA:
 
 
 ""
-Line: 585
+Line: 586
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91496,7 +91558,7 @@ YA:
 
 
 ""
-Line: 602
+Line: 603
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91509,7 +91571,7 @@ YA:
 
 
 ""
-Line: 611
+Line: 612
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91522,7 +91584,7 @@ YA:
 
 
 ""
-Line: 619
+Line: 620
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91535,7 +91597,7 @@ YA:
 
 
 ""
-Line: 627
+Line: 628
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91547,7 +91609,7 @@ YA:
 
 
 ""
-Line: 646
+Line: 647
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91557,7 +91619,7 @@ YA:
 #ルビー
 
 ""
-Line: 669
+Line: 670
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91570,7 +91632,7 @@ YA:
 
 
 ""
-Line: 678
+Line: 679
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91583,7 +91645,7 @@ YA:
 
 
 ""
-Line: 685
+Line: 686
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91594,7 +91656,7 @@ YA:
 [font face="DZUYOKU"][font size=75]だぎゃあぁあぁあぁあぁあぁあぁあぁ[r]あぁあぁあぁあぁあぁあぁあぁ！[resetfont][p]
 
 ""
-Line: 733
+Line: 734
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91605,7 +91667,7 @@ YA:
 [font face="DZUYOKU"][font size=75]だぎゃあぁあぁあぁあぁあぁあぁあぁ[r]あぁあぁあぁあぁあぁあぁあぁ！[resetfont][p]
 
 ""
-Line: 769
+Line: 770
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91616,7 +91678,7 @@ YA:
 んぎゃっ！[r]今危なかったっすよ！[p]
 
 ""
-Line: 804
+Line: 805
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91627,7 +91689,7 @@ YA:
 あーあ、お前らもまとめて始末しようと[r]したのにヘマした[p]
 
 ""
-Line: 812
+Line: 813
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91639,7 +91701,7 @@ YA:
 
 
 ""
-Line: 818
+Line: 819
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91651,7 +91713,7 @@ YA:
 
 
 ""
-Line: 825
+Line: 826
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91663,7 +91725,7 @@ YA:
 
 
 ""
-Line: 831
+Line: 832
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91676,7 +91738,7 @@ YA:
 
 
 ""
-Line: 838
+Line: 839
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91687,7 +91749,7 @@ YA:
 だぎゃぎゃ！[p]
 
 ""
-Line: 845
+Line: 846
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91701,7 +91763,7 @@ YA:
 
 
 ""
-Line: 861
+Line: 862
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91711,7 +91773,7 @@ YA:
 #ルビー
 
 ""
-Line: 887
+Line: 888
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91722,7 +91784,7 @@ YA:
 [font face="DZUYOKU"][font size=40][c]殺[_c]す[c]殺[_c]す[c]殺[_c]す[c]殺[_c]す[c]殺[_c]す[c]殺[_c]す[c]殺[_c]す[c]殺[_c]す[c]殺[_c]す[c]殺[_c]す[c]殺[_c]す[c]殺[_c]す[c]殺[_c]す[r][c]殺[_c]す[c]殺[_c]す[c]殺[_c]す[c]殺[_c]す[c]殺[_c]す[c]殺[_c]す[c]殺[_c]す[c]殺[_c]す[c]殺[_c]す[c]殺[_c]す[c]殺[_c]す[c]殺[_c]す[c]殺[_c]す[p]
 
 ""
-Line: 896
+Line: 897
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91734,7 +91796,7 @@ YA:
 
 
 ""
-Line: 932
+Line: 933
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91745,7 +91807,7 @@ YA:
 おいおい、そんなザコ共に手間取る[r]おみゃーの方がザコなんじゃねーのぉー？[p]
 
 ""
-Line: 950
+Line: 951
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91756,7 +91818,7 @@ YA:
 クフフw おーいなんか反論しろよ。[r]負かされちゃってかわいそ♥[p]
 
 ""
-Line: 956
+Line: 957
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91767,7 +91829,7 @@ YA:
 ！おみゃ、もしかして怒りの矛先を[r]わざとオイラたちから離してくれてるのか？[p]
 
 ""
-Line: 962
+Line: 963
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91780,7 +91842,7 @@ YA:
 
 
 ""
-Line: 968
+Line: 969
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91791,7 +91853,7 @@ YA:
 べ、別にそんなんじゃねーし！[r]都合のいいように解釈すんな！[p]
 
 ""
-Line: 978
+Line: 979
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91802,7 +91864,7 @@ YA:
 一生ついて行くっすー！ [p]
 
 ""
-Line: 1007
+Line: 1008
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91814,7 +91876,7 @@ YA:
 
 
 ""
-Line: 1012
+Line: 1013
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91825,7 +91887,7 @@ YA:
 ったく…おみゃあら、手のひら返しが早いぞ！[r]聞いて驚くなよ、オレサマの真の名はな…[font size=25]ごにょごにょ[resetfont][p]
 
 ""
-Line: 1018
+Line: 1019
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91836,7 +91898,7 @@ YA:
 えぇっ！？あの大悪魔…[r]あなた様でしたきゃ！[p]
 
 ""
-Line: 1026
+Line: 1027
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91847,7 +91909,7 @@ YA:
 [ruby text="⠀"]いい[ruby text="うわさ"]噂は聞いてなかったっすけど[r]こんなステキなお方とは…みんな誤解してるっす！[p]
 
 ""
-Line: 1033
+Line: 1034
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91858,7 +91920,7 @@ YA:
 クフフ…まぁな。そうだ！今度うみゃあ[r]飯にでも食いにつれてってやるよ[p]
 
 ""
-Line: 1038
+Line: 1039
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91869,7 +91931,7 @@ YA:
 [font face="kowai"]そりゃあいい案だ、んじゃこの僕が[r]お前らをまとめて地獄送りにしてやろう[resetfont][p]
 
 ""
-Line: 1053
+Line: 1054
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91880,7 +91942,7 @@ YA:
 [font face="YOWAKU"][font size=50]コイツの事忘れてたっす～[resetfont][p]
 
 ""
-Line: 1059
+Line: 1060
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91891,7 +91953,7 @@ YA:
 [font face="DZUYOKU"][font size=50]な、何だこの姿ッ！[resetfont][p]
 
 ""
-Line: 1108
+Line: 1109
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91902,7 +91964,7 @@ YA:
 …！コウモリになったぎゃ！[r]助かったぎゃ[p]
 
 ""
-Line: 1114
+Line: 1115
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91914,7 +91976,7 @@ YA:
 
 
 ""
-Line: 1120
+Line: 1121
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91926,7 +91988,7 @@ YA:
 
 
 ""
-Line: 1127
+Line: 1128
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91939,7 +92001,7 @@ YA:
 
 
 ""
-Line: 1134
+Line: 1135
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91952,7 +92014,7 @@ YA:
 
 
 ""
-Line: 1144
+Line: 1145
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91963,7 +92025,7 @@ YA:
 [font size=50]んぎゃ！？やめろぉ！[r]このヘンタイ！[resetfont][p]
 
 ""
-Line: 1152
+Line: 1153
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91974,7 +92036,7 @@ YA:
 [font size=50]ヘンタイ！ヘンタイ！[resetfont][p]
 
 ""
-Line: 1158
+Line: 1159
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -91988,7 +92050,7 @@ YA:
 
 
 ""
-Line: 1164
+Line: 1165
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92000,7 +92062,7 @@ YA:
 
 
 ""
-Line: 1172
+Line: 1173
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92014,7 +92076,7 @@ YA:
 
 
 ""
-Line: 1179
+Line: 1180
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92026,7 +92088,7 @@ YA:
 
 
 ""
-Line: 1189
+Line: 1190
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92038,7 +92100,7 @@ YA:
 
 
 ""
-Line: 1198
+Line: 1199
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92053,7 +92115,7 @@ YA:
 
 
 ""
-Line: 1216
+Line: 1217
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92069,7 +92131,7 @@ YA:
 
 
 ""
-Line: 1235
+Line: 1236
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92079,7 +92141,7 @@ YA:
 #ルビー
 
 ""
-Line: 1245
+Line: 1246
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92091,7 +92153,7 @@ YA:
 
 
 ""
-Line: 1270
+Line: 1271
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92101,7 +92163,7 @@ YA:
 #でびるん
 
 ""
-Line: 1279
+Line: 1280
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92112,7 +92174,7 @@ YA:
 クフフ、あの下級悪魔共め！[r]見たかオレサマのチカラッ…なんだか清々したぜー[p]
 
 ""
-Line: 1303
+Line: 1304
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92124,7 +92186,7 @@ YA:
 
 
 ""
-Line: 1309
+Line: 1310
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92135,7 +92197,7 @@ YA:
 悪魔はな、ツノ同士がぶつかりあうと[r]でらすげー気まずくなるんだぜ[p]
 
 ""
-Line: 1316
+Line: 1317
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92146,7 +92208,7 @@ YA:
 魔力を直接吸収するための繊細な器官だからな～[r]だからさっきそれを脅しに使ったんだ[p]
 
 ""
-Line: 1321
+Line: 1322
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92157,7 +92219,7 @@ YA:
 それにしてもワインもゲットできてラッキー！[r]早速飲もうぜ！ワイン！ワイン～[p]
 
 ""
-Line: 1327
+Line: 1328
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92170,7 +92232,7 @@ YA:
 
 
 ""
-Line: 1333
+Line: 1334
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92183,7 +92245,7 @@ YA:
 
 
 ""
-Line: 1341
+Line: 1342
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92197,7 +92259,7 @@ YA:
 
 
 ""
-Line: 1351
+Line: 1352
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92210,7 +92272,7 @@ YA:
 
 
 ""
-Line: 1360
+Line: 1361
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92223,7 +92285,7 @@ YA:
 
 
 ""
-Line: 1370
+Line: 1371
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92238,7 +92300,7 @@ YA:
 
 
 ""
-Line: 1377
+Line: 1378
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92250,7 +92312,7 @@ YA:
 
 
 ""
-Line: 1386
+Line: 1387
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92266,7 +92328,7 @@ YA:
 
 
 ""
-Line: 1394
+Line: 1395
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92278,7 +92340,7 @@ YA:
 
 
 ""
-Line: 1409
+Line: 1410
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92292,7 +92354,7 @@ YA:
 
 
 ""
-Line: 1433
+Line: 1434
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92306,7 +92368,7 @@ YA:
 
 
 ""
-Line: 1452
+Line: 1453
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92318,7 +92380,7 @@ YA:
 
 
 ""
-Line: 1476
+Line: 1477
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92329,7 +92391,7 @@ YA:
 悪魔のオレサマの方がおみゃーなんか[r]比にならないくらい強ぇのにな[p]
 
 ""
-Line: 1483
+Line: 1484
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92342,7 +92404,7 @@ YA:
 
 
 ""
-Line: 1488
+Line: 1489
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92353,7 +92415,7 @@ YA:
 [c]殺[_c]すなんてひどぉい真似はしないでおいて[r]やろうと思ったんだ[delay speed=100]・・・[resetdelay]が[p]
 
 ""
-Line: 1520
+Line: 1521
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92365,7 +92427,7 @@ YA:
 
 
 ""
-Line: 1525
+Line: 1526
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92376,7 +92438,7 @@ YA:
 [font size=50]だぎゃーっ！[r]ルビー様、一体何をッ！[resetfont][p]
 
 ""
-Line: 1531
+Line: 1532
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92387,7 +92449,7 @@ YA:
 そこのザコ2匹よ、恨むなら[r]あっちのザコを恨むんだな[p]
 
 ""
-Line: 1536
+Line: 1537
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92398,7 +92460,7 @@ YA:
 [font size=50]や、やめろぉ！[resetfont][p]
 
 ""
-Line: 1552
+Line: 1553
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92409,7 +92471,7 @@ YA:
 [delay speed=100]・・・[resetdelay]なんだぁ？[p]
 
 ""
-Line: 1557
+Line: 1558
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92420,7 +92482,7 @@ YA:
 そいつらを庇おうとするとは[delay speed=100]・・・[resetdelay][r]ヒーロー気取りか？貴様[p]
 
 ""
-Line: 1562
+Line: 1563
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92431,7 +92493,7 @@ YA:
 たしかに…こんなことオレサマらしくねぇな。[r]だがこのまま見過ごすわけにはいかねぇ！[p]
 
 ""
-Line: 1567
+Line: 1568
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92442,7 +92504,7 @@ YA:
 良かろう、3匹まとめて葬り去ってやる[p]
 
 ""
-Line: 1582
+Line: 1583
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92452,7 +92514,7 @@ YA:
 #ルビー
 
 ""
-Line: 1609
+Line: 1610
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92463,7 +92525,7 @@ YA:
 [font face="DZUYOKU"][font size=40][c]殺[_c]す[c]殺[_c]す[c]殺[_c]す[c]殺[_c]す[c]殺[_c]す[c]殺[_c]す[c]殺[_c]す[c]殺[_c]す[c]殺[_c]す[c]殺[_c]す[c]殺[_c]す[c]殺[_c]す[c]殺[_c]す[r][c]殺[_c]す[c]殺[_c]す[c]殺[_c]す[c]殺[_c]す[c]殺[_c]す[c]殺[_c]す[c]殺[_c]す[c]殺[_c]す[c]殺[_c]す[c]殺[_c]す[c]殺[_c]す[c]殺[_c]す[c]殺[_c]す[p]
 
 ""
-Line: 1618
+Line: 1619
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92473,7 +92535,7 @@ YA:
 #でびるん
 
 ""
-Line: 1650
+Line: 1651
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92484,7 +92546,7 @@ YA:
 とっさに動いちまってしくったな…この位置じゃ[r]デカくなったら目の前の鎌に突き刺さっちまう[p]
 
 ""
-Line: 1659
+Line: 1660
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92495,7 +92557,7 @@ YA:
 [delay speed=100]・・・[resetdelay][emb exp="f.name"][p]
 
 ""
-Line: 1665
+Line: 1666
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92506,7 +92568,7 @@ YA:
 [emb exp="f.name"]なら助けてくれるって[p]
 
 ""
-Line: 1670
+Line: 1671
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92517,7 +92579,7 @@ YA:
 [delay speed=100]・・・[resetdelay]信じてる[p]
 
 ""
-Line: 1675
+Line: 1676
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92528,7 +92590,7 @@ YA:
 [font face="DZUYOKU"][font size=50]な、何だこの姿ッ！[resetfont][p]
 
 ""
-Line: 1738
+Line: 1739
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92538,7 +92600,7 @@ YA:
 #でびるん
 
 ""
-Line: 1743
+Line: 1744
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92549,7 +92611,7 @@ YA:
 クフ、[emb exp="f.name"]の魔術の腕は[r]ピカイチなんだぜ！優秀な使い魔であろう[p]
 
 ""
-Line: 1766
+Line: 1767
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92560,7 +92622,7 @@ YA:
 しばらく暴れんようおみゃーの魔力は悪魔である[r]このオレサマが責任もって奪い尽くしてやる[p]
 
 ""
-Line: 1772
+Line: 1773
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92571,7 +92633,7 @@ YA:
 ま、おみゃーの薄汚れた[r]魔力なんざごめんだがな[p]
 
 ""
-Line: 1778
+Line: 1779
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92582,7 +92644,7 @@ YA:
 [font face="DZUYOKU"][font size=50]ぐぬぬ…貴様ァア！！！！[resetfont][p]
 
 ""
-Line: 1786
+Line: 1787
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92593,7 +92655,7 @@ YA:
 [font face="DZUYOKU"][font size=50]覚えてやがれェー！！！！[resetfont][p]
 
 ""
-Line: 1796
+Line: 1797
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92603,7 +92665,7 @@ YA:
 #ザコウモリA
 
 ""
-Line: 1804
+Line: 1805
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92614,7 +92676,7 @@ YA:
 おかげさまで助かったですぎゃあ！[p]
 
 ""
-Line: 1838
+Line: 1839
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92625,7 +92687,7 @@ YA:
 ど、どうしておいらたちなんかのこと[r]助けてくれたんっすかぁ！？[p]
 
 ""
-Line: 1843
+Line: 1844
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92636,7 +92698,7 @@ YA:
 オレサマをバカにした[r]魔界の悪魔共は許せんがなぁ[p]
 
 ""
-Line: 1848
+Line: 1849
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92647,7 +92709,7 @@ YA:
 悪魔をぞんざいに扱うやつは[r]もーっと許せねぇ！ただそれだけだ[p]
 
 ""
-Line: 1853
+Line: 1854
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92658,7 +92720,7 @@ YA:
 かっけーっす！[r]一生ついて行くっすー！ [p]
 
 ""
-Line: 1858
+Line: 1859
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92670,7 +92732,7 @@ YA:
 
 
 ""
-Line: 1863
+Line: 1864
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92681,7 +92743,7 @@ YA:
 オレサマの真の名はなぁ…[p]
 
 ""
-Line: 1869
+Line: 1870
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92692,7 +92754,7 @@ YA:
 [font size=50][font color=0xEC6FC5 bold=true]ベルフェゴール[resetfont][font size=50]だ[resetfont][p]
 
 ""
-Line: 1876
+Line: 1877
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92703,7 +92765,7 @@ YA:
 えぇっ！？あの大悪魔…[r]あなた様でしたきゃ！[p]
 
 ""
-Line: 1883
+Line: 1884
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92714,7 +92776,7 @@ YA:
 [ruby text="⠀"]いい[ruby text="うわさ"]噂は聞いてなかったっすけど[r]こんなステキなお方とは…みんな誤解してるっす！[p]
 
 ""
-Line: 1890
+Line: 1891
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92725,7 +92787,7 @@ YA:
 クフフ…まぁな。そうだ！今度うみゃあ[r]飯にでも食いにつれてってやるよ[p]
 
 ""
-Line: 1895
+Line: 1896
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92736,7 +92798,7 @@ YA:
 飯…ってベルゼブブ様とその使い魔たちが食べてる[r]ヤツっすか、木の実とか色々調合したアレっすかぁ！？[p]
 
 ""
-Line: 1900
+Line: 1901
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92747,7 +92809,7 @@ YA:
 ベルゼブブ様とお知り合いなだけありますぎゃ！下級悪魔の[r]あちきらに食文化に触れる機会をくださるなんて…[p]
 
 ""
-Line: 1905
+Line: 1906
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92759,7 +92821,7 @@ YA:
 
 
 ""
-Line: 1910
+Line: 1911
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92774,7 +92836,7 @@ YA:
 
 
 ""
-Line: 1925
+Line: 1926
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92785,7 +92847,7 @@ YA:
 そんなことまでしてくれる[r]なんて感激ですぎゃ！[p]
 
 ""
-Line: 1934
+Line: 1935
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92797,7 +92859,7 @@ YA:
 
 
 ""
-Line: 1939
+Line: 1940
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92807,7 +92869,7 @@ YA:
 #でびるん
 
 ""
-Line: 1946
+Line: 1947
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92818,7 +92880,7 @@ YA:
 おみゃーが集めた分の魔力渡しちまったし[r]今日の分のMP判定はナシだな[p]
 
 ""
-Line: 1969
+Line: 1970
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92829,7 +92891,7 @@ YA:
 それにしてもおみゃー[delay speed=100]・・・[resetdelay][p]
 
 ""
-Line: 1979
+Line: 1980
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92840,7 +92902,7 @@ YA:
 オレサマが新の姿になろうと[r]画策してるの、止めたいんだろ？[p]
 
 ""
-Line: 1990
+Line: 1991
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92851,7 +92913,7 @@ YA:
 分かってるぞ。[r]視えるし[delay speed=100]・・・[resetdelay]伝わるんだ[p]
 
 ""
-Line: 1995
+Line: 1996
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92862,7 +92924,7 @@ YA:
 おみゃーがさっき助けなかったら[r]オレサマは傷だらけで、少しは時間が稼げたはずだが[p]
 
 ""
-Line: 2001
+Line: 2002
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92873,7 +92935,7 @@ YA:
 なぜそうしない？[r]オレサマが可哀想だからか？[p]
 
 ""
-Line: 2006
+Line: 2007
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92884,7 +92946,7 @@ YA:
 はぁ、ほんっと[r]おみゃーってやつはお人好しなんだから[p]
 
 ""
-Line: 2012
+Line: 2013
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92895,7 +92957,7 @@ YA:
 [delay speed=100]・・・[resetdelay]けど[p]
 
 ""
-Line: 2018
+Line: 2019
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92906,7 +92968,7 @@ YA:
 本当のことを言うと[r]おみゃーのこと、試してた[p]
 
 ""
-Line: 2024
+Line: 2025
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92917,7 +92979,7 @@ YA:
 助けてくれるって[r]信じてた[p]
 
 ""
-Line: 2029
+Line: 2030
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92928,7 +92990,7 @@ YA:
 [delay speed=100]・・・[resetdelay]聞いたろ？[r]我が名はベルフェゴール[p]
 
 ""
-Line: 2034
+Line: 2035
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92940,7 +93002,7 @@ YA:
 
 
 ""
-Line: 2039
+Line: 2040
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92951,7 +93013,7 @@ YA:
 [delay speed=100]・・・[resetdelay]っ[p]
 
 ""
-Line: 2045
+Line: 2046
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92963,7 +93025,7 @@ YA:
 
 
 ""
-Line: 2051
+Line: 2052
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92974,7 +93036,7 @@ YA:
 ならオレサマのこと止めてみせ[delay speed=300]・・・[resetdelay][wait time=800][er]
 
 ""
-Line: 2057
+Line: 2058
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92986,7 +93048,7 @@ YA:
 
 
 ""
-Line: 2074
+Line: 2075
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -92997,7 +93059,7 @@ YA:
 [delay speed=300]・・・[resetdelay]いいや、無理だな[p]
 
 ""
-Line: 2081
+Line: 2082
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -93009,7 +93071,7 @@ YA:
 
 
 ""
-Line: 2086
+Line: 2087
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -93021,7 +93083,7 @@ YA:
 
 
 ""
-Line: 2092
+Line: 2093
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -93032,7 +93094,7 @@ YA:
 [delay speed=100]・・・[resetdelay]今更、何言ってんだろうな[p]
 
 ""
-Line: 2099
+Line: 2100
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -93043,7 +93105,7 @@ YA:
 こうして甘ったれてるところが[r]バカにされてきた要因なのに[p]
 
 ""
-Line: 2104
+Line: 2105
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -93054,7 +93116,7 @@ YA:
 オレサマでもやればできるって[r]証明してやらなきゃならねぇのに[p]
 
 ""
-Line: 2109
+Line: 2110
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -93065,7 +93127,7 @@ YA:
 [emb exp="f.name"]には世話になった[delay speed=300]・・・[resetdelay][r]けど最後はオレサマの手で知らしめてみせるんだ[p]
 
 ""
-Line: 2115
+Line: 2116
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -93076,7 +93138,7 @@ YA:
 [delay speed=300]・・・[resetdelay]なにしてんだおみゃ[p]
 
 ""
-Line: 2122
+Line: 2123
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -93087,7 +93149,7 @@ YA:
 あぁ、その材料[delay speed=300]・・・[resetdelay][r]ラズベリーパイ作れとか、頼んだっけな[p]
 
 ""
-Line: 2127
+Line: 2128
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -93098,7 +93160,7 @@ YA:
 [delay speed=300]・・・[resetdelay]おみゃーは[p]
 
 ""
-Line: 2133
+Line: 2134
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -93110,7 +93172,7 @@ YA:
 
 
 ""
-Line: 2138
+Line: 2139
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -93121,7 +93183,7 @@ YA:
 [delay speed=100]・・・[resetdelay]ッ[p]
 
 ""
-Line: 2144
+Line: 2145
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -93133,7 +93195,7 @@ YA:
 
 
 ""
-Line: 2149
+Line: 2150
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -93146,7 +93208,7 @@ YA:
 
 
 ""
-Line: 2161
+Line: 2162
 RU:
 NULL
 File: scenario_Ruby.ks
@@ -96522,7 +96584,7 @@ YA:
 [font size=50]はよ名乗らんか！[resetfont][wait time=400][r]オレサマとの契約には名前が必須事項なんだよ！
 
 ""
-Line: 315
+Line: 317
 RU:
 NULL
 File: scene1.ks
@@ -96533,7 +96595,7 @@ YA:
 [font size=50]んなキショい名前で呼ばすな！[r][c]死[_c]ね！！！！！！！[resetfont][wait time=200]
 
 ""
-Line: 326
+Line: 328
 RU:
 NULL
 File: scene1.ks
@@ -96544,7 +96606,7 @@ YA:
 [font size=50]長い。[wait time=300][resetfont]覚えられるかっつーの。[wait time=400][r]10文字以下ァ！[wait time=200]
 
 ""
-Line: 337
+Line: 339
 RU:
 NULL
 File: scene1.ks
@@ -96555,7 +96617,7 @@ YA:
 [if exp="sf.kill==0"]その名は[delay speed=100]・・・[resetdelay]いやなんでもない。[r]な、なんか呼びづれぇから他のにしろ！[else]悪魔ヲタクがよ[delay speed=100]・・・[resetdelay][r]よ、呼びづれぇから他のにしろ！[endif][p]
 
 ""
-Line: 348
+Line: 350
 RU:
 NULL
 File: scene1.ks
@@ -96566,7 +96628,7 @@ YA:
 [font size=50]その名前は絶対にダメだ。[resetfont][wait time=200][ruby text="むし"]虫[ruby text="ず"]唾が走る。[wait time=200]
 
 ""
-Line: 359
+Line: 361
 RU:
 NULL
 File: scene1.ks
@@ -96576,7 +96638,7 @@ YA:
 [p]
 
 ""
-Line: 366
+Line: 368
 RU:
 NULL
 File: scene1.ks
@@ -96587,7 +96649,7 @@ YA:
 …そういやさっき魔法陣に吸い込まれてる時、あやつ[r]涙を流してたな。[font size=25]そんなにオレサマと離れるのが寂しかったのか？[resetfont][p][p]
 
 ""
-Line: 371
+Line: 373
 RU:
 NULL
 File: scene1.ks
@@ -96598,7 +96660,7 @@ YA:
 あぁ、なんでもねぇ[r]こっちの話だ
 
 ""
-Line: 377
+Line: 379
 RU:
 NULL
 File: scene1.ks
@@ -96608,7 +96670,7 @@ YA:
 [p]
 
 ""
-Line: 388
+Line: 390
 RU:
 NULL
 File: scene1.ks
@@ -96619,7 +96681,7 @@ YA:
 あぁ、なんでもねぇ[r]こっちの話だ
 
 ""
-Line: 407
+Line: 409
 RU:
 NULL
 File: scene1.ks
@@ -96630,7 +96692,7 @@ YA:
 [font face="KaiseiDecol-Bold"]オ[resetfont]レサマを[font face="KaiseiDecol-Bold"]祓[resetfont]うな！[wait time=200][if exp="sf.kill== 0]ばかたれ[else]それでも狂信者か！[endif]！[wait time=200]
 
 ""
-Line: 418
+Line: 420
 RU:
 NULL
 File: scene1.ks
@@ -96641,7 +96703,7 @@ YA:
 ぷぎゃー！なぁに期待してんだ？[r]何も な[wait time=300]・い[wait time=300]・ぞ★[wait time=200]
 
 ""
-Line: 428
+Line: 430
 RU:
 NULL
 File: scene1.ks
@@ -96652,7 +96714,7 @@ YA:
 [font size=60]おみゃーが消えろ！[resetfont][wait time=200]
 
 ""
-Line: 440
+Line: 442
 RU:
 NULL
 File: scene1.ks
@@ -96663,7 +96725,7 @@ YA:
 おみゃー、何をしようとしてる[wait time=200][r]オレサマには何でもお見通しだぞ[p]
 
 ""
-Line: 460
+Line: 462
 RU:
 NULL
 File: scene1.ks
@@ -96674,7 +96736,7 @@ YA:
 [delay speed=300]・・・[resetdelay]
 
 ""
-Line: 508
+Line: 510
 RU:
 NULL
 File: scene1.ks
@@ -96685,7 +96747,7 @@ YA:
 さてはおみゃーこっちの反応を楽しんでるだろ。[r][wait time=200]オレサマには何でもお見通しだぞ。[p]
 
 ""
-Line: 526
+Line: 528
 RU:
 NULL
 File: scene1.ks
@@ -96696,7 +96758,7 @@ YA:
 ったく[delay speed=200]・・・[resetdelay]
 
 ""
-Line: 539
+Line: 541
 RU:
 NULL
 File: scene1.ks
@@ -96707,7 +96769,7 @@ YA:
 でびるん…？誰だそりゃ[p]
 
 ""
-Line: 549
+Line: 551
 RU:
 NULL
 File: scene1.ks
@@ -96718,7 +96780,7 @@ YA:
 まぁ良い。[resetfont]
 
 ""
-Line: 554
+Line: 556
 RU:
 NULL
 File: scene1.ks
@@ -96730,7 +96792,7 @@ YA:
 
 
 ""
-Line: 564
+Line: 566
 RU:
 NULL
 File: scene1.ks
@@ -96741,7 +96803,7 @@ YA:
 真の名を隠したって魂の契約だからムダだぞ★[r]
 
 ""
-Line: 571
+Line: 573
 RU:
 NULL
 File: scene1.ks
@@ -96752,7 +96814,7 @@ YA:
 ・・・嘘つけ、悪魔に信心深い奴は[r]魂の色から違うから一瞬で分かるんだよ[p]
 
 ""
-Line: 581
+Line: 583
 RU:
 NULL
 File: scene1.ks
@@ -96763,7 +96825,7 @@ YA:
 [emb exp="f.name"]を名乗りたいのなら[r]もっと[font face="KaiseiDecol-Bold"]穢れ[resetfont]に染まるんだな
 
 ""
-Line: 587
+Line: 589
 RU:
 NULL
 File: scene1.ks
@@ -96774,7 +96836,7 @@ YA:
 [emb exp="f.name"]・・・[r]ふふん、いい響きだな[p]
 
 ""
-Line: 596
+Line: 598
 RU:
 NULL
 File: scene1.ks
@@ -96785,7 +96847,7 @@ YA:
 だぎゃ[p]
 
 ""
-Line: 624
+Line: 626
 RU:
 NULL
 File: scene1.ks
@@ -96796,7 +96858,7 @@ YA:
 召喚された時から何か違和感を感じていたが[r]おみゃー、なぜその名を知っている[delay speed=100]・・・[resetdelay]！[p]
 
 ""
-Line: 633
+Line: 635
 RU:
 NULL
 File: scene1.ks
@@ -96807,7 +96869,7 @@ YA:
 なぜまだ契約していないのに服従モードになってんだ！？[r]魔力が奪われてザコ形態になっちまったぞ[p]
 
 ""
-Line: 638
+Line: 640
 RU:
 NULL
 File: scene1.ks
@@ -96818,7 +96880,7 @@ YA:
 だぎゃぎゃ[delay speed=100]・・・[resetdelay][r]おみゃー、何者だ！？[wait time=1500][p]
 
 ""
-Line: 645
+Line: 647
 RU:
 NULL
 File: scene1.ks
@@ -96829,7 +96891,7 @@ YA:
 これ以上近づくな！[wait time=400]やめろ[delay speed=100]・・・[resetdelay][wait time=400][r][font size=63]やめろおおおおおおおお！？！？[resetfont][p]
 
 ""
-Line: 653
+Line: 655
 RU:
 NULL
 File: scene1.ks
@@ -96840,7 +96902,7 @@ YA:
 なッなぜその名を[delay speed=100]・・・[resetdelay]！？[p]
 
 ""
-Line: 666
+Line: 668
 RU:
 NULL
 File: scene1.ks
@@ -96851,7 +96913,7 @@ YA:
 そ[delay speed=100]・・・[resetdelay]その青い服ゥ[delay speed=100]・・・[resetdelay][p]
 
 ""
-Line: 681
+Line: 683
 RU:
 NULL
 File: scene1.ks
@@ -96862,7 +96924,7 @@ YA:
 [font size=50]さてはエクソシストかおみゃー！？[resetfont][p]
 
 ""
-Line: 689
+Line: 691
 RU:
 NULL
 File: scene1.ks
@@ -96873,7 +96935,7 @@ YA:
 だぎゃぎゃ[delay speed=100]・・・[resetdelay][r]な、何をするつもりだ？[wait time=1500][p]
 
 ""
-Line: 696
+Line: 698
 RU:
 NULL
 File: scene1.ks
@@ -96884,7 +96946,7 @@ YA:
 これ以上近づくな！[wait time=400]やめろ[delay speed=100]・・・[resetdelay][wait time=400][r][font size=63]やめろおおおおおおおお！？！？[resetfont][p]
 
 ""
-Line: 704
+Line: 706
 RU:
 NULL
 File: scene1.ks
@@ -96895,7 +96957,7 @@ YA:
 ケケッおみゃーも魔界出身か？[p]
 
 ""
-Line: 738
+Line: 740
 RU:
 NULL
 File: scene1.ks
@@ -96906,7 +96968,7 @@ YA:
 [font size=45]で、[wait time=200]性別は？[resetfont]
 
 ""
-Line: 747
+Line: 749
 RU:
 NULL
 File: scene1.ks
@@ -96917,7 +96979,7 @@ YA:
 ぎゃは！[wait time=200]たしかにおみゃーは[r][playse  volume="100"  time="0"  buf="3"  storage="bane.ogg"  ][font size=45]ザ[wait time=400][playse  volume="100"  time="0"  buf="3"  storage="bane.ogg"  ]コ[wait time=400][resetfont]だ[wait time=400]なw[p]
 
 ""
-Line: 769
+Line: 771
 RU:
 NULL
 File: scene1.ks
@@ -96928,7 +96990,7 @@ YA:
 [delay speed=100]・・・[resetdelay]ったく性別くらいすぐ答えられるだろ[p]
 
 ""
-Line: 781
+Line: 783
 RU:
 NULL
 File: scene1.ks
@@ -96939,7 +97001,7 @@ YA:
 [if exp="f.HANYOU == 1]やっぱりぃ[else]もしかしてぇ[endif]どちらとも言えねぇとかぁ～？
 
 ""
-Line: 789
+Line: 791
 RU:
 NULL
 File: scene1.ks
@@ -96950,7 +97012,7 @@ YA:
 じ、冗談半分だったがマジかよ[p]
 
 ""
-Line: 808
+Line: 810
 RU:
 NULL
 File: scene1.ks
@@ -96961,7 +97023,7 @@ YA:
 ま、まぁよい。
 
 ""
-Line: 813
+Line: 815
 RU:
 NULL
 File: scene1.ks
@@ -96972,7 +97034,7 @@ YA:
 ふーん[font color=0x6DB7AB bold=true]オス[resetfont]か。[wait time=200][r]んま、[wait time=200]そこらへんはどうでもいいけど。[p]
 
 ""
-Line: 823
+Line: 825
 RU:
 NULL
 File: scene1.ks
@@ -96983,7 +97045,7 @@ YA:
 ふーん[font color=0xEC6FC5 bold=true]メス[resetfont]か。[wait time=200][r]んま、[wait time=200]そこらへんはどうでもいいけど。[p]
 
 ""
-Line: 833
+Line: 835
 RU:
 NULL
 File: scene1.ks
@@ -96994,7 +97056,7 @@ YA:
 名前は[emb exp="f.name"][delay speed=200]・・・[resetdelay][wait time=400][r]本当にこれで合ってるんだろうなぁ？
 
 ""
-Line: 841
+Line: 843
 RU:
 NULL
 File: scene1.ks
@@ -97005,7 +97067,7 @@ YA:
 [font size=63]はよ言わんかボケ[resetfont]
 
 ""
-Line: 857
+Line: 859
 RU:
 NULL
 File: scene1.ks
@@ -97016,7 +97078,7 @@ YA:
 [font size=63]じゃあさっさと答えろや！[resetfont]
 
 ""
-Line: 868
+Line: 870
 RU:
 NULL
 File: scene1.ks
@@ -97027,7 +97089,7 @@ YA:
 [emb exp="f.name"]。ふ～んアホそうな名前。[r][wait time=300]おみゃーの名。しかとオレサマが握らせていただくぞ[p]
 
 ""
-Line: 883
+Line: 886
 RU:
 NULL
 File: scene1.ks
@@ -97038,7 +97100,7 @@ YA:
 [emb exp="f.name"]。やけにしっくりくる名前だな…[r][wait time=300]おみゃーの名。しかとオレサマが握らせていただくぞ[p]
 
 ""
-Line: 892
+Line: 895
 RU:
 NULL
 File: scene1.ks
@@ -97049,7 +97111,7 @@ YA:
 え、[wait time=200]オレサマの名前？[wait time=200]教えるわけ[delay speed=300]・・・[resetdelay][r][wait time=300]ど、[wait time=100]どうだっていいだろ！[wait time=300]テキトーに呼べ。
 
 ""
-Line: 902
+Line: 905
 RU:
 NULL
 File: scene1.ks
@@ -97060,7 +97122,7 @@ YA:
 え、[wait time=200]オレサマの名前？ [wait time=200][if exp="f.bel_call == 0]仮の名なんぞ決めてなかったな…[r]まぁテキトーに呼んどけ[else]真の名で呼ばれる訳にも[r]いかないしな…まぁテキトーに呼べ[endif]
 
 ""
-Line: 921
+Line: 924
 RU:
 NULL
 File: scene1.ks
@@ -97071,7 +97133,7 @@ YA:
 [font size=43]で、[wait time=200]でびるん！？[wait time=200][font size=28][if exp="f.debirun2 == 1"][r]ってさっきのオレサマの仮の名候補だったのかよ、ダセェな…[else]ダサすぎだろこのポンコツが！[wait time=300][r]まぁなんだっていい。[wait time=200][font size=20]くそっ[delay speed=200]・・・[resetdelay]それにしてもセンスなさすぎだろ[endif][resetfont][p]
 
 ""
-Line: 950
+Line: 953
 RU:
 NULL
 File: scene1.ks
@@ -97082,7 +97144,7 @@ YA:
 本題だ。[wait time=200]おみゃーと契約してやったのにはワケがある[p]
 
 ""
-Line: 960
+Line: 963
 RU:
 NULL
 File: scene1.ks
@@ -97093,7 +97155,7 @@ YA:
 
 
 ""
-Line: 965
+Line: 968
 RU:
 NULL
 File: scene1.ks
@@ -97104,7 +97166,7 @@ YA:
 [font size=50]一緒に魔力を集めて[r]我が真の姿を取り戻すのだ！[resetfont][p]
 
 ""
-Line: 971
+Line: 974
 RU:
 NULL
 File: scene1.ks
@@ -97115,7 +97177,7 @@ YA:
 [if exp="sf.kill== 0]今は魔力が足りずへなちょこな姿なだけで[r]本来はもっと恐ろしい大悪魔なのだぞ！[else]悪魔狂信者なら分かるであろう？本来オレサマは[r]もっと恐ろしい大悪魔なのだぞ！[endif][wait time=200]その姿拝みたかろー[p]
 
 ""
-Line: 980
+Line: 983
 RU:
 NULL
 File: scene1.ks
@@ -97127,7 +97189,7 @@ YA:
 おみゃーのその召喚魔法と掛け合わせれば、[wait time=200]周囲にバレず[r]色んなヤツらの魔力を頂戴できるって魂胆だ！[p]
 
 ""
-Line: 987
+Line: 990
 RU:
 NULL
 File: scene1.ks
@@ -97138,7 +97200,7 @@ YA:
 ふふん、どーだ？[wait time=200] いい作戦だろう[p]
 
 ""
-Line: 994
+Line: 997
 RU:
 NULL
 File: scene1.ks
@@ -97149,7 +97211,7 @@ YA:
 [ruby text="⠀"]さっきは効かなかった…？[r][ruby text="⠀"]そ、そりゃあおみゃーが[ruby text="どん"]鈍[ruby text="くさ"]臭いからだ！[p]
 
 ""
-Line: 1002
+Line: 1005
 RU:
 NULL
 File: scene1.ks
@@ -97161,7 +97223,7 @@ YA:
 
 
 ""
-Line: 1007
+Line: 1010
 RU:
 NULL
 File: scene1.ks
@@ -97173,7 +97235,7 @@ YA:
 3匹召喚するごとにMP100%に達すればまぁ上出来だろう。[r][delay speed=100]・・・[resetdelay]まぁ12匹くらいは召喚したいところだな[p]
 
 ""
-Line: 1017
+Line: 1020
 RU:
 NULL
 File: scene1.ks
@@ -97184,7 +97246,7 @@ YA:
 それ以下だったらどうなるかな？キヒヒ[delay speed=100]・・・[resetdelay][r][font size=48]早速コネクショんはじめっぞ！[resetfont][p]
 
 ""
-Line: 1040
+Line: 1043
 RU:
 NULL
 File: scene1.ks
@@ -97195,7 +97257,7 @@ YA:
 というワケでだ、信者である[r]おみゃーなら言わなくても分かるだろ？[p]
 
 ""
-Line: 1060
+Line: 1063
 RU:
 NULL
 File: scene1.ks
@@ -97206,7 +97268,7 @@ YA:
 [font size=45]オレサマのために魔力を集めろ[resetfont][p]
 
 ""
-Line: 1068
+Line: 1071
 RU:
 NULL
 File: scene1.ks
@@ -97217,7 +97279,7 @@ YA:
 分かったらさっさと支度して[r][font size=48]コネクショん…はじめっぞ[resetfont][p]
 
 ""
-Line: 1090
+Line: 1093
 RU:
 NULL
 File: scene1.ks
@@ -97854,7 +97916,7 @@ YA:
 危機に陥ったクピャドエルには救いの手を・・・[p]
 
 ""
-Line: 509
+Line: 508
 RU:
 NULL
 File: tenkai.ks
@@ -97865,7 +97927,7 @@ YA:
 [emb exp="f.name"]にはおトモダチや[r]それ以上に沢山のものを授けてくれたのですから[p]
 
 ""
-Line: 516
+Line: 513
 RU:
 NULL
 File: tenkai.ks
@@ -97876,7 +97938,7 @@ YA:
 ・・・彼の行動は目に余るものがありましたが[r]制御不能な怠惰の根の暴走は、旗の効果によるものです[p]
 
 ""
-Line: 523
+Line: 519
 RU:
 NULL
 File: tenkai.ks
@@ -97887,7 +97949,7 @@ YA:
 あ、あの旗の感度強化のおまじないは[r]ミカエル様が込めたものではないのですか！？[p]
 
 ""
-Line: 529
+Line: 525
 RU:
 NULL
 File: tenkai.ks
@@ -97898,7 +97960,7 @@ YA:
 はい、旗自体はボクが送ったものですが[r]元を辿ると全てはあのまじないのせいでしょう[p]
 
 ""
-Line: 534
+Line: 530
 RU:
 NULL
 File: tenkai.ks
@@ -97909,7 +97971,7 @@ YA:
 旗を送らない選択をしてもなお偽装されました[r]何か他の強い意志に操作されているようです[p]
 
 ""
-Line: 539
+Line: 535
 RU:
 NULL
 File: tenkai.ks
@@ -97920,7 +97982,7 @@ YA:
 そんなこと一体誰が・・・[p]
 
 ""
-Line: 545
+Line: 541
 RU:
 NULL
 File: tenkai.ks
@@ -97931,7 +97993,7 @@ YA:
 [ruby text="⠀"]ですから、彼の行いには[ruby text="じょう"]情[ruby text="じょう"]状[ruby text="しゃく"]酌[ruby text="りょう"]量の余地があるのです[r]最期には自身の犯した間違いに気付けたのですから[p]
 
 ""
-Line: 551
+Line: 547
 RU:
 NULL
 File: tenkai.ks
@@ -97942,7 +98004,7 @@ YA:
 なので、ボクはキミたちの行いを[delay speed=100]・・・[resetdelay][r]悪魔であるベルフェゴールの幸せを、認めます[p]
 
 ""
-Line: 557
+Line: 553
 RU:
 NULL
 File: tenkai.ks
@@ -97953,7 +98015,7 @@ YA:
 そしてみなが大団円を迎えることを[p]
 
 ""
-Line: 562
+Line: 558
 RU:
 NULL
 File: tenkai.ks
@@ -97964,7 +98026,7 @@ YA:
 それがいずれ天界と魔界を繋げる[r]架け橋になることを、信じています[p]
 
 ""
-Line: 567
+Line: 563
 RU:
 NULL
 File: tenkai.ks
@@ -97976,7 +98038,7 @@ YA:
 
 
 ""
-Line: 573
+Line: 569
 RU:
 NULL
 File: tenkai.ks
@@ -97987,7 +98049,7 @@ YA:
 はい[p]
 
 ""
-Line: 580
+Line: 576
 RU:
 NULL
 File: tenkai.ks
@@ -97999,7 +98061,7 @@ YA:
 
 
 ""
-Line: 585
+Line: 581
 RU:
 NULL
 File: tenkai.ks
@@ -98010,7 +98072,7 @@ YA:
 堕天したボクの弟、ルシフェルの現存を確認したいと[p]
 
 ""
-Line: 591
+Line: 587
 RU:
 NULL
 File: tenkai.ks
@@ -98021,7 +98083,7 @@ YA:
 も、もちろんでございますぅ！[p]
 
 ""
-Line: 597
+Line: 593
 RU:
 NULL
 File: tenkai.ks
@@ -98032,7 +98094,7 @@ YA:
 ですから危険な魔界ゲート付近に何度も訪れた[delay speed=100]・・・[resetdelay][p]
 
 ""
-Line: 602
+Line: 598
 RU:
 NULL
 File: tenkai.ks
@@ -98043,7 +98105,7 @@ YA:
 つまるところ、クピャドエルがベルフェゴールと[r]出会ってしまった事はボクの責任でもあります[p]
 
 ""
-Line: 608
+Line: 604
 RU:
 NULL
 File: tenkai.ks
@@ -98054,7 +98116,7 @@ YA:
 そ、そんなことないのです！ワタクシがそうしたいから[r]ルシフェル様の行方を追っていただけで[delay speed=100]・・・[resetdelay]！[p]
 
 ""
-Line: 614
+Line: 610
 RU:
 NULL
 File: tenkai.ks
@@ -98065,7 +98127,7 @@ YA:
 ですから、可能な限りボクもクピャドエルの[r]運命を良い方向に変えたかったのです[p]
 
 ""
-Line: 621
+Line: 617
 RU:
 NULL
 File: tenkai.ks
@@ -98076,7 +98138,7 @@ YA:
 すずらん[font color=0xF8DEC9 bold=true]ベル[resetfont]と[font color=0xF8DEC9 bold=true]フエ[resetfont]と[font color=0xF8DEC9 bold=true]ゴール[resetfont]、三種揃って[r]"ベルフェゴール"…ってね、分かりやすいでしょう？[p]
 
 ""
-Line: 628
+Line: 624
 RU:
 NULL
 File: tenkai.ks
@@ -98087,7 +98149,7 @@ YA:
 やっぱりヒントだったんですねぇ！？[r]き、気が付きませんでしたぁ！[p]
 
 ""
-Line: 634
+Line: 630
 RU:
 NULL
 File: tenkai.ks
@@ -98098,7 +98160,7 @@ YA:
 そして待ち受けるのは[r]天界での驚きの展開！なのです[p]
 
 ""
-Line: 640
+Line: 636
 RU:
 NULL
 File: tenkai.ks
@@ -98110,7 +98172,7 @@ YA:
 
 
 ""
-Line: 646
+Line: 642
 RU:
 NULL
 File: tenkai.ks
@@ -98121,7 +98183,7 @@ YA:
 本日はボクから直々にそれを授けるべくキミたちを[r]呼びました。また偽装されては困りますからね[p]
 
 ""
-Line: 655
+Line: 651
 RU:
 NULL
 File: tenkai.ks
@@ -98132,7 +98194,7 @@ YA:
 この指輪は[delay speed=100]・・・[resetdelay]？[p]
 
 ""
-Line: 661
+Line: 657
 RU:
 NULL
 File: tenkai.ks
@@ -98143,7 +98205,7 @@ YA:
 [font color=0xF8DEC9 bold=true][ruby text="ふく"]福[ruby text="じゅう"]従の[ruby text="ゆび"]指[ruby text="わ"]輪[resetfont]です。この指輪はその名の通り幸福の[r]ためならば魔神たちを良い形で使役させることができます[p]
 
 ""
-Line: 667
+Line: 663
 RU:
 NULL
 File: tenkai.ks
@@ -98154,7 +98216,7 @@ YA:
 くぴゃっ！？[r]そ、そんな大層なもの[delay speed=100]・・・[resetdelay]！[p]
 
 ""
-Line: 677
+Line: 673
 RU:
 NULL
 File: tenkai.ks
@@ -98167,7 +98229,7 @@ YA:
 
 
 ""
-Line: 683
+Line: 679
 RU:
 NULL
 File: tenkai.ks
@@ -98178,7 +98240,7 @@ YA:
 でも、無理やり従えてもでびくんは[delay speed=100]・・・[resetdelay][p]
 
 ""
-Line: 691
+Line: 687
 RU:
 NULL
 File: tenkai.ks
@@ -98192,7 +98254,7 @@ YA:
 
 
 ""
-Line: 698
+Line: 694
 RU:
 NULL
 File: tenkai.ks
@@ -98203,7 +98265,7 @@ YA:
 これで、不可能を可能にしてください。[p]
 
 ""
-Line: 707
+Line: 703
 RU:
 NULL
 File: tenkai.ks
@@ -98214,7 +98276,7 @@ YA:
 [delay speed=100]・・・[resetdelay]はい！[p]
 
 ""
-Line: 713
+Line: 709
 RU:
 NULL
 File: tenkai.ks
@@ -98225,7 +98287,7 @@ YA:
 [delay speed=100]・・・[resetdelay]でびくんを救って[r]すべてが大団円を向かえたらば[p]
 
 ""
-Line: 719
+Line: 715
 RU:
 NULL
 File: tenkai.ks
@@ -98236,7 +98298,7 @@ YA:
 ルシフェル様…いえ、傲慢の堕天使ルシフェルを[r]この目で確かめてみせます[p]
 
 ""
-Line: 724
+Line: 720
 RU:
 NULL
 File: tenkai.ks
@@ -98247,7 +98309,7 @@ YA:
 ルシフェルは、悪魔の幸せすら願えるような弟でした[r]そんな彼が堕天する理由が分からず[delay speed=100]・・・[resetdelay][p]
 
 ""
-Line: 730
+Line: 726
 RU:
 NULL
 File: tenkai.ks
@@ -98258,7 +98320,7 @@ YA:
 しかし[delay speed=100]・・・[resetdelay]良いのでしょうか。大天使とあろうものが[r]このような自分本位な願望を託してしまうなんて[p]
 
 ""
-Line: 735
+Line: 731
 RU:
 NULL
 File: tenkai.ks
@@ -98269,7 +98331,7 @@ YA:
 誰かを気に掛けることは[r]天使として当たり前のことなのですぅ！[p]
 
 ""
-Line: 741
+Line: 737
 RU:
 NULL
 File: tenkai.ks
@@ -98280,7 +98342,7 @@ YA:
 [delay speed=100]・・・[resetdelay]！[p]
 
 ""
-Line: 747
+Line: 743
 RU:
 NULL
 File: tenkai.ks
@@ -98291,7 +98353,7 @@ YA:
 [delay speed=100]・・・[resetdelay]どうか、どうかお願いします[p]
 
 ""
-Line: 754
+Line: 750
 RU:
 NULL
 File: tenkai.ks
@@ -98301,7 +98363,7 @@ YA:
 #クピャドエル
 
 ""
-Line: 768
+Line: 764
 RU:
 NULL
 File: tenkai.ks
@@ -98312,7 +98374,7 @@ YA:
 気が付いたみたいでよかったですぅ！先ほどは[r]突然のことでびっくりさせてしまいすみませんでした[p]
 
 ""
-Line: 819
+Line: 815
 RU:
 NULL
 File: tenkai.ks
@@ -98323,7 +98385,7 @@ YA:
 くぴゃ！その指輪、早速お付けになられたのですね！[r]とぉっても良くお似合いですよぅ[p]
 
 ""
-Line: 824
+Line: 820
 RU:
 NULL
 File: tenkai.ks
@@ -98334,7 +98396,7 @@ YA:
 それにしてもラズベリーパイ[delay speed=100]・・・[resetdelay][r]天界から帰っている間に焦げちゃいましたね[delay speed=100]・・・[resetdelay][p]
 
 ""
-Line: 830
+Line: 826
 RU:
 NULL
 File: tenkai.ks
@@ -98345,7 +98407,7 @@ YA:
 [delay speed=100]・・・[resetdelay]でも[resetdelay]、これでいいのです。[r]不完全でも[delay speed=100]・・・[resetdelay][p]
 
 ""
-Line: 836
+Line: 832
 RU:
 NULL
 File: tenkai.ks
@@ -98356,7 +98418,7 @@ YA:
 これがありのままであり、でびくんのためを想って[r]作った気持ちに変わりはないのですから[p]
 
 ""
-Line: 841
+Line: 837
 RU:
 NULL
 File: tenkai.ks
@@ -98367,7 +98429,7 @@ YA:
 [delay speed=100]・・・[resetdelay]そろそろでびくんとの決戦の時[p]
 
 ""
-Line: 847
+Line: 843
 RU:
 NULL
 File: tenkai.ks
@@ -98379,7 +98441,7 @@ YA:
 
 
 ""
-Line: 852
+Line: 848
 RU:
 NULL
 File: tenkai.ks
@@ -98390,7 +98452,7 @@ YA:
 [font size=75]ウギャアァアァアァアッ！[resetfont][p]
 
 ""
-Line: 859
+Line: 855
 RU:
 NULL
 File: tenkai.ks
@@ -98401,7 +98463,7 @@ YA:
 [font size=50]さぁ！でびくんを共に[r]わからせに行きましょう！[resetfont][p]
 
 ""
-Line: 866
+Line: 862
 RU:
 NULL
 File: tenkai.ks
@@ -98411,7 +98473,7 @@ YA:
 #クピャドエル
 
 ""
-Line: 892
+Line: 888
 RU:
 NULL
 File: tenkai.ks
@@ -98423,7 +98485,7 @@ YA:
 
 
 ""
-Line: 916
+Line: 912
 RU:
 NULL
 File: tenkai.ks
@@ -98437,7 +98499,7 @@ YA:
 
 
 ""
-Line: 923
+Line: 919
 RU:
 NULL
 File: tenkai.ks
@@ -98448,7 +98510,7 @@ YA:
 [quake_text][delay speed=100]な、なんだか、全ての感覚が・・・[r]ギンギンに冴えるぞ！？[resetdelay][free_quake_text][p]
 
 ""
-Line: 948
+Line: 944
 RU:
 NULL
 File: tenkai.ks
@@ -98458,7 +98520,7 @@ YA:
 #クピャドエル
 
 ""
-Line: 953
+Line: 949
 RU:
 NULL
 File: tenkai.ks
@@ -98469,7 +98531,7 @@ YA:
 先回りさせていただきました！[wait time=200][r][font size=75]感[wait time=100]度[wait time=100]良[wait time=100]好[wait time=200][playse  volume="100"  time="0"  buf="3"  storage="666.ogg"  ]6[wait time=400]6[playse  volume="100"  time="0"  buf="3"  storage="666.ogg"  ][wait time=400]6[playse  volume="100"  time="0"  buf="3"  storage="666.ogg"  ][wait time=400]倍[wait time=400]魔法です！[resetfont][p]
 
 ""
-Line: 977
+Line: 973
 RU:
 NULL
 File: tenkai.ks
@@ -98482,7 +98544,7 @@ YA:
 
 
 ""
-Line: 985
+Line: 981
 RU:
 NULL
 File: tenkai.ks
@@ -98493,7 +98555,7 @@ YA:
 全てはでびくんをわからせるためですぅ[p]
 
 ""
-Line: 993
+Line: 989
 RU:
 NULL
 File: tenkai.ks
@@ -98504,7 +98566,7 @@ YA:
 [quake_text]その旗・・・[wait time=300]くそっ、やりやがったな！[wait time=300][r]せっかくの雰囲気をぶち壊すなァ！[free_quake_text][p]
 
 ""
-Line: 998
+Line: 994
 RU:
 NULL
 File: tenkai.ks
@@ -98515,7 +98577,7 @@ YA:
 さぁ、でびくんの真の名を[r]呼ばなければ始まりません[p]
 
 ""
-Line: 1013
+Line: 1009
 RU:
 NULL
 File: tenkai.ks
@@ -98526,7 +98588,7 @@ YA:
 まずはその名を、でびくんの[r]耳に届けてあげてください！[p]
 
 ""
-Line: 1018
+Line: 1014
 RU:
 NULL
 File: tenkai.ks
@@ -98536,7 +98598,7 @@ YA:
 #ネオでびるん
 
 ""
-Line: 1044
+Line: 1040
 RU:
 NULL
 File: tenkai.ks
@@ -98548,7 +98610,7 @@ YA:
 
 
 ""
-Line: 1051
+Line: 1047
 RU:
 NULL
 File: tenkai.ks
@@ -98558,7 +98620,7 @@ YA:
 #クピャドエル
 
 ""
-Line: 1057
+Line: 1053
 RU:
 NULL
 File: tenkai.ks
@@ -98569,7 +98631,7 @@ YA:
 でびくんを助けるのですよぅ[p]
 
 ""
-Line: 1081
+Line: 1077
 RU:
 NULL
 File: tenkai.ks
@@ -98581,7 +98643,7 @@ YA:
 
 
 ""
-Line: 1087
+Line: 1083
 RU:
 NULL
 File: tenkai.ks
@@ -98594,7 +98656,7 @@ YA:
 
 
 ""
-Line: 1094
+Line: 1090
 RU:
 NULL
 File: tenkai.ks
@@ -98606,7 +98668,7 @@ YA:
 
 
 ""
-Line: 1102
+Line: 1098
 RU:
 NULL
 File: tenkai.ks
@@ -98617,7 +98679,7 @@ YA:
 [font size=50]でびくんが心の底で何を望んでいるのかを[r]わからせてやってください！[resetfont][p]
 
 ""
-Line: 1112
+Line: 1108
 RU:
 NULL
 File: tenkai.ks
